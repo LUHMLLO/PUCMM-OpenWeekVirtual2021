@@ -1,0 +1,5 @@
+name: exhibicion
+services:
+- build_command: npm run build
+  environment_slug: node-js
+  name: exhibicion
