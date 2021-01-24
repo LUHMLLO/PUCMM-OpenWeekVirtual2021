@@ -2,7 +2,7 @@ module.exports = {
 	pwa: {
 		workboxOptions: {
 			// ...other Workbox options...
-			exclude: [/_redirects/,/_headers/,/netlify.toml/],			
+			exclude: [/_redirects/,/_headers/,/netlify.toml/,"https://exhibicion-9x3zb.ondigitalocean.app/css/chunk-4253515d.f3f0fad0.css.map?__WB_REVISION__=7bdbac652473b7a9769f",],			
             skipWaiting: true
 
 		},
