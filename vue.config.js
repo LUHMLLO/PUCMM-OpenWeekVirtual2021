@@ -25,5 +25,8 @@ module.exports = {
 			"appleMobileWebAppStatusBarStyle": "#000000",
 			"appleMobileWebAppCapable": "yes",
 		},
+	},
+	devServer: {
+		disableHostCheck: true
 	}
 }
