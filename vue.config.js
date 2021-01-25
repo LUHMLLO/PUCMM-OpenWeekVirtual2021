@@ -26,7 +26,4 @@ module.exports = {
 			"appleMobileWebAppCapable": "yes",
 		},
 	},
-	devServer: {
-		disableHostCheck: true
-	}
 }
