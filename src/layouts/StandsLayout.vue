@@ -3,7 +3,7 @@
 
         <Navbar/>
 
-        <div class="vh-100">
+        <div class="wh-50 vw-100">
             <div class="image-wrapper image-background">
                 <img :src="scenePath" :alt="'stand-'+this.$route.name">
             </div>    

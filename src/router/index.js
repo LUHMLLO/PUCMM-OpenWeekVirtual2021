@@ -6,8 +6,9 @@ Vue.use(VueRouter)
 const routes = [
   {
     path: '/',
-    name: 'bienvenida',
-    component: () => import(/* webpackChunkName: "rooms" */ '@/views/rooms/Bienvenida.vue'),
+    alias: ['/bienvenida','/cover'],
+    name: 'Welcome',
+    component: () => import(/* webpackChunkName: "rooms" */ '@/views/rooms/Welcome.vue'),
   },
   {
     path: '/santiago',
@@ -69,67 +70,6 @@ const routes = [
       type: 'room',
     }
   },
-  {
-    path: '/santodomingo',
-    name: 'santodomingo',
-    component: () => import(/* webpackChunkName: "rooms" */ '@/views/rooms/santodomingo/Exterior.vue'),
-    meta:{
-      city: 'santodomingo',
-      scene: 'exterior',
-      type: 'room',
-    }
-  },
-  {
-    path: '/santodomingo/lobby',
-    name: 'santodomingo-lobby',
-    component: () => import(/* webpackChunkName: "rooms" */ '@/views/rooms/santodomingo/Lobby.vue'),
-    meta:{
-      city: 'santodomingo',
-      scene: 'lobby',
-      type: 'room',
-    }
-  },
-  {
-    path: '/santodomingo/auditorio-1',
-    name: 'santodomingo-auditorio-1',
-    component: () => import(/* webpackChunkName: "rooms" */ '@/views/rooms/santodomingo/Auditorio1.vue'),
-    meta:{
-      city: 'santodomingo',
-      scene: 'auditorio',
-      type: 'room',
-    }
-  },
-  {
-    path: '/santodomingo/auditorio-2',
-    name: 'santodomingo-auditorio-2',
-    component: () => import(/* webpackChunkName: "rooms" */ '@/views/rooms/santodomingo/Auditorio2.vue'),
-    meta:{
-      city: 'santodomingo',
-      scene: 'auditorio',
-      type: 'room',
-    }
-  },
-  {
-    path: '/santodomingo/exhibicion-1',
-    name: 'santodomingo-exhibicion-1',
-    component: () => import(/* webpackChunkName: "rooms" */ '@/views/rooms/santodomingo/Exhibicion1.vue'),
-    meta:{
-      city: 'santodomingo',
-      scene: 'exhibicion1',
-      type: 'room',
-    }
-  },
-  {
-    path: '/santodomingo/exhibicion-2',
-    name: 'santodomingo-exhibicion-2',
-    component: () => import(/* webpackChunkName: "rooms" */ '@/views/rooms/santodomingo/Exhibicion2.vue'),
-    meta:{
-      city: 'santodomingo',
-      scene: 'exhibicion2',
-      type: 'room',
-    }
-  },
-
 
   {
     path: '/stand/G3A',

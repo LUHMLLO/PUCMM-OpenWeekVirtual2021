@@ -3,9 +3,9 @@
 
         <Navbar/>
 
-        <div class="vh-100">
+        <div class="wh-50 vw-100">
             <div class="image-wrapper image-background">
-                <img :src="imagePath" :alt="'room-'+this.$route.meta.scene"  style="object-fit: fill !important;">
+                <img :src="imagePath" :alt="'room-'+this.$route.meta.scene">
             </div>      
 
             <slot/>
@@ -22,7 +22,7 @@ export default {
     computed:{
         
         imagePath: function () {
-            return require('@/assets/rooms/'+this.$route.meta.city+'/'+this.$route.meta.scene+'.jpg')
+            return require('@/assets/rooms/'+this.$route.meta.city+'/'+this.$route.meta.scene+'.png')
         }
     }
 }

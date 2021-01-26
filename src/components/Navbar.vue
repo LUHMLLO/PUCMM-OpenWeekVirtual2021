@@ -8,7 +8,7 @@
                         <img src="@/assets/brand/logo.png" alt="logo">
                     </div>
                     
-                    <NavbarLinks class="padding-left-25 sm:d-none" v-if="this.$route.name !== 'bienvenida'"/>
+                    <NavbarLinks class="padding-left-25 sm:d-none" v-if="this.$route.name !== 'Welcome'"/>
 
                 </div>
 

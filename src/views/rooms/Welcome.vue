@@ -1,17 +1,10 @@
 <template>
-    <div id="bienvenida">
+    <div id="Welcome">
         <Navbar/>
 
-        <div class="cover overflow-hidden">
-            <div class="image-wrapper image-background image-blur-12 image-overlay-1">
-                <img src="../../assets/welcome/dan-gold-tIHb8sIvWPk-unsplash.jpg" alt="demoheadre">
-            </div>
-
-            <div class="section bg-white-fade-1">
-                <div class="container">
-                    <h1 class="title-1 text-uppercase color-baby-powder">Exhibicion</h1>
-                    <h1 class="text-uppercase color-baby-powder">expo pucmm</h1>
-                </div>
+        <div class="cover vh-40 overflow-hidden">
+            <div class="image-wrapper">
+                <img src="../../assets/welcome/demoheader2.png" alt="demoheadre">
             </div>
         </div>
 
@@ -56,6 +49,6 @@
 
 <script>
 export default {
-    name:'Bienvenida',
+    name:'Welcome',
 }
 </script>
