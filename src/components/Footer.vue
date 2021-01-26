@@ -3,7 +3,7 @@
         
         <section id="action-footer" class="padding-y-10" v-if="this.$route.meta.type === 'stand'">
             <div class="container">
-                <NavbarLinks/>
+                <StandControls/>
             </div>
         </section>
 

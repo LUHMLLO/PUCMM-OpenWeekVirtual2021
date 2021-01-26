@@ -7,6 +7,6 @@
 
 <script>
 export default {
-    name:'Exhibicion2',
+    name:'conferencias',
 }
 </script>
