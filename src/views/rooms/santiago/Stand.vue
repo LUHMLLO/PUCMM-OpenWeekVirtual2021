@@ -11,17 +11,24 @@
 </template>
 
 <script>
-import GET_All_Stands from '../../../graphql/getStands'
+import {GET_Stands_By_Name} from '../../../graphql/Stands'
 export default {
   name: "Stand",
   data() {
     return {
-      stands: []
+      stands: [],
+      routeParameter: this.$route.params.variable
     };
   },
   apollo: {
     stands: {
-      query: GET_All_Stands
+      query: GET_Stands_By_Name,
+      variables() {
+        return {
+          id: this.routeParameter,
+          name: this.routeParameter
+        };
+      }
     }
   },
   computed:{

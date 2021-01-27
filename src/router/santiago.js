@@ -69,8 +69,8 @@ exports.routes = [
 
 
     {
-        path: '/'+city+'/stand', 
-        alias: '/stand',           
+        path: '/'+city+'/stand/:variable', 
+        alias: '/stand/:variable',           
         name: 'stand',
         component: () => import( /* webpackChunkName: "rooms" */ '@/views/rooms/'+city+'/Stand.vue'),
         meta: {
