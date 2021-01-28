@@ -20,6 +20,9 @@ routes.push(
     path: '/visualizer',
     name: 'Visualizer',
     component: () => import(/* webpackChunkName: "test" */ '@/views/test/Visualizer.vue'),
+    meta: {
+      type: 'stand'
+    }
   },
 )
 

@@ -1,13 +1,13 @@
 <template>
     <div id="visualizer">
 
-        <Navbar/>
+        <Navbar class="p-absolute top left w-100"/>
 
-        <div id="visualizer-wrapper" class="vh-100 bg-black">
-            <canvas id="threejs" class="h-100 w-100"></canvas>
+        <div id="visualizer-wrapper" class="h-100 w-100">
+            <canvas id="threejs" class="vh-100 vw-100"></canvas>
         </div>
 
-        <Footer/>
+        <Footer class="p-absolute bottom left w-100"/>
 
     </div>
 </template>
@@ -68,7 +68,7 @@ export default {
         },
 
         setCamera: function(){
-            this.camera = new THREE.PerspectiveCamera( 45, window.innerWidth / window.innerHeight, 1, 100 );
+            this.camera = new THREE.PerspectiveCamera( 70, window.innerWidth / window.innerHeight, 1, 100 );
             //this.camera.position.set( 0, 0, 5 );
         },
 
@@ -84,8 +84,8 @@ export default {
             this.controls.maxAzimuthAngle = Math.PI * 0.3;  
             this.controls.minAzimuthAngle = - Math.PI * 0.3;
 
-            this.controls.minDistance = 4;
-            this.controls.maxDistance = 6.5;
+            this.controls.minDistance = 2; //4
+            this.controls.maxDistance = 5; //6.5
         },
 
         setLights: function(){
@@ -137,12 +137,11 @@ export default {
         },
 
 
-        animate: function(){
-            requestAnimationFrame( this.animate );
+        animate: function(){            
+            requestAnimationFrame(this.animate);
+            this.renderer.render(this.scene, this.camera);
             this.controls.update();
-            this.renderer.render( this.scene, this.camera );
         },
-
         onWindowsResize: function(){
             this.camera.aspect = window.innerWidth / window.innerHeight;
             this.camera.updateProjectionMatrix();
