@@ -1,0 +1,158 @@
+<template>
+    <div id="visualizer">
+
+        <Navbar/>
+
+        <div id="visualizer-wrapper" class="vh-100 bg-black">
+            <canvas id="threejs" class="h-100 w-100"></canvas>
+        </div>
+
+        <Footer/>
+
+    </div>
+</template>
+
+<script>
+import * as THREE from 'three';
+import { ColladaLoader } from 'three/examples/jsm/loaders/ColladaLoader.js';
+import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
+export default {
+    name: 'Visualizer',
+    data(){
+        return{
+            canvas_wrapper: null,
+            canvas: null,
+            scene: null,
+            renderer: null,
+            camera: null,
+            controls: null,
+            dirLight: null,
+            model_children: [],
+        }
+    },
+    created(){
+        window.addEventListener("resize", this.onWindowsResize);
+    },
+    mounted(){
+        this.createInstance()
+    },
+    destroyed() {
+        window.removeEventListener("resize", this.onWindowsResize);
+    },
+    methods:{
+
+        setCanvas: function(){            
+            this.canvas_wrapper = document.querySelector('#visualizer-wrapper');
+            this.canvas = document.querySelector('#threejs');
+        },
+        
+        setScene: function(){
+            this.scene = new THREE.Scene();
+            this.scene.background = new THREE.Color( 0xbfe3dd )
+        },
+
+        setRender: function(){
+            this.renderer = new THREE.WebGLRenderer( { antialias: true, canvas: this.canvas,  } );
+			this.renderer.setPixelRatio( window.devicePixelRatio );
+			this.renderer.setSize( window.innerWidth, window.innerHeight );
+			this.renderer.outputEncoding = THREE.sRGBEncoding;
+			this.canvas_wrapper.appendChild( this.renderer.domElement );
+        },
+
+        setCamera: function(){
+            this.camera = new THREE.PerspectiveCamera( 45, window.innerWidth / window.innerHeight, 1, 100 );
+            //this.camera.position.set( 0, 0, 5 );
+        },
+
+        setControls: function(){
+            this.controls = new OrbitControls( this.camera, this.renderer.domElement );
+			this.controls.enablePan = false;
+            this.controls.enableDamping = true;
+            this.controls.dampingFactor = 0.1;
+
+            this.controls.minPolarAngle = Math.PI/2;
+            this.controls.maxPolarAngle = Math.PI/2;
+
+            this.controls.maxAzimuthAngle = Math.PI * 0.3;  
+            this.controls.minAzimuthAngle = - Math.PI * 0.3;
+
+            this.controls.minDistance = 4;
+            this.controls.maxDistance = 6.5;
+        },
+
+        setLights: function(){
+            this.scene.add( new THREE.HemisphereLight( 0xffffff, 0x000000, 0.4 ) );
+			this.dirLight = new THREE.DirectionalLight( 0xffffff, 1 );
+			this.dirLight.position.set( 5, 2, 8 );
+            this.scene.add( this.dirLight );
+        },
+
+        setModel: function(){
+            let self = this;
+            const loader = new ColladaLoader();
+            const modelpath = '/test/STANDPUCMM.dae'
+            loader.load( modelpath, function ( obj ) {
+
+                let model = obj.scene
+
+                model.updateMatrixWorld();
+                const box = new THREE.Box3().setFromObject(model);
+                const size = box.getSize().length();
+                const center = box.getCenter();
+                model.position.x += (model.position.x - center.x);
+                model.position.y += (model.position.y - center.y);
+                model.position.z += (model.position.z - center.z);
+                // self.camera.position.copy(center);
+                // self.camera.position.x += size / 2.0;
+                self.camera.position.y += size / 10;
+                self.camera.position.z += size;
+                self.camera.updateProjectionMatrix();
+                self.camera.lookAt(center);
+
+                
+                model.traverse ( function (child) {
+                    self.model_children.push(
+                        {
+                            child_id: child.id , 
+                            child_name: child.name , 
+                        },
+                    );  
+                });
+
+                self.scene.add( model );
+                //console.log(self.model_children)
+
+                
+            }, undefined, function ( error ) {
+                console.error( error );
+            } );
+        },
+
+        animate: function(){
+            requestAnimationFrame( this.animate );
+            this.controls.update();
+            this.renderer.render( this.scene, this.camera );
+        },
+
+        onWindowsResize: function(){
+            this.camera.aspect = window.innerWidth / window.innerHeight;
+            this.camera.updateProjectionMatrix();
+            this.renderer.setSize(window.innerWidth , window.innerHeight);
+        },
+
+
+        createInstance: async function(){            
+            await this.setCanvas(),
+            await this.setScene(),
+            await this.setRender(),
+            await this.setCamera(),
+            await this.setControls(),
+            await this.setLights(),
+            await this.setModel(),
+            this.animate()
+        }
+
+
+    },
+}
+</script>

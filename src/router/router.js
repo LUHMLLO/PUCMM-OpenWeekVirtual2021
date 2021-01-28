@@ -15,6 +15,13 @@ routes.push(
     component: () => import(/* webpackChunkName: "rooms" */ '@/views/rooms/Welcome.vue'),
   },
 )
+routes.push(  
+  {
+    path: '/visualizer',
+    name: 'Visualizer',
+    component: () => import(/* webpackChunkName: "test" */ '@/views/test/Visualizer.vue'),
+  },
+)
 
 santiago_routes.routes.forEach(route => {
   routes.push(route)
