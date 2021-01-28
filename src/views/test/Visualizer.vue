@@ -14,8 +14,10 @@
 
 <script>
 import * as THREE from 'three';
-import { ColladaLoader } from 'three/examples/jsm/loaders/ColladaLoader.js';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
+import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
+//import { ColladaLoader } from 'three/examples/jsm/loaders/ColladaLoader.js';
+//import { OBJLoader } from 'three/examples/jsm/loaders/OBJLoader.js';
 export default {
     name: 'Visualizer',
     data(){
@@ -27,6 +29,7 @@ export default {
             camera: null,
             controls: null,
             dirLight: null,
+            model: null,
             model_children: [],
         }
     },
@@ -38,6 +41,11 @@ export default {
     },
     destroyed() {
         window.removeEventListener("resize", this.onWindowsResize);
+    },
+    computed:{
+        computed_childs: function() {
+            return this.model_children
+        }
     },
     methods:{
 
@@ -89,44 +97,45 @@ export default {
 
         setModel: function(){
             let self = this;
-            const loader = new ColladaLoader();
-            const modelpath = '/test/STANDPUCMM.dae'
+            const loader = new GLTFLoader();
+            const modelpath = '/test/stand.glb'
             loader.load( modelpath, function ( obj ) {
 
-                let model = obj.scene
+                self.model = obj.scene
 
-                model.updateMatrixWorld();
-                const box = new THREE.Box3().setFromObject(model);
+                self.model.updateMatrixWorld();
+                const box = new THREE.Box3().setFromObject(self.model);
                 const size = box.getSize().length();
                 const center = box.getCenter();
-                model.position.x += (model.position.x - center.x);
-                model.position.y += (model.position.y - center.y);
-                model.position.z += (model.position.z - center.z);
+                self.model.position.x += (self.model.position.x - center.x);
+                self.model.position.y += (self.model.position.y - center.y);
+                self.model.position.z += (self.model.position.z - center.z);
                 // self.camera.position.copy(center);
                 // self.camera.position.x += size / 2.0;
                 self.camera.position.y += size / 10;
                 self.camera.position.z += size;
                 self.camera.updateProjectionMatrix();
                 self.camera.lookAt(center);
-
                 
-                model.traverse ( function (child) {
-                    self.model_children.push(
-                        {
-                            child_id: child.id , 
-                            child_name: child.name , 
-                        },
-                    );  
-                });
+                self.model.traverse(child => {
+                    if(child.name === 'tv1' || child.name === 'tv2'){
+                        
+                            self.model_children.push(
+                                {
+                                    id: child.id , 
+                                    name: child.name , 
+                                },
+                            ); 
+                    }
+                })
 
-                self.scene.add( model );
-                //console.log(self.model_children)
-
+                self.scene.add( self.model );
                 
             }, undefined, function ( error ) {
                 console.error( error );
             } );
         },
+
 
         animate: function(){
             requestAnimationFrame( this.animate );
