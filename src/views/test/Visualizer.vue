@@ -29,8 +29,11 @@ export default {
             camera: null,
             controls: null,
             dirLight: null,
+
             model: null,
             model_children: [],
+            model_tv1: null,
+            model_tv2: null,
         }
     },
     created(){
@@ -118,14 +121,21 @@ export default {
                 self.camera.lookAt(center);
                 
                 self.model.traverse(child => {
-                    if(child.name === 'tv1' || child.name === 'tv2'){
-                        
-                            self.model_children.push(
-                                {
-                                    id: child.id , 
-                                    name: child.name , 
-                                },
-                            ); 
+                    switch(child.name){
+                        case 'tv1':
+                            self.setTextures(child)
+                            break;
+                        case 'tv2':             
+                            self.setTextures(child)
+                            break;
+                        case 'facultad':             
+                            console.log(child)
+                            break;
+                        case 'carrera':             
+                            console.log(child)
+                            break;
+                        default:             
+                            break;
                     }
                 })
 
@@ -134,6 +144,33 @@ export default {
             }, undefined, function ( error ) {
                 console.error( error );
             } );
+        },
+
+        setTextures: function (child) {
+            let texture = new THREE.TextureLoader().load('https://pucmm-open-week.s3.us-east-2.amazonaws.com/middle_0ab3851b40.png');
+            
+            
+            let material = new THREE.MeshPhongMaterial({
+                map: texture,
+                shininess: 10
+            });
+            material.side = THREE.DoubleSide;
+            
+            this.setMaterial(this.model, child.name, material);
+        },
+
+        setMaterial: function (parent, type, mtl) {
+            parent.traverse((o) => {
+                if (o.name == type ) {
+                    o.traverse((child) =>{
+                        
+                        if (child.isMesh) {
+                            child.material = mtl;
+                        }
+
+                    })
+                }
+            });
         },
 
 
