@@ -129,10 +129,10 @@ export default {
                             self.setTextures(child)
                             break;
                         case 'facultad':             
-                            console.log(child)
+                            //console.log(child)
                             break;
                         case 'carrera':             
-                            console.log(child)
+                            //console.log(child)
                             break;
                         default:             
                             break;
