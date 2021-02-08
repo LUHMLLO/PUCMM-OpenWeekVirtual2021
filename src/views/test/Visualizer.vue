@@ -14,12 +14,10 @@
 
 <script>
 import * as THREE from 'three';
+import { HalfFloatType } from 'three';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
-//import {EffectComposer} from 'three/examples/jsm/postprocessing/EffectComposer.js';
-//import {RenderPass} from 'three/examples/jsm/postprocessing/RenderPass.js';
-//import {BloomPass} from 'three/examples/jsm/postprocessing/BloomPass.js';
-//import {FilmPass} from 'three/examples/jsm/postprocessing/FilmPass.js';
+import { BloomEffect, EffectComposer, EffectPass, RenderPass} from "postprocessing";
 export default {
     name: 'Visualizer',
     data(){
@@ -32,6 +30,7 @@ export default {
             controls: null,
             dirLight: null,
             spotLight: null,
+            composer: null,
             model: null,
             model_children: [],
             model_tv1: null,
@@ -64,17 +63,25 @@ export default {
         
         setScene: function(){
             this.scene = new THREE.Scene();
-            this.scene.background = new THREE.Color( 0xefebe9 )
+            this.scene.background = new THREE.Color(0xe8f5e9)
         },
 
         setRender: function(){
-            this.renderer = new THREE.WebGLRenderer( { antialias: true, canvas: this.canvas,  } );
-			this.renderer.setPixelRatio( window.devicePixelRatio );
+            this.renderer = new THREE.WebGLRenderer( {
+                 canvas: this.canvas,
+                 powerPreference: "high-performance",
+                 antialias: true,
+                 stencil: false,
+                 depth: false, 
+                 alpha: false
+                 } );
+			this.renderer.setPixelRatio( window.devicePixelRatio * 1.25 );
 			this.renderer.setSize( window.innerWidth, window.innerHeight );
 			this.renderer.outputEncoding = THREE.sRGBEncoding;
             this.renderer.toneMapping = THREE.ReinhardToneMapping;
             this.renderer.toneMappingExposure = 0.70;
             this.renderer.shadowMap.enabled = true;
+            this.renderer.shadowMap.type = THREE.PCFSoftShadowMap
 			this.canvas_wrapper.appendChild( this.renderer.domElement );
         },
 
@@ -108,6 +115,20 @@ export default {
             this.dirLight.shadow.mapSize.width = 1024*4;
             this.dirLight.shadow.mapSize.height = 1024*4;
             this.scene.add( this.dirLight );
+        },
+
+        setPostProcessing: function(){
+            this.composer = new EffectComposer(this.renderer, {frameBufferType: HalfFloatType});
+            this.composer.addPass(new RenderPass(this.scene, this.camera));
+            
+            const bloomEffect = new BloomEffect();
+            bloomEffect.blur = 0.2;
+            bloomEffect.intensity = 0.2;
+            bloomEffect.filter = true;
+            
+            const effectPass = new EffectPass(this.camera,bloomEffect);
+            effectPass.renderToScreen = true;
+            this.composer.addPass(effectPass);
         },
 
         setModel: function(){
@@ -194,7 +215,8 @@ export default {
 
         animate: function(){            
             requestAnimationFrame(this.animate);
-            this.renderer.render(this.scene, this.camera);
+            this.composer.render();
+            //this.renderer.render(this.scene, this.camera);
             this.controls.update();
         },
         onWindowsResize: function(){
@@ -211,6 +233,7 @@ export default {
             await this.setCamera(),
             await this.setControls(),
             await this.setLights(),
+            await this.setPostProcessing(),
             await this.setModel(),
             this.animate()
         }
