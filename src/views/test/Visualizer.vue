@@ -17,7 +17,6 @@ import * as THREE from 'three';
 import { HalfFloatType } from 'three';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
-//import { FXAAShader } from 'three/examples/jsm/shaders/FXAAShader.js';
 import { BloomEffect, EffectComposer, EffectPass, RenderPass} from "postprocessing";
 export default {
     name: 'Visualizer',
@@ -38,13 +37,18 @@ export default {
             model_children: [],
             model_tv1: null,
             model_tv2: null,
+            
+            raycaster: null,
+            mouse: null,
+            intersected: null,
         }
     },
     created(){
         window.addEventListener("resize", this.onWindowsResize);
     },
-    mounted(){
-        this.createInstance()
+    async mounted(){
+        //let self = this;
+        await this.createInstance()
     },
     destroyed() {
         window.removeEventListener("resize", this.onWindowsResize);
@@ -219,6 +223,24 @@ export default {
                     })
                 }
             });
+        },
+
+        intersects: function(){
+            /*
+            document.querySelector('canvas').addEventListener('click',function(){
+                self.intersects()
+            })
+            */
+            let self = this;
+            
+            self.raycaster = new THREE.Raycaster();
+            self.mouse = new THREE.Vector2();
+
+            self.raycaster.setFromCamera( self.mouse, self.camera );
+            self.intersected = self.raycaster.intersectObjects( self.scene.children, true  );
+            self.intersected.forEach(obj => {
+                console.log(obj)
+            })
         },
 
 
