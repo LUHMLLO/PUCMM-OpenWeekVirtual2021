@@ -3,7 +3,7 @@
 
         <Navbar/>
 
-        <div class="wh-50 vw-100">
+        <div class="vw:h-500 vw:w-1000 p-relative">
             <div class="image-wrapper image-background">
                 <img :src="imagePath" :alt="'room-'+this.$route.meta.scene">
             </div>      

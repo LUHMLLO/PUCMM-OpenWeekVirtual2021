@@ -2,40 +2,40 @@
     <div id="Welcome">
         <Navbar/>
 
-        <div class="cover vh-40 overflow-hidden">
-            <div class="image-wrapper">
+        <div class="vh:h-500 overflow-hidden p-relative">
+            <div class="image-wrapper sm:p-absolute top left sm:w-100 sm:h-100">
                 <img src="../../assets/welcome/demoheader2.png" alt="demoheadre">
             </div>
         </div>
 
-        <section class="padding-y-15 bg-grey-lighten-3">
+        <section class="p-y-15" :class="[theme.secondary_background]">
             <div class="container">
                 <NavbarLinks/>
             </div>
         </section>
 
-        <section class="section">
+        <section class="p-y-50">
             <div class="container">
-                <div class="row row-adjust">
+                <div class="row offset-x-15">
                     <router-link to="/santiago" class="col-6 sm:col-12">
-                        <div class="bg-amber bg-blue-darken-2-hover color-baby-powder">
-                            <div class="image-wrapper padding-25">
+                        <div :class="[theme.accent_background,theme.secondary_color]">
+                            <div class="image-wrapper p-25">
                                 <img src="@/assets/welcome/campus-PUCMM-Santiago-0038.jpg" alt="">
                             </div>
-                            <div class="padding-x-25 padding-bottom-25">
-                                <h6>CENTRO MULTI USOS</h6>
-                                <small>CAMPUS SANTIAGO</small>
+                            <div class="p-x-25 pb-25">
+                                <h6 class="font-sm mb-0">CENTRO MULTI USOS</h6>
+                                <small class="font-xs">CAMPUS SANTIAGO</small>
                             </div>
                         </div>
                     </router-link>
                     <router-link to="/santodomingo" class="col-6 sm:col-12">
-                        <div class="bg-amber bg-blue-darken-2-hover color-baby-powder">
-                            <div class="image-wrapper padding-25">
+                        <div :class="[theme.accent_background,theme.secondary_color]">
+                            <div class="image-wrapper p-25">
                                 <img src="@/assets/welcome/santodomingo.jpg" alt="">
                             </div>
-                            <div class="padding-x-25 padding-bottom-25">
-                                <h6>EDIFICIO PRINCIPAL</h6>
-                                <small>CAMPUS SANTO DOMINGO</small>
+                            <div class="p-x-25 pb-25">
+                                <h6 class="font-sm mb-0">EDIFICIO PRINCIPAL</h6>
+                                <small class="font-xs">CAMPUS SANTO DOMINGO</small>
                             </div>
                         </div>
                     </router-link>

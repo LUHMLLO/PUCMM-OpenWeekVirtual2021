@@ -4,7 +4,7 @@
         <Navbar class="p-absolute top left w-100"/>
 
         <div id="visualizer-wrapper" class="h-100 w-100">
-            <canvas id="threejs" class="vh-100 vw-100"></canvas>
+            <canvas id="threejs" class="vh:h-1000 vw:w-1000"></canvas>
         </div>
 
         <Footer class="p-absolute bottom left w-100"/>
