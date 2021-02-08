@@ -16,8 +16,10 @@
 import * as THREE from 'three';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
-//import { ColladaLoader } from 'three/examples/jsm/loaders/ColladaLoader.js';
-//import { OBJLoader } from 'three/examples/jsm/loaders/OBJLoader.js';
+//import {EffectComposer} from 'three/examples/jsm/postprocessing/EffectComposer.js';
+//import {RenderPass} from 'three/examples/jsm/postprocessing/RenderPass.js';
+//import {BloomPass} from 'three/examples/jsm/postprocessing/BloomPass.js';
+//import {FilmPass} from 'three/examples/jsm/postprocessing/FilmPass.js';
 export default {
     name: 'Visualizer',
     data(){
@@ -29,7 +31,7 @@ export default {
             camera: null,
             controls: null,
             dirLight: null,
-
+            spotLight: null,
             model: null,
             model_children: [],
             model_tv1: null,
@@ -44,6 +46,9 @@ export default {
     },
     destroyed() {
         window.removeEventListener("resize", this.onWindowsResize);
+      window.location.reload()
+    },
+    updated(){
     },
     computed:{
         computed_childs: function() {
@@ -59,7 +64,7 @@ export default {
         
         setScene: function(){
             this.scene = new THREE.Scene();
-            this.scene.background = new THREE.Color( 0xbfe3dd )
+            this.scene.background = new THREE.Color( 0xefebe9 )
         },
 
         setRender: function(){
@@ -67,6 +72,9 @@ export default {
 			this.renderer.setPixelRatio( window.devicePixelRatio );
 			this.renderer.setSize( window.innerWidth, window.innerHeight );
 			this.renderer.outputEncoding = THREE.sRGBEncoding;
+            this.renderer.toneMapping = THREE.ReinhardToneMapping;
+            this.renderer.toneMappingExposure = 0.70;
+            this.renderer.shadowMap.enabled = true;
 			this.canvas_wrapper.appendChild( this.renderer.domElement );
         },
 
@@ -92,9 +100,13 @@ export default {
         },
 
         setLights: function(){
-            this.scene.add( new THREE.HemisphereLight( 0xffffff, 0x000000, 0.4 ) );
-			this.dirLight = new THREE.DirectionalLight( 0xffffff, 1 );
-			this.dirLight.position.set( 5, 2, 8 );
+            this.scene.add( new THREE.HemisphereLight( 0x448aff, 0x795548, 1.75 ) );
+			this.dirLight = new THREE.DirectionalLight(0xf8f8f8, 4.50);
+            this.dirLight.position.set(-50,50,50);
+            this.dirLight.castShadow = true;
+            this.dirLight.shadow.bias = -0.0001;
+            this.dirLight.shadow.mapSize.width = 1024*4;
+            this.dirLight.shadow.mapSize.height = 1024*4;
             this.scene.add( this.dirLight );
         },
 
@@ -119,7 +131,13 @@ export default {
                 self.camera.position.z += size;
                 self.camera.updateProjectionMatrix();
                 self.camera.lookAt(center);
-                
+
+                self.model.traverse(child => { if ( child.isMesh ) {
+                    child.castShadow = true; 
+                    child.receiveShadow = true;
+                    if(child.material.map) child.material.map.anisotropy = 16; 
+                }});
+
                 self.model.traverse(child => {
                     switch(child.name){
                         case 'tv1':
