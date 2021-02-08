@@ -17,6 +17,7 @@ import * as THREE from 'three';
 import { HalfFloatType } from 'three';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
+//import { FXAAShader } from 'three/examples/jsm/shaders/FXAAShader.js';
 import { BloomEffect, EffectComposer, EffectPass, RenderPass} from "postprocessing";
 export default {
     name: 'Visualizer',
@@ -31,6 +32,8 @@ export default {
             dirLight: null,
             spotLight: null,
             composer: null,
+            texture: null,
+            material: null,
             model: null,
             model_children: [],
             model_tv1: null,
@@ -73,7 +76,7 @@ export default {
                  antialias: true,
                  stencil: false,
                  depth: false, 
-                 alpha: false
+                 alpha: true
                  } );
 			this.renderer.setPixelRatio( window.devicePixelRatio * 1.25 );
 			this.renderer.setSize( window.innerWidth, window.innerHeight );
@@ -120,6 +123,11 @@ export default {
         setPostProcessing: function(){
             this.composer = new EffectComposer(this.renderer, {frameBufferType: HalfFloatType});
             this.composer.addPass(new RenderPass(this.scene, this.camera));
+
+            //const fxaaPass = new ShaderPass( FXAAShader );
+            //let pixelRatio = this.renderer.getPixelRatio();
+            //fxaaPass.uniforms[ 'resolution' ].value.x = 1 / ( window.innerWidth * pixelRatio );
+            //fxaaPass.uniforms[ 'resolution' ].value.y = 1 / ( window.innerHeight * pixelRatio );
             
             const bloomEffect = new BloomEffect();
             bloomEffect.blur = 0.2;
@@ -186,16 +194,17 @@ export default {
         },
 
         setTextures: function (child) {
-            let texture = new THREE.TextureLoader().load('https://pucmm-open-week.s3.us-east-2.amazonaws.com/middle_0ab3851b40.png');
-            
-            
-            let material = new THREE.MeshPhongMaterial({
-                map: texture,
+            this.texture = new THREE.TextureLoader().load('https://pucmm-open-week.s3.us-east-2.amazonaws.com/middle_0ab3851b40.png');
+
+            this.material = new THREE.MeshPhongMaterial({
+                map: this.texture,
                 shininess: 10
             });
-            material.side = THREE.DoubleSide;
+            this.material.side = THREE.DoubleSide;
             
-            this.setMaterial(this.model, child.name, material);
+            this.material.map.needsUpdate = false;
+            
+            this.setMaterial(this.model, child.name, this.material);
         },
 
         setMaterial: function (parent, type, mtl) {
@@ -216,7 +225,6 @@ export default {
         animate: function(){            
             requestAnimationFrame(this.animate);
             this.composer.render();
-            //this.renderer.render(this.scene, this.camera);
             this.controls.update();
         },
         onWindowsResize: function(){
