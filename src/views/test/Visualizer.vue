@@ -199,7 +199,7 @@ export default {
 
         setTextures: function (child) {
             this.texture = new THREE.TextureLoader().load('https://pucmm-open-week.s3.us-east-2.amazonaws.com/middle_0ab3851b40.png');
-
+            this.texture.encoding = THREE.sRGBEncoding
             this.material = new THREE.MeshPhongMaterial({
                 map: this.texture,
                 shininess: 10
