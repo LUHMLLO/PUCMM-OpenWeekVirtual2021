@@ -1,52 +1,53 @@
-import Vue from 'vue'
-import VueRouter from 'vue-router'
-Vue.use(VueRouter)
+import Vue from "vue";
+import VueRouter from "vue-router";
+Vue.use(VueRouter);
 
-import santiago_routes from './santiago.js'
+import santiago_routes from "./santiago.js";
+import santodomingo_routes from "./santodomingo.js";
 
+const routes = [];
 
-const routes = []
-
-routes.push(  
-  {
-    path: '/',
-    alias: ['/bienvenida','/cover'],
-    name: 'Welcome',
-    component: () => import(/* webpackChunkName: "rooms" */ '@/views/rooms/Welcome.vue'),
+routes.push({
+  path: "/",
+  alias: ["/bienvenida", "/cover"],
+  name: "Welcome",
+  component: () => import(/* webpackChunkName: "rooms" */ "@/views/rooms/welcome/Welcome.vue"),
+  meta: {
+    scene: "err404",
+    type: "welcome",
   },
-)
-routes.push(  
-  {
-    path: '/visualizer',
-    name: 'Visualizer',
-    component: () => import(/* webpackChunkName: "test" */ '@/views/test/Visualizer.vue'),
-    meta: {
-      type: 'stand'
-    }
+});
+routes.push({
+  path: "/visualizer",
+  name: "Visualizer",
+  component: () => import(/* webpackChunkName: "test" */ "@/views/test/Visualizer.vue"),
+  meta: {
+    type: "stand",
   },
-)
+});
 
-santiago_routes.routes.forEach(route => {
-  routes.push(route)
-})
+santiago_routes.routes.forEach((route) => {
+  routes.push(route);
+});
 
-routes.push(  
-  {
-    path: '/*',
-    name: 'err404',
-    component: () => import(/* webpackChunkName: "rooms" */ '@/views/rooms/err404.vue'),
-    meta:{
-      scene: 'err404',
-    }
+santodomingo_routes.routes.forEach((route) => {
+  routes.push(route);
+});
+
+routes.push({
+  path: "/*",
+  name: "err404",
+  component: () => import(/* webpackChunkName: "rooms" */ "@/views/rooms/welcome/err404.vue"),
+  meta: {
+    scene: "err404",
+    type: "welcome",
   },
-)
-
-
+});
 
 const router = new VueRouter({
-  mode: 'history',
+  mode: "history",
   base: process.env.BASE_URL,
-  routes
-})
+  routes,
+});
 
-export default router
+export default router;

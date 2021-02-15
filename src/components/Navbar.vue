@@ -4,7 +4,7 @@
             <div class="navbar-content">
 
                 <div class="navbar-section">
-                    <div class="vw:w-90 vw:h-30 overflow-hidden">
+                    <div class="width-90 overflow-hidden">
                         <div class="image-wrapper">
                             <img src="@/assets/brand/logo.png" alt="logo">
                         </div>

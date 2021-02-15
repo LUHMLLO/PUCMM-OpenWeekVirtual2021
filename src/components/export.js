@@ -3,6 +3,7 @@ Vue.mixin({
     components:{
         Navbar:()=>import('@/components/Navbar'),
         Footer:()=>import('@/components/Footer'),
+        NavigationBottom:()=>import('@/components/Navigation_Bottom'),
     }
 })
 Vue.mixin({

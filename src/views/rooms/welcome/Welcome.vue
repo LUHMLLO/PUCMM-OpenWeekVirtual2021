@@ -4,7 +4,7 @@
 
         <div class="vh:h-500 overflow-hidden p-relative">
             <div class="image-wrapper sm:p-absolute top left sm:w-100 sm:h-100">
-                <img src="../../assets/welcome/demoheader2.png" alt="demoheadre">
+                <img src="@/assets/welcome/demoheader2.png" alt="demoheadre">
             </div>
         </div>
 

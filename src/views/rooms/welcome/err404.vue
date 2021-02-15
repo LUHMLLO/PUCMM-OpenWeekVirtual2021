@@ -3,7 +3,7 @@
     <Navbar/>
     <div class="p-y-50 vh:h-1000">
         <div class="container">
-            <h1 class="font-xxl">
+            <h1 class="font-4xl">
                 404
             </h1>
         </div>

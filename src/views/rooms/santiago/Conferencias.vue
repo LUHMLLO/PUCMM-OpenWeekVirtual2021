@@ -1,8 +1,5 @@
 <template>
-    <RoomsLayout>
-
-
-    </RoomsLayout>
+<div></div>
 </template>
 
 <script>
