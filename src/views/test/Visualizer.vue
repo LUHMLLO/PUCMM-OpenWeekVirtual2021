@@ -21,7 +21,7 @@ import { RenderPass } from "three/examples/jsm/postprocessing/RenderPass.js";
 import { OutlinePass } from "three/examples/jsm/postprocessing/OutlinePass.js";
 import { ShaderPass } from "three/examples/jsm/postprocessing/ShaderPass.js";
 import { FXAAShader } from "three/examples/jsm/shaders/FXAAShader.js";
-import { UnrealBloomPass } from "three/examples/jsm/postprocessing/UnrealBloomPass.js";
+//import { UnrealBloomPass } from "three/examples/jsm/postprocessing/UnrealBloomPass.js";
 ////////////////////////////////////////////////////////////////////////////////////////
 export default {
   name: "Visualizer",
@@ -49,7 +49,7 @@ export default {
   },
   created() {
     window.addEventListener("resize", this.onWindowsResize);
-    window.addEventListener("mousemove", this.intersects_OnMouseMove, false);
+    window.addEventListener("pointermove", this.intersects_OnPointerMove, false);
   },
   async mounted() {
     //let self = this;
@@ -60,9 +60,6 @@ export default {
     window.location.reload();
   },
   computed: {
-    computed_childs: function () {
-      return this.model_children;
-    },
     DevicePixelRatio_G() {
       let ratio = 1;
       // To account for zoom, change to use deviceXDPI instead of systemXDPI
@@ -100,7 +97,7 @@ export default {
       this.renderer.setSize(this.canvas_wrapper.clientWidth, this.canvas_wrapper.clientHeight);
       this.renderer.outputEncoding = THREE.sRGBEncoding;
       this.renderer.toneMapping = THREE.ReinhardToneMapping;
-      this.renderer.toneMappingExposure = 2;
+      this.renderer.toneMappingExposure = 2.5;
       this.renderer.shadowMap.enabled = true;
       this.renderer.shadowMap.type = THREE.PCFSoftShadowMap;
       this.renderer.autoClear = false;
@@ -125,7 +122,11 @@ export default {
       this.controls.minAzimuthAngle = -Math.PI * 0.3;
 
       this.controls.minDistance = 2; //2
-      this.controls.maxDistance = 6; //5
+      this.controls.maxDistance = 5; //5
+      
+      this.controls.enableRotate = true;
+      this.controls.enableZoom = false;
+      
     },
 
     setLights: function () {
@@ -144,12 +145,12 @@ export default {
       this.composer.addPass(new RenderPass(this.scene, this.camera));
 
       this.outlinePass = new OutlinePass(new THREE.Vector2(window.innerWidth, window.innerHeight), this.scene, this.camera);
-      this.outlinePass.visibleEdgeColor.set(0x000000);
-      this.outlinePass.hiddenEdgeColor.set(0xff0000);
-      this.outlinePass.edgeStrength = 10;
+      this.outlinePass.visibleEdgeColor.set(0xf8f8f8);
+      this.outlinePass.hiddenEdgeColor.set(0x030303);
+      this.outlinePass.edgeStrength = 5;
       this.outlinePass.edgeGlow = 1;
-      this.outlinePass.edgeThickness = 4;
-      this.outlinePass.pulsePeriod = 0;
+      this.outlinePass.edgeThickness = 1;
+      this.outlinePass.pulsePeriod = 5;
       this.composer.addPass(this.outlinePass);
 
       const effectFXAA = new ShaderPass(FXAAShader);
@@ -157,11 +158,6 @@ export default {
       effectFXAA.uniforms["resolution"].value.y = 1 / (this.canvas_wrapper.clientHeight * this.DevicePixelRatio_G);
       effectFXAA.renderToScreen = true;
       this.composer.addPass(effectFXAA);
-
-      const unrealBloomPass = new UnrealBloomPass();
-      unrealBloomPass.blur = 0;
-      unrealBloomPass.strength = 0;
-      //this.composer.addPass(unrealBloomPass);
     },
 
     setModel: function () {
@@ -276,7 +272,8 @@ export default {
         this.animate();
     },
 
-    intersects_OnMouseMove: function (event) {
+    intersects_OnPointerMove: function (event) {
+      event.preventDefault();
       let raycaster = new THREE.Raycaster();
       let mouse = new THREE.Vector2();
       mouse.x = (event.clientX / this.canvas_wrapper.clientWidth) * 2 - 1;
@@ -285,13 +282,21 @@ export default {
       raycaster.setFromCamera(mouse, this.camera);
 
       let intersects = raycaster.intersectObjects(this.model.children);
+      let obj;
 
       if (intersects.length > 0) {
-        var obj = intersects[0].object;
-        console.log(obj.name);
-        this.outlinePass.selectedObjects = obj;
         document.querySelector("html,body").style.cursor = "pointer";
+        let selectedObject = [];
+        obj = intersects[0].object;
+        selectedObject.push(obj)
+        this.outlinePass.selectedObjects = selectedObject;
       }
+      else{
+        document.querySelector("html,body").style.cursor = "default";
+        obj = null;
+      } 
+
+
     }
   }
 };
