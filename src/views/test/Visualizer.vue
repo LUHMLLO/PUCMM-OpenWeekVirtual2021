@@ -12,11 +12,17 @@
 
 <script>
 import * as THREE from "three";
-import { HalfFloatType } from "three";
 import { OrbitControls } from "three/examples/jsm/controls/OrbitControls.js";
 import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
-import { BloomEffect, EffectComposer, EffectPass, RenderPass } from "postprocessing";
-import { OutlinePass } from "three/examples/js/postprocessing/OutlinePass.js";
+////////////////////////////////////////////////////////////////////////////////////////
+import { EffectComposer } from "three/examples/jsm/postprocessing/EffectComposer.js";
+//import { HalfFloatType } from "three";
+import { RenderPass } from "three/examples/jsm/postprocessing/RenderPass.js";
+import { OutlinePass } from "three/examples/jsm/postprocessing/OutlinePass.js";
+import { ShaderPass } from "three/examples/jsm/postprocessing/ShaderPass.js";
+import { FXAAShader } from "three/examples/jsm/shaders/FXAAShader.js";
+import { UnrealBloomPass } from "three/examples/jsm/postprocessing/UnrealBloomPass.js";
+////////////////////////////////////////////////////////////////////////////////////////
 export default {
   name: "Visualizer",
   data() {
@@ -29,21 +35,21 @@ export default {
       controls: null,
       dirLight: null,
       spotLight: null,
+
       composer: null,
+      outlinePass: null,
+
       texture: null,
       material: null,
       model: null,
       model_children: [],
       model_tv1: null,
-      model_tv2: null,
-      raycaster: null,
-      mouse: null,
-      intersected: null
+      model_tv2: null
     };
   },
   created() {
     window.addEventListener("resize", this.onWindowsResize);
-    window.addEventListener("mousemove", this.intersectedMouseMove, false);
+    window.addEventListener("mousemove", this.intersects_OnMouseMove, false);
   },
   async mounted() {
     //let self = this;
@@ -53,7 +59,6 @@ export default {
     window.removeEventListener("resize", this.onWindowsResize);
     window.location.reload();
   },
-  updated() {},
   computed: {
     computed_childs: function () {
       return this.model_children;
@@ -86,7 +91,7 @@ export default {
       this.renderer = new THREE.WebGLRenderer({
         canvas: this.canvas,
         powerPreference: "high-performance",
-        antialias: true,
+        antialias: false,
         stencil: false,
         depth: false,
         alpha: true
@@ -95,9 +100,10 @@ export default {
       this.renderer.setSize(this.canvas_wrapper.clientWidth, this.canvas_wrapper.clientHeight);
       this.renderer.outputEncoding = THREE.sRGBEncoding;
       this.renderer.toneMapping = THREE.ReinhardToneMapping;
-      this.renderer.toneMappingExposure = 0.7;
+      this.renderer.toneMappingExposure = 2;
       this.renderer.shadowMap.enabled = true;
       this.renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+      this.renderer.autoClear = false;
       this.canvas_wrapper.appendChild(this.renderer.domElement);
     },
 
@@ -134,28 +140,28 @@ export default {
     },
 
     setPostProcessing: function () {
-      this.composer = new EffectComposer(this.renderer, {
-        frameBufferType: HalfFloatType
-      });
+      this.composer = new EffectComposer(this.renderer);
       this.composer.addPass(new RenderPass(this.scene, this.camera));
 
-      //const fxaaPass = new ShaderPass( FXAAShader );
-      //let pixelRatio = this.renderer.getPixelRatio();
-      //fxaaPass.uniforms[ 'resolution' ].value.x = 1 / ( window.innerWidth * pixelRatio );
-      //fxaaPass.uniforms[ 'resolution' ].value.y = 1 / ( window.innerHeight * pixelRatio );
+      this.outlinePass = new OutlinePass(new THREE.Vector2(window.innerWidth, window.innerHeight), this.scene, this.camera);
+      this.outlinePass.visibleEdgeColor.set(0x000000);
+      this.outlinePass.hiddenEdgeColor.set(0xff0000);
+      this.outlinePass.edgeStrength = 10;
+      this.outlinePass.edgeGlow = 1;
+      this.outlinePass.edgeThickness = 4;
+      this.outlinePass.pulsePeriod = 0;
+      this.composer.addPass(this.outlinePass);
 
-      const outlinePass = new OutlinePass(new THREE.Vector2(this.canvas_wrapper.clientWidth, this.canvas_wrapper.clientHeight), this.scene, this.camera);
-      outlinePass.renderToScreen = true;
-      this.composer.addPass( outlinePass );
+      const effectFXAA = new ShaderPass(FXAAShader);
+      effectFXAA.uniforms["resolution"].value.x = 1 / (this.canvas_wrapper.clientWidth * this.DevicePixelRatio_G);
+      effectFXAA.uniforms["resolution"].value.y = 1 / (this.canvas_wrapper.clientHeight * this.DevicePixelRatio_G);
+      effectFXAA.renderToScreen = true;
+      this.composer.addPass(effectFXAA);
 
-      const bloomEffect = new BloomEffect();
-      bloomEffect.blur = 0.2;
-      bloomEffect.intensity = 0.2;
-      bloomEffect.filter = true;
-
-      const effectPass = new EffectPass(this.camera, bloomEffect);
-      effectPass.renderToScreen = true;
-      this.composer.addPass(effectPass);
+      const unrealBloomPass = new UnrealBloomPass();
+      unrealBloomPass.blur = 0;
+      unrealBloomPass.strength = 0;
+      //this.composer.addPass(unrealBloomPass);
     },
 
     setModel: function () {
@@ -209,6 +215,7 @@ export default {
           });
 
           self.scene.add(self.model);
+          //self.outlinePass.selectedObjects = self.model.children
         },
         undefined,
         function (error) {
@@ -243,30 +250,10 @@ export default {
       });
     },
 
-    intersects: function () {
-      let self = this;      
-      this.raycaster = new THREE.Raycaster(),
-      this.mouse = new THREE.Vector2(),
-      // update the picking ray with the camera and mouse position
-      this.raycaster.setFromCamera(this.mouse, this.camera);
-      // calculate objects intersecting the picking ray
-      this.intersected = this.raycaster.intersectObjects(this.scene.children);
-
-      for (let i = 0; i < this.intersected.length; i++) {
-        self.intersected[i].object.material.color.set(0xff0000);
-        console.log("intersected")
-        console.log(self.intersected[i].object)
-      }
-    },
-    intersectedMouseMove: function (event) {
-      // calculate mouse position in normalized device coordinates
-      // (-1 to +1) for both components
-      this.mouse.x = (event.clientX /this.canvas_wrapper.clientWidth) * 2 - 1;
-      this.mouse.y = -(event.clientY / this.canvas_wrapper.clientHeight) * 2 + 1;
-    },
-
     animate: function () {
       requestAnimationFrame(this.animate);
+      this.renderer.clear();
+      this.composer.render();
       this.composer.render();
       this.controls.update();
     },
@@ -286,8 +273,25 @@ export default {
         await this.setLights(),
         await this.setPostProcessing(),
         await this.setModel(),
-        await this.intersects(),
         this.animate();
+    },
+
+    intersects_OnMouseMove: function (event) {
+      let raycaster = new THREE.Raycaster();
+      let mouse = new THREE.Vector2();
+      mouse.x = (event.clientX / this.canvas_wrapper.clientWidth) * 2 - 1;
+      mouse.y = -(event.clientY / this.canvas_wrapper.clientHeight) * 2 + 1;
+
+      raycaster.setFromCamera(mouse, this.camera);
+
+      let intersects = raycaster.intersectObjects(this.model.children);
+
+      if (intersects.length > 0) {
+        var obj = intersects[0].object;
+        console.log(obj.name);
+        this.outlinePass.selectedObjects = obj;
+        document.querySelector("html,body").style.cursor = "pointer";
+      }
     }
   }
 };
