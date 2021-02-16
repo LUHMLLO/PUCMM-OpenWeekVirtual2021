@@ -111,9 +111,14 @@ export default {
 
     setControls: function () {
       this.controls = new OrbitControls(this.camera, this.renderer.domElement);
+
+      this.controls.enableRotate = true;
+      this.controls.enableZoom = true;
       this.controls.enablePan = false;
       this.controls.enableDamping = true;
-      this.controls.dampingFactor = 0.1;
+
+      this.controls.dampingFactor = 0.5;
+      //this.controls.rotateSpeed = 0.5;
 
       this.controls.minPolarAngle = Math.PI / 2;
       this.controls.maxPolarAngle = Math.PI / 2;
@@ -123,9 +128,8 @@ export default {
 
       this.controls.minDistance = 2; //2
       this.controls.maxDistance = 5; //5
-      
-      this.controls.enableRotate = true;
-      this.controls.enableZoom = false;
+
+      //this.controls.mouseButtons = {RIGHT: THREE.MOUSE.LEFT, MIDDLE: THREE.MOUSE.MIDDLE, LEFT: THREE.MOUSE.RIGHT};
       
     },
 
