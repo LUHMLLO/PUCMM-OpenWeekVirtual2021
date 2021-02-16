@@ -13,6 +13,8 @@ export default {
       switch(this.$route.meta.type){
         case "welcome":
           return "div";
+        case "visualizer":
+          return "div";
         default:
           return RoomsLayout;
       }

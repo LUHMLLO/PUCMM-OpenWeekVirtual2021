@@ -128,7 +128,7 @@ export default {
       this.controls.minAzimuthAngle = -Math.PI * 0.3;
 
       this.controls.minDistance = 2; //2
-      this.controls.maxDistance = 10; //5
+      this.controls.maxDistance = 6; //5
     },
 
     setLights: function () {

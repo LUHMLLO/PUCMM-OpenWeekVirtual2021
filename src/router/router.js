@@ -19,10 +19,11 @@ routes.push({
 });
 routes.push({
   path: "/visualizer",
+  alias: ['/santiago/visualizer','/santodomingo/visualizer'],
   name: "Visualizer",
   component: () => import(/* webpackChunkName: "test" */ "@/views/test/Visualizer.vue"),
   meta: {
-    type: "stand",
+    type: "visualizer",
   },
 });
 

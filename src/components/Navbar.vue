@@ -1,14 +1,14 @@
 <template>
-    <div id="navbar" class="navbar p-y-10" :class="[theme.secondary_background]">
+    <div id="navbar" class="navbar p-y-10 depth-6-grey-lighten-2" :class="[theme.secondary_background]">
         <div class="container">
             <div class="navbar-content">
 
                 <div class="navbar-section">
-                    <div class="width-90 overflow-hidden">
+                    <router-link to="/" class="width-90 overflow-hidden">
                         <div class="image-wrapper">
                             <img src="@/assets/brand/logo.png" alt="logo">
                         </div>
-                    </div>
+                    </router-link>
                     
                     <NavbarLinks class="pl-25 sm:d-none" v-if="this.$route.name !== 'Welcome'"/>
 

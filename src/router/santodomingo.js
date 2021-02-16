@@ -31,7 +31,7 @@ exports.routes = [
     meta: {
       type: type,
       city: city,
-      scene: "lobby",
+      scene: "conferencias",
     },
   },
 
@@ -42,7 +42,7 @@ exports.routes = [
     meta: {
       type: type,
       city: city,
-      scene: "lobby",
+      scene: "exhibicion",
     },
   },
 ];
