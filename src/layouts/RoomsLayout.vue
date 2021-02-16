@@ -20,16 +20,12 @@ export default {
   computed: {
     imagePath: function () {
       switch (this.$route.meta.type) {
-        case "welcome":
-          return;
+        case "room":
+          return require("@/assets/rooms/" + this.$route.meta.city + "/" + this.$route.meta.scene + ".png");
         default:
-          return require("@/assets/rooms/" +
-            this.$route.meta.city +
-            "/" +
-            this.$route.meta.scene +
-            ".png");
+          return "";
       }
-    },
-  },
+    }
+  }
 };
 </script>
