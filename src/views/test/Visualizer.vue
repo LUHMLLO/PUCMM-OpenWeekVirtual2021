@@ -20,8 +20,11 @@ import { EffectComposer } from "three/examples/jsm/postprocessing/EffectComposer
 import { RenderPass } from "three/examples/jsm/postprocessing/RenderPass.js";
 import { OutlinePass } from "three/examples/jsm/postprocessing/OutlinePass.js";
 import { ShaderPass } from "three/examples/jsm/postprocessing/ShaderPass.js";
+import { SMAAPass } from "three/examples/jsm/postprocessing/SMAAPass.js";
 import { FXAAShader } from "three/examples/jsm/shaders/FXAAShader.js";
-//import { UnrealBloomPass } from "three/examples/jsm/postprocessing/UnrealBloomPass.js";
+import { GammaCorrectionShader } from "three/examples/jsm/shaders/GammaCorrectionShader.js";
+//import { SSAOShader } from "three/examples/jsm/shaders/SSAOShader.js";
+import { UnrealBloomPass } from "three/examples/jsm/postprocessing/UnrealBloomPass.js";
 ////////////////////////////////////////////////////////////////////////////////////////
 
 export default {
@@ -103,7 +106,7 @@ export default {
       this.renderer.setSize(this.canvas_wrapper.clientWidth, this.canvas_wrapper.clientHeight);
       this.renderer.outputEncoding = THREE.sRGBEncoding;
       this.renderer.toneMapping = THREE.ReinhardToneMapping;
-      this.renderer.toneMappingExposure = 2.5;
+      this.renderer.toneMappingExposure = 1;
       this.renderer.shadowMap.enabled = true;
       this.renderer.shadowMap.type = THREE.PCFSoftShadowMap;
       this.renderer.autoClear = false;
@@ -153,7 +156,7 @@ export default {
       this.composer = new EffectComposer(this.renderer);
       this.composer.addPass(new RenderPass(this.scene, this.camera));
 
-      this.outlinePass = new OutlinePass(new THREE.Vector2(window.innerWidth, window.innerHeight), this.scene, this.camera);
+      this.outlinePass = new OutlinePass(new THREE.Vector2(this.canvas_wrapper.clientWidth, this.canvas_wrapper.clientHeight), this.scene, this.camera);
       this.outlinePass.visibleEdgeColor.set(0xf8f8f8);
       this.outlinePass.hiddenEdgeColor.set(0x030303);
       this.outlinePass.edgeStrength = 5;
@@ -167,6 +170,16 @@ export default {
       effectFXAA.uniforms["resolution"].value.y = 1 / (this.canvas_wrapper.clientHeight * this.DevicePixelRatio_G);
       effectFXAA.renderToScreen = true;
       this.composer.addPass(effectFXAA);
+
+      const smaapass = new SMAAPass(this.canvas_wrapper.clientWidth, this.canvas_wrapper.clientHeight);
+      smaapass.renderToScreen = true;
+      this.composer.addPass(smaapass);
+
+      const bloomPass = new UnrealBloomPass(new THREE.Vector2(this.canvas_wrapper.clientWidth, this.canvas_wrapper.clientHeight), 0.05, 0, 0);
+      bloomPass.renderToScreen = true;
+      this.composer.addPass(bloomPass);
+      
+      this.composer.addPass(new ShaderPass(GammaCorrectionShader));
     },
 
     setModel: function () {
