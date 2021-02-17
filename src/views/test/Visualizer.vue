@@ -57,7 +57,7 @@ export default {
     window.addEventListener("resize", this.onWindowsResize);
     window.addEventListener("pointermove", this.intersects_OnPointerMove, false);
     window.addEventListener(
-      "click",
+      "pointerdown",
       function () {
         self.zoomToSelection(self.obj);
       },
@@ -335,7 +335,7 @@ export default {
 
           const direction = this.controls.target.clone().sub(this.camera.position).normalize().multiplyScalar(distance);
 
-          this.controls.maxDistance = distance * 2;
+          this.controls.maxDistance = distance * 0;
           this.controls.target.copy(center);
 
           this.camera.near = distance / 100;
