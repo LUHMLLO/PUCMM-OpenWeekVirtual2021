@@ -39,6 +39,10 @@ export default {
       composer: null,
       outlinePass: null,
 
+      intersects: null,
+      obj: null,
+      selectedObject: null,
+
       texture: null,
       material: null,
       model: null,
@@ -48,8 +52,12 @@ export default {
     };
   },
   created() {
+    let self = this;
     window.addEventListener("resize", this.onWindowsResize);
     window.addEventListener("pointermove", this.intersects_OnPointerMove, false);
+    window.addEventListener("click", function(){
+      self.zoomToSelection(self.obj);
+    }, false);
   },
   async mounted() {
     //let self = this;
@@ -130,7 +138,6 @@ export default {
       this.controls.maxDistance = 5; //5
 
       //this.controls.mouseButtons = {RIGHT: THREE.MOUSE.LEFT, MIDDLE: THREE.MOUSE.MIDDLE, LEFT: THREE.MOUSE.RIGHT};
-      
     },
 
     setLights: function () {
@@ -285,22 +292,48 @@ export default {
 
       raycaster.setFromCamera(mouse, this.camera);
 
-      let intersects = raycaster.intersectObjects(this.model.children);
-      let obj;
+      this.intersects = raycaster.intersectObjects(this.model.children);
+      this.obj;
+      this.selectedObject = [];
 
-      if (intersects.length > 0) {
+      if (this.intersects.length > 0) {
         document.querySelector("html,body").style.cursor = "pointer";
-        let selectedObject = [];
-        obj = intersects[0].object;
-        selectedObject.push(obj)
-        this.outlinePass.selectedObjects = selectedObject;
-      }
-      else{
+        this.obj = this.intersects[0].object;
+        this.selectedObject.push(this.obj);
+      } else {
         document.querySelector("html,body").style.cursor = "default";
-        obj = null;
-      } 
+        this.obj = null;
+      }
 
+      this.outlineSelection(this.selectedObject);
+    },
+    outlineSelection: function (raycastedObject) {
+      this.outlinePass.selectedObjects = raycastedObject;
+    },
+    zoomToSelection: function (raycastedObject, fitOffset = 2) {
+      if (this.obj != null) {
+        const box = new THREE.Box3();
+        box.expandByObject(raycastedObject);
 
+        const size = box.getSize(new THREE.Vector3());
+        const center = box.getCenter(new THREE.Vector3());
+
+        const maxSize = Math.max(size.x, size.y, size.z);
+        const fitHeightDistance = maxSize / (2 * Math.atan((Math.PI * this.camera.fov) / 360));
+        const fitWidthDistance = fitHeightDistance / this.camera.aspect;
+        const distance = fitOffset * Math.max(fitHeightDistance, fitWidthDistance);
+
+        const direction = this.controls.target.clone().sub(this.camera.position).normalize().multiplyScalar(distance);
+
+        this.controls.maxDistance = distance * 2;
+        this.controls.target.copy(center);
+
+        this.camera.near = distance / 100;
+        this.camera.far = distance * 100;
+        this.camera.updateProjectionMatrix();
+        this.camera.position.copy(this.controls.target).sub(direction);
+        this.controls.update();
+      }
     }
   }
 };
