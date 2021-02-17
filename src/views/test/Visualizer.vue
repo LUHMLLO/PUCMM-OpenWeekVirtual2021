@@ -42,6 +42,7 @@ export default {
       intersects: null,
       obj: null,
       selectedObject: null,
+      isZoomed: false,
 
       texture: null,
       material: null,
@@ -55,9 +56,13 @@ export default {
     let self = this;
     window.addEventListener("resize", this.onWindowsResize);
     window.addEventListener("pointermove", this.intersects_OnPointerMove, false);
-    window.addEventListener("click", function(){
-      self.zoomToSelection(self.obj);
-    }, false);
+    window.addEventListener(
+      "click",
+      function () {
+        self.zoomToSelection(self.obj);
+      },
+      false
+    );
   },
   async mounted() {
     //let self = this;
@@ -180,19 +185,7 @@ export default {
         function (obj) {
           self.model = obj.scene;
 
-          self.model.updateMatrixWorld();
-          const box = new THREE.Box3().setFromObject(self.model);
-          const size = box.getSize().length();
-          const center = box.getCenter();
-          self.model.position.x += self.model.position.x - center.x;
-          self.model.position.y += self.model.position.y - center.y;
-          self.model.position.z += self.model.position.z - center.z;
-          // self.camera.position.copy(center);
-          // self.camera.position.x += size / 2.0;
-          self.camera.position.y += size / 10;
-          self.camera.position.z += size;
-          self.camera.updateProjectionMatrix();
-          self.camera.lookAt(center);
+          self.centerModel(self.model);
 
           self.model.traverse((child) => {
             if (child.isMesh) {
@@ -282,7 +275,21 @@ export default {
         await this.setModel(),
         this.animate();
     },
-
+    centerModel: function (model) {
+      model.updateMatrixWorld();
+      const box = new THREE.Box3().setFromObject(model);
+      const size = box.getSize().length();
+      const center = box.getCenter();
+      model.position.x += model.position.x - center.x;
+      model.position.y += model.position.y - center.y;
+      model.position.z += model.position.z - center.z;
+      // this.camera.position.copy(center);
+      this.camera.position.x += size / 20;
+      this.camera.position.y += size / 10;
+      this.camera.position.z += size;
+      this.camera.updateProjectionMatrix();
+      this.camera.lookAt(center);
+    },
     intersects_OnPointerMove: function (event) {
       event.preventDefault();
       let raycaster = new THREE.Raycaster();
@@ -311,28 +318,56 @@ export default {
       this.outlinePass.selectedObjects = raycastedObject;
     },
     zoomToSelection: function (raycastedObject, fitOffset = 2) {
-      if (this.obj != null) {
-        const box = new THREE.Box3();
-        box.expandByObject(raycastedObject);
+      this.isZoomed = !this.isZoomed
+      if (this.isZoomed) {
+        //console.log("lets zoom in")
+        if (this.obj != null) {
+          const box = new THREE.Box3();
+          box.expandByObject(raycastedObject);
 
-        const size = box.getSize(new THREE.Vector3());
-        const center = box.getCenter(new THREE.Vector3());
+          const size = box.getSize(new THREE.Vector3());
+          const center = box.getCenter(new THREE.Vector3());
 
-        const maxSize = Math.max(size.x, size.y, size.z);
-        const fitHeightDistance = maxSize / (2 * Math.atan((Math.PI * this.camera.fov) / 360));
-        const fitWidthDistance = fitHeightDistance / this.camera.aspect;
-        const distance = fitOffset * Math.max(fitHeightDistance, fitWidthDistance);
+          const maxSize = Math.max(size.x, size.y, size.z);
+          const fitHeightDistance = maxSize / (2 * Math.atan((Math.PI * this.camera.fov) / 360));
+          const fitWidthDistance = fitHeightDistance / this.camera.aspect;
+          const distance = fitOffset * Math.max(fitHeightDistance, fitWidthDistance);
 
-        const direction = this.controls.target.clone().sub(this.camera.position).normalize().multiplyScalar(distance);
+          const direction = this.controls.target.clone().sub(this.camera.position).normalize().multiplyScalar(distance);
 
-        this.controls.maxDistance = distance * 2;
-        this.controls.target.copy(center);
+          this.controls.maxDistance = distance * 2;
+          this.controls.target.copy(center);
 
-        this.camera.near = distance / 100;
-        this.camera.far = distance * 100;
-        this.camera.updateProjectionMatrix();
-        this.camera.position.copy(this.controls.target).sub(direction);
-        this.controls.update();
+          this.camera.near = distance / 100;
+          this.camera.far = distance * 100;
+          this.camera.updateProjectionMatrix();
+          this.camera.position.copy(this.controls.target).sub(direction);
+          this.controls.update();
+        }
+      }
+      else{
+        //console.log("lets zoom out");
+          const box = new THREE.Box3();
+          box.expandByObject(this.model);
+
+          const size = box.getSize(new THREE.Vector3());
+          const center = box.getCenter(new THREE.Vector3());
+
+          const maxSize = Math.max(size.x, size.y, size.z);
+          const fitHeightDistance = maxSize / (2 * Math.atan((Math.PI * this.camera.fov) / 360));
+          const fitWidthDistance = fitHeightDistance / this.camera.aspect;
+          const distance = fitOffset * Math.max(fitHeightDistance, fitWidthDistance);
+
+          const direction = this.controls.target.clone().sub(this.camera.position).normalize().multiplyScalar(distance);
+
+          this.controls.maxDistance = 5;
+          this.controls.target.copy(center);
+
+          this.camera.near = distance / 100;
+          this.camera.far = distance * 100;
+          this.camera.updateProjectionMatrix();
+          this.camera.position.copy(this.controls.target).sub(direction);
+          this.controls.update();
       }
     }
   }
