@@ -23,6 +23,7 @@ import { ShaderPass } from "three/examples/jsm/postprocessing/ShaderPass.js";
 import { FXAAShader } from "three/examples/jsm/shaders/FXAAShader.js";
 //import { UnrealBloomPass } from "three/examples/jsm/postprocessing/UnrealBloomPass.js";
 ////////////////////////////////////////////////////////////////////////////////////////
+
 export default {
   name: "Visualizer",
   data() {
@@ -53,16 +54,8 @@ export default {
     };
   },
   created() {
-    let self = this;
     window.addEventListener("resize", this.onWindowsResize);
     window.addEventListener("pointermove", this.intersects_OnPointerMove, false);
-    window.addEventListener(
-      "pointerdown",
-      function () {
-        self.zoomToSelection(self.obj);
-      },
-      false
-    );
   },
   async mounted() {
     //let self = this;
@@ -307,6 +300,15 @@ export default {
         document.querySelector("html,body").style.cursor = "pointer";
         this.obj = this.intersects[0].object;
         this.selectedObject.push(this.obj);
+
+        let self = this;
+        this.obj.addEventListener(
+          "pointerdown",
+          function () {
+            self.zoomToSelection(self.obj);
+          },
+          false
+        );
       } else {
         document.querySelector("html,body").style.cursor = "default";
         this.obj = null;
@@ -318,7 +320,7 @@ export default {
       this.outlinePass.selectedObjects = raycastedObject;
     },
     zoomToSelection: function (raycastedObject, fitOffset = 2) {
-      this.isZoomed = !this.isZoomed
+      this.isZoomed = !this.isZoomed;
       if (this.isZoomed) {
         //console.log("lets zoom in")
         if (this.obj != null) {
@@ -344,30 +346,29 @@ export default {
           this.camera.position.copy(this.controls.target).sub(direction);
           this.controls.update();
         }
-      }
-      else{
+      } else {
         //console.log("lets zoom out");
-          const box = new THREE.Box3();
-          box.expandByObject(this.model);
+        const box = new THREE.Box3();
+        box.expandByObject(this.model);
 
-          const size = box.getSize(new THREE.Vector3());
-          const center = box.getCenter(new THREE.Vector3());
+        const size = box.getSize(new THREE.Vector3());
+        const center = box.getCenter(new THREE.Vector3());
 
-          const maxSize = Math.max(size.x, size.y, size.z);
-          const fitHeightDistance = maxSize / (2 * Math.atan((Math.PI * this.camera.fov) / 360));
-          const fitWidthDistance = fitHeightDistance / this.camera.aspect;
-          const distance = fitOffset * Math.max(fitHeightDistance, fitWidthDistance);
+        const maxSize = Math.max(size.x, size.y, size.z);
+        const fitHeightDistance = maxSize / (2 * Math.atan((Math.PI * this.camera.fov) / 360));
+        const fitWidthDistance = fitHeightDistance / this.camera.aspect;
+        const distance = fitOffset * Math.max(fitHeightDistance, fitWidthDistance);
 
-          const direction = this.controls.target.clone().sub(this.camera.position).normalize().multiplyScalar(distance);
+        const direction = this.controls.target.clone().sub(this.camera.position).normalize().multiplyScalar(distance);
 
-          this.controls.maxDistance = 5;
-          this.controls.target.copy(center);
+        this.controls.maxDistance = 5;
+        this.controls.target.copy(center);
 
-          this.camera.near = distance / 100;
-          this.camera.far = distance * 100;
-          this.camera.updateProjectionMatrix();
-          this.camera.position.copy(this.controls.target).sub(direction);
-          this.controls.update();
+        this.camera.near = distance / 100;
+        this.camera.far = distance * 100;
+        this.camera.updateProjectionMatrix();
+        this.camera.position.copy(this.controls.target).sub(direction);
+        this.controls.update();
       }
     }
   }
