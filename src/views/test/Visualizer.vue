@@ -59,6 +59,15 @@ export default {
   created() {
     window.addEventListener("resize", this.onWindowsResize);
     window.addEventListener("pointermove", this.intersects_OnPointerMove, false);
+
+    let self = this;
+    window.addEventListener(
+      "pointerdown",
+      function () {
+        self.zoomToSelection(self.obj);
+      },
+      false
+    );
   },
   async mounted() {
     //let self = this;
@@ -106,7 +115,7 @@ export default {
       this.renderer.setSize(this.canvas_wrapper.clientWidth, this.canvas_wrapper.clientHeight);
       this.renderer.outputEncoding = THREE.sRGBEncoding;
       this.renderer.toneMapping = THREE.ReinhardToneMapping;
-      this.renderer.toneMappingExposure = 1;
+      this.renderer.toneMappingExposure = 1.5;
       this.renderer.shadowMap.enabled = true;
       this.renderer.shadowMap.type = THREE.PCFSoftShadowMap;
       this.renderer.autoClear = false;
@@ -114,8 +123,7 @@ export default {
     },
 
     setCamera: function () {
-      this.camera = new THREE.PerspectiveCamera(70, window.innerWidth / window.innerHeight, 1, 100);
-      //this.camera.position.set( 0, 0, 5 );
+      this.camera = new THREE.PerspectiveCamera(70, window.innerWidth / window.innerHeight, 1, 25);
     },
 
     setControls: function () {
@@ -136,20 +144,102 @@ export default {
       this.controls.minAzimuthAngle = -Math.PI * 0.3;
 
       this.controls.minDistance = 2; //2
-      this.controls.maxDistance = 5; //5
+      this.controls.maxDistance = 5.5; //5
 
       //this.controls.mouseButtons = {RIGHT: THREE.MOUSE.LEFT, MIDDLE: THREE.MOUSE.MIDDLE, LEFT: THREE.MOUSE.RIGHT};
     },
 
     setLights: function () {
-      this.scene.add(new THREE.HemisphereLight(0x448aff, 0x795548, 1.75));
-      this.dirLight = new THREE.DirectionalLight(0xf8f8f8, 4.5);
-      this.dirLight.position.set(-50, 50, 50);
+      this.scene.add(new THREE.HemisphereLight(0x546e7a, 0x546e7a, 1.25));
+      this.dirLight = new THREE.DirectionalLight(0xcfd8dc, 1.75);
+      this.dirLight.position.set(-10, 10, 15);
       this.dirLight.castShadow = true;
       this.dirLight.shadow.bias = -0.0001;
       this.dirLight.shadow.mapSize.width = 1024 * 4;
       this.dirLight.shadow.mapSize.height = 1024 * 4;
       this.scene.add(this.dirLight);
+    },
+    setSkybox: function(){
+      let materialArray = [];
+
+      const ceilingTexture = "ivan-bandura-bav73b2bp9o-unsplash.png";
+      const wallsTexture = "concretewall4k.png";
+      const wallSize = 8;
+      const floorTexture = "bernard-hermant-qi-H70ga93s-unsplash.png";
+
+      let texture_up = new THREE.TextureLoader().load('/assets/textures/'+ceilingTexture);
+      texture_up.repeat.set(6,6);
+      texture_up.wrapS = THREE.RepeatWrapping;
+      texture_up.wrapT = THREE.RepeatWrapping;
+      texture_up.encoding = THREE.sRGBEncoding;
+
+      let texture_dn = new THREE.TextureLoader().load('/assets/textures/'+floorTexture);
+      texture_dn.repeat.set(16,16);
+      texture_dn.wrapS = THREE.RepeatWrapping;
+      texture_dn.wrapT = THREE.RepeatWrapping;
+      texture_dn.encoding = THREE.sRGBEncoding;
+
+      let texture_ft = new THREE.TextureLoader().load('/assets/textures/'+wallsTexture);
+      texture_ft.repeat.set(wallSize,wallSize);
+      texture_ft.wrapS = THREE.RepeatWrapping;
+      texture_ft.wrapT = THREE.RepeatWrapping;
+      texture_ft.encoding = THREE.sRGBEncoding;
+
+      let texture_bk = new THREE.TextureLoader().load('/assets/textures/'+wallsTexture);
+      texture_bk.repeat.set(wallSize,wallSize);
+      texture_bk.wrapS = THREE.RepeatWrapping;
+      texture_bk.wrapT = THREE.RepeatWrapping;
+      texture_bk.encoding = THREE.sRGBEncoding;
+
+      let texture_rt = new THREE.TextureLoader().load('/assets/textures/'+wallsTexture);
+      texture_rt.repeat.set(wallSize,wallSize);
+      texture_rt.wrapS = THREE.RepeatWrapping;
+      texture_rt.wrapT = THREE.RepeatWrapping;
+      texture_rt.encoding = THREE.sRGBEncoding;
+
+      let texture_lf = new THREE.TextureLoader().load('/assets/textures/'+wallsTexture);
+      texture_lf.repeat.set(wallSize,wallSize);
+      texture_lf.wrapS = THREE.RepeatWrapping;
+      texture_lf.wrapT = THREE.RepeatWrapping;
+      texture_lf.encoding = THREE.sRGBEncoding;
+        
+      materialArray.push(new THREE.MeshStandardMaterial( { map: texture_ft }));
+      materialArray.push(new THREE.MeshStandardMaterial( { map: texture_bk }));
+      materialArray.push(new THREE.MeshStandardMaterial( { map: texture_up }));
+      materialArray.push(new THREE.MeshPhongMaterial( { map: texture_dn,specular : new  THREE.Color("grey"),shininess: 25}));
+      materialArray.push(new THREE.MeshStandardMaterial( { map: texture_rt }));
+      materialArray.push(new THREE.MeshStandardMaterial( { map: texture_lf }));
+        
+      for (let i = 0; i < 6; i++){
+        materialArray[i].side = THREE.DoubleSide;
+        materialArray[i].receiveShadow = true;
+        }
+        
+      let skyboxGeo = new THREE.BoxGeometry( 25, 10.5, 15);
+      let skybox = new THREE.Mesh( skyboxGeo, materialArray );
+      skybox.position.y = 3.50;
+      skybox.receiveShadow = true;
+      this.scene.add( skybox );
+    },
+    setfloor: function () {
+      const geometry = new THREE.PlaneGeometry(30, 30, 1, 1);
+      
+      const texture = new THREE.TextureLoader().load("/assets/textures/floor.png");
+      texture.repeat.set(9,9);
+      texture.wrapS = THREE.RepeatWrapping;
+      texture.wrapT = THREE.RepeatWrapping;
+      texture.encoding = THREE.sRGBEncoding;
+
+      const material = new THREE.MeshPhongMaterial({ map: texture, shininess: 0 });
+      //material.opacity = 0.8;
+
+      const floor = new THREE.Mesh(geometry, material);
+      floor.material.side = THREE.DoubleSide;
+      floor.rotation.x = -0.5 * Math.PI;
+      floor.position.y = -1.75;
+      floor.receiveShadow = true;
+      
+      this.scene.add(floor);
     },
 
     setPostProcessing: function () {
@@ -175,17 +265,17 @@ export default {
       smaapass.renderToScreen = true;
       this.composer.addPass(smaapass);
 
-      const bloomPass = new UnrealBloomPass(new THREE.Vector2(this.canvas_wrapper.clientWidth, this.canvas_wrapper.clientHeight), 0.05, 0, 0);
+      const bloomPass = new UnrealBloomPass(new THREE.Vector2(this.canvas_wrapper.clientWidth, this.canvas_wrapper.clientHeight), 0.10, 0, 0);
       bloomPass.renderToScreen = true;
       this.composer.addPass(bloomPass);
-      
+
       this.composer.addPass(new ShaderPass(GammaCorrectionShader));
     },
 
     setModel: function () {
       let self = this;
       const loader = new GLTFLoader();
-      const modelpath = "/test/stand.glb";
+      const modelpath = "/assets/models/stand.glb";
       loader.load(
         modelpath,
         function (obj) {
@@ -277,6 +367,7 @@ export default {
         await this.setCamera(),
         await this.setControls(),
         await this.setLights(),
+        await this.setSkybox(),
         await this.setPostProcessing(),
         await this.setModel(),
         this.animate();
@@ -290,7 +381,7 @@ export default {
       model.position.y += model.position.y - center.y;
       model.position.z += model.position.z - center.z;
       // this.camera.position.copy(center);
-      this.camera.position.x += size / 20;
+      //this.camera.position.x += size / 20;
       this.camera.position.y += size / 10;
       this.camera.position.z += size;
       this.camera.updateProjectionMatrix();
@@ -313,15 +404,6 @@ export default {
         document.querySelector("html,body").style.cursor = "pointer";
         this.obj = this.intersects[0].object;
         this.selectedObject.push(this.obj);
-
-        let self = this;
-        this.obj.addEventListener(
-          "pointerdown",
-          function () {
-            self.zoomToSelection(self.obj);
-          },
-          false
-        );
       } else {
         document.querySelector("html,body").style.cursor = "default";
         this.obj = null;
@@ -374,7 +456,7 @@ export default {
 
         const direction = this.controls.target.clone().sub(this.camera.position).normalize().multiplyScalar(distance);
 
-        this.controls.maxDistance = 5;
+        this.controls.maxDistance = 5.5;
         this.controls.target.copy(center);
 
         this.camera.near = distance / 100;
