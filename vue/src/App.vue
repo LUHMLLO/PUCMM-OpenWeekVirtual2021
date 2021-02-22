@@ -5,7 +5,7 @@
 </template>
 
 <script>
-import RoomsLayout from "@/layouts/RoomsLayout";
+import GeneralLayout from "@/layouts/GeneralLayout";
 export default {
   name: "App",
   computed: {
@@ -16,7 +16,7 @@ export default {
         case "visualizer":
           return "div";
         default:
-          return RoomsLayout;
+          return GeneralLayout;
       }
     }
   }

@@ -11,7 +11,7 @@ routes.push({
   path: "/",
   alias: ["/bienvenida", "/cover"],
   name: "Welcome",
-  component: () => import(/* webpackChunkName: "rooms" */ "@/views/rooms/welcome/Welcome.vue"),
+  component: () => import(/* webpackChunkName: "rooms" */ "@/views/rooms/landing/Welcome.vue"),
   meta: {
     scene: "err404",
     type: "welcome",
@@ -38,7 +38,7 @@ santodomingo_routes.routes.forEach((route) => {
 routes.push({
   path: "/*",
   name: "err404",
-  component: () => import(/* webpackChunkName: "rooms" */ "@/views/rooms/welcome/err404.vue"),
+  component: () => import(/* webpackChunkName: "rooms" */ "@/views/rooms/landing/err404.vue"),
   meta: {
     scene: "err404",
     type: "welcome",
