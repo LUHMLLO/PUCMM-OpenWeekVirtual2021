@@ -3,9 +3,9 @@ let city = "santodomingo";
 exports.routes = [
   {
     path: "/" + city + "",
-    name: city,
     component: () => import(/* webpackChunkName: "rooms" */ "@/views/rooms/" + city + "/Exterior.vue"),
     meta: {
+      name: city,
       type: "room",
       city: city,
       scene: "exterior"
@@ -14,9 +14,9 @@ exports.routes = [
 
   {
     path: "/" + city + "/lobby",
-    name: city + "-lobby",
     component: () => import(/* webpackChunkName: "rooms" */ "@/views/rooms/" + city + "/Lobby.vue"),
     meta: {
+      name: "lobby",
       type: "room",
       city: city,
       scene: "lobby"
@@ -25,20 +25,21 @@ exports.routes = [
 
   {
     path: "/" + city + "/conferencias",
-    name: city + "-conferencias",
     component: () => import(/* webpackChunkName: "rooms" */ "@/views/rooms/" + city + "/Conferencias.vue"),
     meta: {
+      name: "conferencias",
       type: "room",
       city: city,
-      scene: "conferencias"
+      scene: "conferencias",
+      isOnMenu: true
     }
   },
 
   {
     path: "/" + city + "/auditorio-:number",
-    name: city + "-auditorios",
     component: () => import(/* webpackChunkName: "rooms" */ "@/views/rooms/" + city + "/Auditorios.vue"),
     meta: {
+      name: "auditorios",
       type: "auditorium",
       city: city,
       scene: "auditorio"
@@ -47,12 +48,13 @@ exports.routes = [
 
   {
     path: "/" + city + "/exhibicion",
-    name: city + "-exhibicion",
     component: () => import(/* webpackChunkName: "rooms" */ "@/views/rooms/" + city + "/Exhibicion.vue"),
     meta: {
+      name: "exhibicion",
       type: "room",
       city: city,
-      scene: "exhibicion"
+      scene: "exhibicion",
+      isOnMenu: true
     }
   }
 ];

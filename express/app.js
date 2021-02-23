@@ -14,7 +14,7 @@ app.use(staticFileMiddleware);
 app.use(
   history({
     disableDotRule: true,
-    verbose: true,
+    verbose: true
   })
 );
 app.use(staticFileMiddleware);
@@ -23,3 +23,5 @@ app.use(staticFileMiddleware);
 //app.use('/public', express.static('public'))
 
 app.listen(port, () => console.log(`Awesome app has started and is running on port http://localhost:${port} 🚀`));
+
+//remeinder to add throttling and debouncing

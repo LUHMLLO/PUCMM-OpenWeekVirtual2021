@@ -11,7 +11,7 @@ export default {
   computed: {
     setLayout() {
       switch(this.$route.meta.type){
-        case "welcome":
+        case "general":
           return "div";
         case "visualizer":
           return "div";

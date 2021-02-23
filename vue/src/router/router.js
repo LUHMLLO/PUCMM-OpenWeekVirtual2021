@@ -9,12 +9,10 @@ const routes = [];
 
 routes.push({
   path: "/",
-  alias: ["/bienvenida", "/cover"],
   name: "Welcome",
   component: () => import(/* webpackChunkName: "rooms" */ "@/views/rooms/landing/Welcome.vue"),
   meta: {
-    scene: "err404",
-    type: "welcome",
+    type: "general",
   },
 });
 routes.push({
@@ -40,8 +38,7 @@ routes.push({
   name: "err404",
   component: () => import(/* webpackChunkName: "rooms" */ "@/views/rooms/landing/err404.vue"),
   meta: {
-    scene: "err404",
-    type: "welcome",
+    type: "general",
   },
 });
 

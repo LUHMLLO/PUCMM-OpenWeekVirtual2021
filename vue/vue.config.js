@@ -2,7 +2,6 @@ const path = require("path");
 module.exports = {
   pwa: {
     workboxOptions: {
-      // ...other Workbox options...
       exclude: [/_redirects/, /_headers/, /netlify.toml/],
       skipWaiting: true
     },
@@ -17,8 +16,7 @@ module.exports = {
       name: "EXHIBICION",
       short_name: "EXHIBICION",
       display: "standalone",
-      gcm_sender_id: "615836040451",
-
+      orientation: "landscape",
       theme_color: "#000000",
       msTileColor: "#000000",
       background_color: "#000000",

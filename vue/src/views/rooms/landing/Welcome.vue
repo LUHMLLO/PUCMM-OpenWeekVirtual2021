@@ -2,17 +2,17 @@
     <div id="Welcome">
         <Navbar/>
 
-        <div class="vh:h-500 overflow-hidden p-relative">
-            <div class="image-wrapper sm:p-absolute top left sm:w-100 sm:h-100">
-                <img src="@/assets/landing/demoheader2.png" alt="demoheadre">
+        <section class="height-500 bg-amber d-flex content-center justify-center flex-column p-relative overflow-hidden">
+            <div class="image-wrapper image-background z-index-1 image-blur-12">
+                <img src="@/assets/landing/dan-gold-tIHb8sIvWPk-unsplash.jpg" alt="">
             </div>
-        </div>
-
-        <section class="p-y-15" :class="[theme.secondary_background]">
-            <div class="container">
-                <NavbarLinks/>
+            <div class="container m-auto z-index-2" :class="[theme.secondary_color]">
+                <h1 class="font-4xl mb-5">PUCMM</h1>
+                <h1 class="font-4xl m-y-0">OPEN WEEK</h1>
+                <h2 class="color-blue-darken-4">2021</h2>
             </div>
         </section>
+
 
         <section class="p-y-50">
             <div class="container">

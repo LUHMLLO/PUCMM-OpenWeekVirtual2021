@@ -8,7 +8,7 @@ Vue.mixin({
 })
 Vue.mixin({
     components:{
-        NavbarLinks:()=>import('@/components/widgets/Navbar-Links'),
-        StandControls:()=>import('@/components/widgets/Stand-Controls'),
+        SiteRoutes:()=>import('@/components/SiteRoutes'),
+        StandControls:()=>import('@/components/Stand-Controls'),
     }
 })
