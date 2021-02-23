@@ -2,7 +2,8 @@
   "kind": "collectionType",
   "collectionName": "stands",
   "info": {
-    "name": "Stands"
+    "name": "Stands",
+    "description": ""
   },
   "options": {
     "increments": true,
@@ -10,10 +11,14 @@
     "draftAndPublish": true
   },
   "attributes": {
-    "Name": {
+    "Nombre": {
       "type": "string"
     },
-    "banner_left": {
+    "escuelas": {
+      "collection": "escuelas",
+      "via": "stands"
+    },
+    "Arte": {
       "model": "file",
       "via": "related",
       "allowedTypes": [
@@ -24,7 +29,7 @@
       "plugin": "upload",
       "required": false
     },
-    "banner_middle": {
+    "Banner_Centro": {
       "model": "file",
       "via": "related",
       "allowedTypes": [
@@ -35,7 +40,18 @@
       "plugin": "upload",
       "required": false
     },
-    "banner_right": {
+    "Banner_Izquierda": {
+      "model": "file",
+      "via": "related",
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos"
+      ],
+      "plugin": "upload",
+      "required": false
+    },
+    "Banner_Derecha": {
       "model": "file",
       "via": "related",
       "allowedTypes": [

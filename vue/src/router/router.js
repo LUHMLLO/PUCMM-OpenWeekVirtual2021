@@ -16,12 +16,20 @@ routes.push({
   },
 });
 routes.push({
-  path: "/visualizer",
+  path: "/visualizer/",
   alias: ['/santiago/visualizer','/santodomingo/visualizer'],
   name: "Visualizer",
   component: () => import(/* webpackChunkName: "test" */ "@/views/test/Visualizer.vue"),
   meta: {
     type: "visualizer",
+  },
+});
+routes.push({
+  path: "/stand/:variable",
+  component: () => import(/* webpackChunkName: "stands" */ "@/views/stands/Stand.vue"),
+  meta: {
+    name: "Stand",
+    type: "Stand",
   },
 });
 

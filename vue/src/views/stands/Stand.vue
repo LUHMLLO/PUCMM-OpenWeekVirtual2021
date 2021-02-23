@@ -1,32 +1,39 @@
 <template>
-<div></div>
+  <div class="container">
+    <div v-for="(data,index) in this.computedStand" :key="index">
+      <h1>id:{{data.id}}</h1>
+    </div>
+  </div>
 </template>
 
 <script>
-import {GET_Stands_By_Name} from '../../../graphql/Stands'
+import { GET_Stands_By_Name } from "@/graphql/Stands";
 export default {
   name: "Stand",
   data() {
     return {
-      stands: [],
-      routeParameter: this.$route.params.variable
-    };
+      stands: null,
+      stand_id: this.computedStand
+    }
   },
   apollo: {
     stands: {
       query: GET_Stands_By_Name,
       variables() {
         return {
-          id: this.routeParameter,
-          name: this.routeParameter
+          id: this.$route.params.variable,
+          name: this.$route.params.variable
         };
       }
     }
   },
   computed:{
-    computed_stands: function(){
+    computedStand(){
       return this.stands
     }
+  },
+  mounted(){
+    console.log(this.computedStand);
   }
 };
 </script>

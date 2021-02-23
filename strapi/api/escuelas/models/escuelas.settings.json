@@ -1,0 +1,22 @@
+{
+  "kind": "collectionType",
+  "collectionName": "escuelas",
+  "info": {
+    "name": "Escuelas"
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "Nombre": {
+      "type": "string"
+    },
+    "stands": {
+      "via": "escuelas",
+      "collection": "stands",
+      "dominant": true
+    }
+  }
+}

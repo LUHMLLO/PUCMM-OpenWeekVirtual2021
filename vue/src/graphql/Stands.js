@@ -1,32 +1,31 @@
-
 import gql from "graphql-tag";
 
 const GET_All_Stands = gql`
-      query getStands {
-        stands{
-          id
-          Name
-        }
-      }`
+  query getStands {
+    stands {
+      id
+      Nombre
+    }
+  }
+`;
 
 const GET_Stands_By_ID = gql`
-      query getStandsById($id: ID!) {
-        stands(where:{id:$id}) {
-          id
-          Name
-        }
-      }`
+  query getStandsById($id: ID!) {
+    stands(where: { id: $id }) {
+      id
+      Nombre
+    }
+  }
+`;
 
 const GET_Stands_By_Name = gql`
-      query getStandsById($name: String!) {
-        stands(where:{Name:$name}) {
-          id
-          Name
-        }
-      }`
+  query getStandsByName($name: String!) {
+    stands(where: { Nombre: $name }) {
+      id
+      Nombre
+      Arte {url}
+    }
+  }
+`;
 
-export {
-  GET_All_Stands,
-  GET_Stands_By_ID,
-  GET_Stands_By_Name
-}
+export { GET_All_Stands, GET_Stands_By_ID, GET_Stands_By_Name };

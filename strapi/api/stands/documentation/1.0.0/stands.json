@@ -522,10 +522,41 @@
           "id": {
             "type": "string"
           },
-          "Name": {
+          "Nombre": {
             "type": "string"
           },
-          "banner_left": {
+          "escuelas": {
+            "type": "array",
+            "items": {
+              "required": [
+                "id"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "Nombre": {
+                  "type": "string"
+                },
+                "stands": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "published_at": {
+                  "type": "string"
+                },
+                "created_by": {
+                  "type": "string"
+                },
+                "updated_by": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "Arte": {
             "required": [
               "id",
               "name",
@@ -592,7 +623,7 @@
               }
             }
           },
-          "banner_middle": {
+          "Banner_Centro": {
             "required": [
               "id",
               "name",
@@ -659,7 +690,74 @@
               }
             }
           },
-          "banner_right": {
+          "Banner_Izquierda": {
+            "required": [
+              "id",
+              "name",
+              "hash",
+              "mime",
+              "size",
+              "url",
+              "provider"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "name": {
+                "type": "string"
+              },
+              "alternativeText": {
+                "type": "string"
+              },
+              "caption": {
+                "type": "string"
+              },
+              "width": {
+                "type": "integer"
+              },
+              "height": {
+                "type": "integer"
+              },
+              "formats": {
+                "type": "object"
+              },
+              "hash": {
+                "type": "string"
+              },
+              "ext": {
+                "type": "string"
+              },
+              "mime": {
+                "type": "string"
+              },
+              "size": {
+                "type": "number"
+              },
+              "url": {
+                "type": "string"
+              },
+              "previewUrl": {
+                "type": "string"
+              },
+              "provider": {
+                "type": "string"
+              },
+              "provider_metadata": {
+                "type": "object"
+              },
+              "related": {
+                "type": "string"
+              },
+              "created_by": {
+                "type": "string"
+              },
+              "updated_by": {
+                "type": "string"
+              }
+            }
+          },
+          "Banner_Derecha": {
             "required": [
               "id",
               "name",
@@ -868,8 +966,14 @@
       },
       "NewStands": {
         "properties": {
-          "Name": {
+          "Nombre": {
             "type": "string"
+          },
+          "escuelas": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           },
           "published_at": {
             "type": "string",
