@@ -1,5 +1,5 @@
 <template>
-  <div id="navbar" class="navbar" :class="[floatingNavbar, theme.secondary_background]">
+  <div id="navbar" class="navbar" :class="[floatingNavbar]">
     <div class="navbar-content container">
       <div class="navbar-section">
         <router-link to="/" class="width-116 overflow-hidden">
@@ -9,7 +9,7 @@
         </router-link>
       </div>
       <div class="navbar-section">
-        <SiteRoutes />
+        <SiteRoutes :class="[setRouteLinksColor]"/>
       </div>
     </div>
   </div>
@@ -20,15 +20,21 @@ export default {
   name: "Navbar",
   computed: {
     floatingNavbar() {
-      return {
-        "p-absolute z-index-11 top p-y-50": this.$route.meta.type != "room",
-        "p-y-16": this.$route.meta.type == "room"
-      };
+      switch (this.$route.meta.type) {
+        case "general":
+          return "p-absolute z-index-11 top p-y-50";
+        default:
+          return "p-y-16 "+this.theme.secondary_background;
+      }
+    },
+    setRouteLinksColor(){
+      switch (this.$route.meta.type) {
+        case "general":
+          return this.theme.secondary_color;
+        default:
+          return this.theme.primary_color;
+      }
     }
   }
 };
 </script>
-
-/*
-/* `${}` */
-*/

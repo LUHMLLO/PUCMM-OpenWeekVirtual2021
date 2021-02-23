@@ -52,10 +52,6 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/img/auditorio-3.d6bb539d.png"
   },
   {
-    "revision": "31ba550f5ce679b2f7313c68a2a3b5f0",
-    "url": "/img/campus-PUCMM-Santiago-0038.31ba550f.jpg"
-  },
-  {
     "revision": "025737a38a6103af91a080e26d564e1e",
     "url": "/img/conferencias.025737a3.png"
   },
@@ -64,12 +60,20 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/img/conferencias.dfd31993.png"
   },
   {
-    "revision": "e44577ffb46756b2daf494c2a752ad47",
-    "url": "/img/demoheader2.e44577ff.png"
+    "revision": "afd0ed0b0c6de0c06e052105769f398f",
+    "url": "/img/dan-gold-tIHb8sIvWPk-unsplash.afd0ed0b.jpg"
   },
   {
     "revision": "59dcd5fe7dc082b52196cafb9c890498",
     "url": "/img/demostand.59dcd5fe.png"
+  },
+  {
+    "revision": "111220c490b05067e81141547d9e538a",
+    "url": "/img/edificio.111220c4.png"
+  },
+  {
+    "revision": "933b1a9567ef9bc80cc3d6156e85f1a1",
+    "url": "/img/edificio.933b1a95.png"
   },
   {
     "revision": "b069ef7ddd281491a5efdb5ac7bc561a",
@@ -100,36 +104,16 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/img/logo.da436a17.png"
   },
   {
-    "revision": "872b8fac6b69316db8bda72d54e860b5",
-    "url": "/img/santodomingo.872b8fac.jpg"
-  },
-  {
-    "revision": "2a67ae9150b39f2302dfc08e04395156",
+    "revision": "4c792d7a577c1da09279b94058059959",
     "url": "/index.html"
   },
   {
-    "revision": "ab4542c764d0dc9d5989",
-    "url": "/js/app.b71b7e88.js"
+    "revision": "fb770b9120d6d1718961",
+    "url": "/js/app.8df86b0f.js"
   },
   {
-    "revision": "ab4542c764d0dc9d5989",
-    "url": "/js/app.b71b7e88.js.map"
-  },
-  {
-    "revision": "6c67a69273aee7255a8f",
-    "url": "/js/chunk-2d0a3fc0.b7c38e0c.js"
-  },
-  {
-    "revision": "6c67a69273aee7255a8f",
-    "url": "/js/chunk-2d0a3fc0.b7c38e0c.js.map"
-  },
-  {
-    "revision": "93d238e799e924d5a41a",
-    "url": "/js/chunk-2d0ac390.d6148dea.js"
-  },
-  {
-    "revision": "93d238e799e924d5a41a",
-    "url": "/js/chunk-2d0ac390.d6148dea.js.map"
+    "revision": "fb770b9120d6d1718961",
+    "url": "/js/app.8df86b0f.js.map"
   },
   {
     "revision": "cc6f5b909d5acf005ec2",
@@ -140,20 +124,36 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/js/chunk-2d0bff16.1c9223e2.js.map"
   },
   {
-    "revision": "e2ab113344e622bf00fb",
-    "url": "/js/chunk-2d237ca6.4166d01e.js"
+    "revision": "6cfea7daf1d979a70102",
+    "url": "/js/chunk-2d230ca4.eac4a20a.js"
   },
   {
-    "revision": "e2ab113344e622bf00fb",
-    "url": "/js/chunk-2d237ca6.4166d01e.js.map"
+    "revision": "6cfea7daf1d979a70102",
+    "url": "/js/chunk-2d230ca4.eac4a20a.js.map"
   },
   {
-    "revision": "7c5b7ae50b92f7dd5b0d",
-    "url": "/js/chunk-b8de8502.3e2cbf1e.js"
+    "revision": "c2de45cf14e60ebbf9c5",
+    "url": "/js/chunk-2d237ca6.ee74565c.js"
   },
   {
-    "revision": "7c5b7ae50b92f7dd5b0d",
-    "url": "/js/chunk-b8de8502.3e2cbf1e.js.map"
+    "revision": "c2de45cf14e60ebbf9c5",
+    "url": "/js/chunk-2d237ca6.ee74565c.js.map"
+  },
+  {
+    "revision": "42ac4a0464841b653a12",
+    "url": "/js/chunk-2d5bb993.da2e4b97.js"
+  },
+  {
+    "revision": "42ac4a0464841b653a12",
+    "url": "/js/chunk-2d5bb993.da2e4b97.js.map"
+  },
+  {
+    "revision": "f81bfa7a3c2ed4666c7f",
+    "url": "/js/chunk-a6fed8b0.dd5de9d9.js"
+  },
+  {
+    "revision": "f81bfa7a3c2ed4666c7f",
+    "url": "/js/chunk-a6fed8b0.dd5de9d9.js.map"
   },
   {
     "revision": "5c91ff99b9000470b06e",
@@ -164,12 +164,12 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/js/chunk-vendors.66ebfbcc.js.map"
   },
   {
-    "revision": "0b5da1bf0eba1ce0bd91",
-    "url": "/js/rooms.b48af0a5.js"
+    "revision": "1c7b5ad78905f62b62bc",
+    "url": "/js/rooms.2b18c7c9.js"
   },
   {
-    "revision": "0b5da1bf0eba1ce0bd91",
-    "url": "/js/rooms.b48af0a5.js.map"
+    "revision": "1c7b5ad78905f62b62bc",
+    "url": "/js/rooms.2b18c7c9.js.map"
   },
   {
     "revision": "18c479d94f7a517aa051",
@@ -180,12 +180,12 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/js/rooms0.aad80a10.js.map"
   },
   {
-    "revision": "33c8d30a30319f7691ba",
-    "url": "/js/rooms1.576d5ade.js"
+    "revision": "658d561b705b5c753779",
+    "url": "/js/rooms1.a52ee210.js"
   },
   {
-    "revision": "33c8d30a30319f7691ba",
-    "url": "/js/rooms1.576d5ade.js.map"
+    "revision": "658d561b705b5c753779",
+    "url": "/js/rooms1.a52ee210.js.map"
   },
   {
     "revision": "8bc9f7d678ca17f636f7",
@@ -196,7 +196,7 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/js/test.37c7fb13.js.map"
   },
   {
-    "revision": "f057ad097ca5238db9728866fa98c228",
+    "revision": "6634708b4c6f35999c9ca23af0789bcb",
     "url": "/manifest.json"
   },
   {

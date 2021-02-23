@@ -19,7 +19,9 @@ exports.routes = [
       name: "lobby",
       type: "room",
       city: city,
-      scene: "lobby"
+      scene: "lobby",
+      isOnMenu: true,
+      switchable: true,
     }
   },
 
@@ -31,7 +33,8 @@ exports.routes = [
       type: "room",
       city: city,
       scene: "conferencias",
-      isOnMenu: true
+      isOnMenu: true,
+      switchable: true,
     }
   },
 
@@ -42,7 +45,8 @@ exports.routes = [
       name: "auditorios",
       type: "auditorium",
       city: city,
-      scene: "auditorio"
+      scene: "auditorio",
+      switchable: true,
     }
   },
 
@@ -54,7 +58,8 @@ exports.routes = [
       type: "room",
       city: city,
       scene: "exhibicion",
-      isOnMenu: true
+      isOnMenu: true,
+      switchable: true,
     }
   }
 ];

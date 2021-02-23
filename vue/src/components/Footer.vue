@@ -14,35 +14,35 @@
 
 
                     <div class="col-3 md:col-6 sm:col-6 xs:col-12">
-                        <h6 class="font-sm mb-15">CAMPUS DE SANTIAGO</h6>
+                        <h6 class="font-base mb-15">CAMPUS DE SANTIAGO</h6>
                         <ul>
-                            <li class="font-xs">Autopista Duarte Km 1 1/2</li>
-                            <li class="font-xs">Santiago, República Dominicana.</li>
-                            <li class="font-xs">Tel.: (809) 580-1962</li>
-                            <li class="font-xs">Fax: (809) 582-4549</li>
+                            <li class="font-sm">Autopista Duarte Km 1 1/2</li>
+                            <li class="font-sm">Santiago, República Dominicana.</li>
+                            <li class="font-sm">Tel.: (809) 580-1962</li>
+                            <li class="font-sm">Fax: (809) 582-4549</li>
                         </ul>
                     </div>
 
                     <div class="col-3 md:col-6 sm:col-6 xs:col-12">
-                        <h6 class="font-sm mb-15">CAMPUS DE SANTO DOMINGO</h6>
+                        <h6 class="font-base mb-15">CAMPUS DE SANTO DOMINGO</h6>
                         <ul>
-                            <li class="font-xs">Autopista Duarte Km 1 1/2</li>
-                            <li class="font-xs">Santiago, República Dominicana.</li>
-                            <li class="font-xs">Tel.: (809) 580-1962</li>
-                            <li class="font-xs">Fax: (809) 582-4549</li>
+                            <li class="font-sm">Autopista Duarte Km 1 1/2</li>
+                            <li class="font-sm">Santiago, República Dominicana.</li>
+                            <li class="font-sm">Tel.: (809) 580-1962</li>
+                            <li class="font-sm">Fax: (809) 582-4549</li>
                         </ul>
                     </div>
 
                     <div class="col-3 md:col-6 sm:col-6 xs:col-12">
-                        <h6 class="font-sm mb-15">CONTACTANOS</h6>
+                        <h6 class="font-base mb-15">CONTACTANOS</h6>
                         <ul>
-                            <li class="font-xs">(809) 200 1962</li>
-                            <li class="font-xs">info@pucmm.edu.do</li>
+                            <li class="font-sm">(809) 200 1962</li>
+                            <li class="font-sm">info@pucmm.edu.do</li>
                         </ul>
                     </div>
 
                     <div class="col-3 md:col-6 sm:col-6 xs:col-12">
-                        <h6 class="font-sm mb-15">SIGUENOS</h6>
+                        <h6 class="font-base mb-15">SIGUENOS</h6>
                         <div class="w-100">
                             <i class="uil uil-linkedin p-x-5"></i>
                             <i class="uil uil-facebook p-x-5"></i>
