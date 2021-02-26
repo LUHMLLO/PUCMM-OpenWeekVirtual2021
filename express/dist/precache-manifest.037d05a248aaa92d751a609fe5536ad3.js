@@ -104,56 +104,56 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/img/logo.da436a17.png"
   },
   {
-    "revision": "4c792d7a577c1da09279b94058059959",
+    "revision": "bb1bfcf823fe55032fd3f1ca7b660232",
     "url": "/index.html"
   },
   {
-    "revision": "fb770b9120d6d1718961",
-    "url": "/js/app.8df86b0f.js"
+    "revision": "18cc75083ad9e3d0f87d",
+    "url": "/js/app.1b4b3571.js"
   },
   {
-    "revision": "fb770b9120d6d1718961",
-    "url": "/js/app.8df86b0f.js.map"
+    "revision": "18cc75083ad9e3d0f87d",
+    "url": "/js/app.1b4b3571.js.map"
   },
   {
-    "revision": "cc6f5b909d5acf005ec2",
-    "url": "/js/chunk-2d0bff16.1c9223e2.js"
+    "revision": "7e49b0e2ad6ca463145e",
+    "url": "/js/chunk-2d0bff16.b32f9e3c.js"
   },
   {
-    "revision": "cc6f5b909d5acf005ec2",
-    "url": "/js/chunk-2d0bff16.1c9223e2.js.map"
+    "revision": "7e49b0e2ad6ca463145e",
+    "url": "/js/chunk-2d0bff16.b32f9e3c.js.map"
   },
   {
-    "revision": "6cfea7daf1d979a70102",
-    "url": "/js/chunk-2d230ca4.eac4a20a.js"
+    "revision": "1f8963acad17746e473d",
+    "url": "/js/chunk-2d230ca4.ccc4b09c.js"
   },
   {
-    "revision": "6cfea7daf1d979a70102",
-    "url": "/js/chunk-2d230ca4.eac4a20a.js.map"
+    "revision": "1f8963acad17746e473d",
+    "url": "/js/chunk-2d230ca4.ccc4b09c.js.map"
   },
   {
-    "revision": "c2de45cf14e60ebbf9c5",
-    "url": "/js/chunk-2d237ca6.ee74565c.js"
+    "revision": "0095359eac609679c4e8",
+    "url": "/js/chunk-2d237ca6.0b8df91b.js"
   },
   {
-    "revision": "c2de45cf14e60ebbf9c5",
-    "url": "/js/chunk-2d237ca6.ee74565c.js.map"
+    "revision": "0095359eac609679c4e8",
+    "url": "/js/chunk-2d237ca6.0b8df91b.js.map"
   },
   {
-    "revision": "42ac4a0464841b653a12",
-    "url": "/js/chunk-2d5bb993.da2e4b97.js"
+    "revision": "172990b6f802745586c9",
+    "url": "/js/chunk-2d5bb993.aa14e87e.js"
   },
   {
-    "revision": "42ac4a0464841b653a12",
-    "url": "/js/chunk-2d5bb993.da2e4b97.js.map"
+    "revision": "172990b6f802745586c9",
+    "url": "/js/chunk-2d5bb993.aa14e87e.js.map"
   },
   {
-    "revision": "f81bfa7a3c2ed4666c7f",
-    "url": "/js/chunk-a6fed8b0.dd5de9d9.js"
+    "revision": "04894a57a28a4ba28133",
+    "url": "/js/chunk-a6fed8b0.4e2cd4a0.js"
   },
   {
-    "revision": "f81bfa7a3c2ed4666c7f",
-    "url": "/js/chunk-a6fed8b0.dd5de9d9.js.map"
+    "revision": "04894a57a28a4ba28133",
+    "url": "/js/chunk-a6fed8b0.4e2cd4a0.js.map"
   },
   {
     "revision": "5c91ff99b9000470b06e",
@@ -164,36 +164,44 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/js/chunk-vendors.66ebfbcc.js.map"
   },
   {
-    "revision": "1c7b5ad78905f62b62bc",
-    "url": "/js/rooms.2b18c7c9.js"
+    "revision": "2dfb1c7b17bcf1aad43b",
+    "url": "/js/rooms.b5d6fa8d.js"
   },
   {
-    "revision": "1c7b5ad78905f62b62bc",
-    "url": "/js/rooms.2b18c7c9.js.map"
+    "revision": "2dfb1c7b17bcf1aad43b",
+    "url": "/js/rooms.b5d6fa8d.js.map"
   },
   {
-    "revision": "18c479d94f7a517aa051",
-    "url": "/js/rooms0.aad80a10.js"
+    "revision": "388215d6034b8426bd83",
+    "url": "/js/rooms0.83858962.js"
   },
   {
-    "revision": "18c479d94f7a517aa051",
-    "url": "/js/rooms0.aad80a10.js.map"
+    "revision": "388215d6034b8426bd83",
+    "url": "/js/rooms0.83858962.js.map"
   },
   {
-    "revision": "658d561b705b5c753779",
-    "url": "/js/rooms1.a52ee210.js"
+    "revision": "663694c0b720a278206f",
+    "url": "/js/rooms1.9adb6b5b.js"
   },
   {
-    "revision": "658d561b705b5c753779",
-    "url": "/js/rooms1.a52ee210.js.map"
+    "revision": "663694c0b720a278206f",
+    "url": "/js/rooms1.9adb6b5b.js.map"
   },
   {
-    "revision": "8bc9f7d678ca17f636f7",
-    "url": "/js/test.37c7fb13.js"
+    "revision": "9e2c4b5cb7752ffbb0fc",
+    "url": "/js/stands.64e9200b.js"
   },
   {
-    "revision": "8bc9f7d678ca17f636f7",
-    "url": "/js/test.37c7fb13.js.map"
+    "revision": "9e2c4b5cb7752ffbb0fc",
+    "url": "/js/stands.64e9200b.js.map"
+  },
+  {
+    "revision": "75c3b1d6967258adba31",
+    "url": "/js/test.032b3fc7.js"
+  },
+  {
+    "revision": "75c3b1d6967258adba31",
+    "url": "/js/test.032b3fc7.js.map"
   },
   {
     "revision": "6634708b4c6f35999c9ca23af0789bcb",
