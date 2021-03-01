@@ -1,6 +1,7 @@
 <template>
-  <component :is="setLayout" id="app" class="font-sans vh:h-1000 overflow-hidden overflow-scroll scrollbar-none overscroll-contain" :class="[theme.primary_background,theme.primary_color]">
-    <router-view class="h-100"/>
+  <component :is="setLayout" id="app" class="font-sans vh:h-1000 overflow-hidden overflow-scroll scrollbar-none overscroll-contain" :class="[theme.primary_background, theme.primary_color]">
+    <router-view class="h-100 sm:d-none" />
+    <PortraitModeAlert />
   </component>
 </template>
 
@@ -8,9 +9,12 @@
 import GeneralLayout from "@/layouts/GeneralLayout";
 export default {
   name: "App",
+  components: {
+    PortraitModeAlert: () => import("@/components/PortraitModeAlert")
+  },
   computed: {
     setLayout() {
-      switch(this.$route.meta.type){
+      switch (this.$route.meta.type) {
         case "general":
           return "div";
         case "visualizer":
