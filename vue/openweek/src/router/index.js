@@ -16,21 +16,23 @@ const routes = [
     component: () => import(/* webpackChunkName: "dynamic_routes" */ "@/views/dynamic/inicio.vue"),
     meta: {
       name: "inicio"
-    }
-  },
-  {
-    path: "/conferencias/:city",
-    component: () => import(/* webpackChunkName: "dynamic_routes" */ "@/views/dynamic/conferencias.vue"),
-    meta: {
-      name: "conferencias"
-    }
-  },
-  {
-    path: "/facultades:city",
-    component: () => import(/* webpackChunkName: "dynamic_routes" */ "@/views/dynamic/facultades.vue"),
-    meta: {
-      name: "facultades"
-    }
+    },
+    children: [
+      {
+        path: "conferencias/",
+        component: () => import(/* webpackChunkName: "dynamic_routes" */ "@/views/dynamic/conferencias.vue"),
+        meta: {
+          name: "conferencias"
+        }
+      },
+      {
+        path: "facultades/:facultad",
+        component: () => import(/* webpackChunkName: "dynamic_routes" */ "@/views/dynamic/facultades.vue"),
+        meta: {
+          name: "facultades"
+        }
+      }
+    ]
   },
   {
     path: "/vidaestudiantil",

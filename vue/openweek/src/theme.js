@@ -41,16 +41,19 @@ Vue.mixin({
           icon: "d-inline-block m-auto"
         },
         color: {
-          primary: "color-baby-powder",
-          secondary: "color-graphite",
-          accent: "color-green-accent-4",
+          primary: "color-graphite",
+          secondary: "color-baby-powder",
+          accent: "color-amber",
           highlight: "color-white-fade-1"
         },
         background: {
-          primary: "bg-dark-powder",
-          secondary: "bg-grey-darken-4",
-          accent: "bg-green-accent-4",
+          primary: "bg-baby-powder",
+          secondary: "bg-grey-lighten-4",
+          accent: "bg-amber",
           highlight: "bg-white-fade-1"
+        },
+        height:{
+            tile: "height-500 md:height-500"
         }
       };
     }
