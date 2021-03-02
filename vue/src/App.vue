@@ -19,6 +19,8 @@ export default {
           return "div";
         case "visualizer":
           return "div";
+        case "stand":
+          return "div";
         default:
           return GeneralLayout;
       }

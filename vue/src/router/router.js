@@ -29,7 +29,7 @@ routes.push({
   component: () => import(/* webpackChunkName: "stands" */ "@/views/stands/Stand.vue"),
   meta: {
     name: "Stand",
-    type: "Stand"
+    type: "stand"
   }
 });
 

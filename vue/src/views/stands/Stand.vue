@@ -1,19 +1,24 @@
 <template>
-  <div class="container">
-    <div v-for="(data,index) in this.computedStand" :key="index">
-      <h1>id:{{data}}</h1>
+  <StandsLayout :standImg="require('@/assets/stands/stand-1.png')">
+    <div class="p-absolute vw:w-250 vw:h-50 bg-red bottom right mr-50 mb-50">
+      <div class="image-wrapper">
+        <img :src="standNameArt" alt="">
+      </div>
     </div>
-  </div>
+  </StandsLayout>
 </template>
 
 <script>
 import { GET_Stands_By_Name } from "@/graphql/Stands";
 export default {
   name: "Stand",
+  components: {
+    StandsLayout: () => import("@/layouts/StandsLayout")
+  },
   data() {
     return {
-      stands: null,
-    }
+      stands: null
+    };
   },
   apollo: {
     stands: {
@@ -26,9 +31,15 @@ export default {
       }
     }
   },
-  computed:{
-    computedStand(){
-      return this.stands
+  computed: {
+    computedStand: function() {
+      return this.stands;
+    },
+    Obj_Stand() {
+      return this.computedStand[0];
+    },
+    standNameArt() {
+      return this.Obj_Stand.Arte.url;
     }
   },
 };
