@@ -5,8 +5,6 @@
     <div id="visualizer-wrapper" class="h-100 w-100">
       <canvas id="threejs" class="vh:h-1000 vw:w-1000"></canvas>
     </div>
-
-    <NavigationBottom class="p-absolute bottom left w-100" />
   </div>
 </template>
 
@@ -159,7 +157,7 @@ export default {
       this.dirLight.shadow.mapSize.height = 1024 * 4;
       this.scene.add(this.dirLight);
     },
-    setSkybox: function(){
+    setSkybox: function () {
       let materialArray = [];
 
       const ceilingTexture = "ivan-bandura-bav73b2bp9o-unsplash.png";
@@ -167,65 +165,65 @@ export default {
       const wallSize = 8;
       const floorTexture = "bernard-hermant-qi-H70ga93s-unsplash.png";
 
-      let texture_up = new THREE.TextureLoader().load('/assets/textures/'+ceilingTexture);
-      texture_up.repeat.set(6,6);
+      let texture_up = new THREE.TextureLoader().load("/assets/textures/" + ceilingTexture);
+      texture_up.repeat.set(6, 6);
       texture_up.wrapS = THREE.RepeatWrapping;
       texture_up.wrapT = THREE.RepeatWrapping;
       texture_up.encoding = THREE.sRGBEncoding;
 
-      let texture_dn = new THREE.TextureLoader().load('/assets/textures/'+floorTexture);
-      texture_dn.repeat.set(16,16);
+      let texture_dn = new THREE.TextureLoader().load("/assets/textures/" + floorTexture);
+      texture_dn.repeat.set(16, 16);
       texture_dn.wrapS = THREE.RepeatWrapping;
       texture_dn.wrapT = THREE.RepeatWrapping;
       texture_dn.encoding = THREE.sRGBEncoding;
 
-      let texture_ft = new THREE.TextureLoader().load('/assets/textures/'+wallsTexture);
-      texture_ft.repeat.set(wallSize,wallSize);
+      let texture_ft = new THREE.TextureLoader().load("/assets/textures/" + wallsTexture);
+      texture_ft.repeat.set(wallSize, wallSize);
       texture_ft.wrapS = THREE.RepeatWrapping;
       texture_ft.wrapT = THREE.RepeatWrapping;
       texture_ft.encoding = THREE.sRGBEncoding;
 
-      let texture_bk = new THREE.TextureLoader().load('/assets/textures/'+wallsTexture);
-      texture_bk.repeat.set(wallSize,wallSize);
+      let texture_bk = new THREE.TextureLoader().load("/assets/textures/" + wallsTexture);
+      texture_bk.repeat.set(wallSize, wallSize);
       texture_bk.wrapS = THREE.RepeatWrapping;
       texture_bk.wrapT = THREE.RepeatWrapping;
       texture_bk.encoding = THREE.sRGBEncoding;
 
-      let texture_rt = new THREE.TextureLoader().load('/assets/textures/'+wallsTexture);
-      texture_rt.repeat.set(wallSize,wallSize);
+      let texture_rt = new THREE.TextureLoader().load("/assets/textures/" + wallsTexture);
+      texture_rt.repeat.set(wallSize, wallSize);
       texture_rt.wrapS = THREE.RepeatWrapping;
       texture_rt.wrapT = THREE.RepeatWrapping;
       texture_rt.encoding = THREE.sRGBEncoding;
 
-      let texture_lf = new THREE.TextureLoader().load('/assets/textures/'+wallsTexture);
-      texture_lf.repeat.set(wallSize,wallSize);
+      let texture_lf = new THREE.TextureLoader().load("/assets/textures/" + wallsTexture);
+      texture_lf.repeat.set(wallSize, wallSize);
       texture_lf.wrapS = THREE.RepeatWrapping;
       texture_lf.wrapT = THREE.RepeatWrapping;
       texture_lf.encoding = THREE.sRGBEncoding;
-        
-      materialArray.push(new THREE.MeshStandardMaterial( { map: texture_ft }));
-      materialArray.push(new THREE.MeshStandardMaterial( { map: texture_bk }));
-      materialArray.push(new THREE.MeshStandardMaterial( { map: texture_up }));
-      materialArray.push(new THREE.MeshPhongMaterial( { map: texture_dn,specular : new  THREE.Color("grey"),shininess: 25}));
-      materialArray.push(new THREE.MeshStandardMaterial( { map: texture_rt }));
-      materialArray.push(new THREE.MeshStandardMaterial( { map: texture_lf }));
-        
-      for (let i = 0; i < 6; i++){
+
+      materialArray.push(new THREE.MeshStandardMaterial({ map: texture_ft }));
+      materialArray.push(new THREE.MeshStandardMaterial({ map: texture_bk }));
+      materialArray.push(new THREE.MeshStandardMaterial({ map: texture_up }));
+      materialArray.push(new THREE.MeshPhongMaterial({ map: texture_dn, specular: new THREE.Color("grey"), shininess: 25 }));
+      materialArray.push(new THREE.MeshStandardMaterial({ map: texture_rt }));
+      materialArray.push(new THREE.MeshStandardMaterial({ map: texture_lf }));
+
+      for (let i = 0; i < 6; i++) {
         materialArray[i].side = THREE.DoubleSide;
         materialArray[i].receiveShadow = true;
-        }
-        
-      let skyboxGeo = new THREE.BoxGeometry( 25, 10.5, 15);
-      let skybox = new THREE.Mesh( skyboxGeo, materialArray );
-      skybox.position.y = 3.50;
+      }
+
+      let skyboxGeo = new THREE.BoxGeometry(25, 10.5, 15);
+      let skybox = new THREE.Mesh(skyboxGeo, materialArray);
+      skybox.position.y = 3.5;
       skybox.receiveShadow = true;
-      this.scene.add( skybox );
+      this.scene.add(skybox);
     },
     setfloor: function () {
       const geometry = new THREE.PlaneGeometry(30, 30, 1, 1);
-      
+
       const texture = new THREE.TextureLoader().load("/assets/textures/floor.png");
-      texture.repeat.set(9,9);
+      texture.repeat.set(9, 9);
       texture.wrapS = THREE.RepeatWrapping;
       texture.wrapT = THREE.RepeatWrapping;
       texture.encoding = THREE.sRGBEncoding;
@@ -238,7 +236,7 @@ export default {
       floor.rotation.x = -0.5 * Math.PI;
       floor.position.y = -1.75;
       floor.receiveShadow = true;
-      
+
       this.scene.add(floor);
     },
 
@@ -265,7 +263,7 @@ export default {
       smaapass.renderToScreen = true;
       this.composer.addPass(smaapass);
 
-      const bloomPass = new UnrealBloomPass(new THREE.Vector2(this.canvas_wrapper.clientWidth, this.canvas_wrapper.clientHeight), 0.10, 0, 0);
+      const bloomPass = new UnrealBloomPass(new THREE.Vector2(this.canvas_wrapper.clientWidth, this.canvas_wrapper.clientHeight), 0.1, 0, 0);
       bloomPass.renderToScreen = true;
       this.composer.addPass(bloomPass);
 

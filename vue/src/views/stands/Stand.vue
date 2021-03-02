@@ -1,7 +1,7 @@
 <template>
   <div class="container">
     <div v-for="(data,index) in this.computedStand" :key="index">
-      <h1>id:{{data.id}}</h1>
+      <h1>id:{{data}}</h1>
     </div>
   </div>
 </template>
@@ -13,7 +13,6 @@ export default {
   data() {
     return {
       stands: null,
-      stand_id: this.computedStand
     }
   },
   apollo: {
@@ -32,8 +31,5 @@ export default {
       return this.stands
     }
   },
-  mounted(){
-    console.log(this.computedStand);
-  }
 };
 </script>

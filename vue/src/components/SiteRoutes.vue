@@ -1,10 +1,10 @@
 <template>
   <div class="d-flex content-center">
     <router-link :to="route.path" class="p-x-10 d-inline-flex text-center align-center m-y-auto" v-for="(route, index) in NewRouteList" :key="index">
-      <small class="font-sm font-medium uppercase">{{ route.name }}</small>
+      <small class="font-base font-medium uppercase">{{ route.name }}</small>
     </router-link>
 
-    <i class="uil uil-apps mt-auto mb-2 cursor-pointer font-base font-medium uppercase ml-10" @pointerdown.prevent="RightBar = !RightBar" />
+    <i class="uil uil-apps mt-auto mb-2 cursor-pointer font-xl font-medium uppercase ml-10" @pointerdown.prevent="RightBar = !RightBar" />
 
     <div class="sidebar p-fixed top right vw:w-300" v-if="RightBar">
       <div class="p-fixed inset bg-black-fade-5 z-index-10 cursor-pointer" @pointerdown.prevent="RightBar = !RightBar" />

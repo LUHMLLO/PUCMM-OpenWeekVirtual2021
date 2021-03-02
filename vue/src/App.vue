@@ -26,3 +26,21 @@ export default {
   }
 };
 </script>
+<style>
+@import url("https://fonts.googleapis.com/css2?family=Heebo&display=swap");
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+span,
+label,
+li,
+ul,
+a,
+small {
+  font-family: "Heebo", sans-serif;
+}
+</style>

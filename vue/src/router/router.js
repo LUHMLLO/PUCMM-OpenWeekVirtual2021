@@ -9,51 +9,51 @@ const routes = [];
 
 routes.push({
   path: "/",
-  name: "Welcome",
   component: () => import(/* webpackChunkName: "rooms" */ "@/views/rooms/landing/Welcome.vue"),
   meta: {
-    type: "general",
-  },
+    name: "Welcome",
+    type: "general"
+  }
 });
 routes.push({
   path: "/visualizer/",
-  alias: ['/santiago/visualizer','/santodomingo/visualizer'],
-  name: "Visualizer",
+  alias: ["/santiago/visualizer", "/santodomingo/visualizer"],
   component: () => import(/* webpackChunkName: "test" */ "@/views/test/Visualizer.vue"),
   meta: {
-    type: "visualizer",
-  },
+    name: "Visualizer",
+    type: "visualizer"
+  }
 });
 routes.push({
   path: "/stand/:variable",
   component: () => import(/* webpackChunkName: "stands" */ "@/views/stands/Stand.vue"),
   meta: {
     name: "Stand",
-    type: "Stand",
-  },
+    type: "Stand"
+  }
 });
 
-santiago_routes.routes.forEach((route) => {
+santiago_routes.routes.forEach(route => {
   routes.push(route);
 });
 
-santodomingo_routes.routes.forEach((route) => {
+santodomingo_routes.routes.forEach(route => {
   routes.push(route);
 });
 
 routes.push({
   path: "/*",
-  name: "err404",
   component: () => import(/* webpackChunkName: "rooms" */ "@/views/rooms/landing/err404.vue"),
   meta: {
-    type: "general",
-  },
+    name: "err404",
+    type: "general"
+  }
 });
 
 const router = new VueRouter({
   mode: "history",
   base: process.env.BASE_URL,
-  routes,
+  routes
 });
 
 export default router;
