@@ -1,11 +1,28 @@
 <template>
-  <StandsLayout :standImg="require('@/assets/stands/stand-1.png')">
-    <div class="p-absolute vw:w-250 vw:h-50 bg-red bottom right mr-50 mb-50">
-      <div class="image-wrapper">
-        <img :src="standNameArt" alt="">
+  <div>
+    <StandsLayout :standImg="require('@/assets/stands/stand-1.png')" v-if="this.stands">
+      <div class="p-absolute vw:w-250 vw:h-50 bg-red bottom left ml-50 mb-50">
+        <div class="image-wrapper p-relative h-100">
+          <img :src="this.Obj_Stand.Arte.url" alt="" />
+        </div>
       </div>
-    </div>
-  </StandsLayout>
+      <div class="p-absolute vw:w-250 vw:h-50 bg-red bottom right mr-50 mb-50">
+        <div class="image-wrapper p-relative h-100">
+          <img :src="this.Obj_Stand.Banner_Centro.url" alt="" />
+        </div>
+      </div>
+      <div class="p-absolute vw:w-250 vw:h-50 bg-red top left ml-50 mt-50">
+        <div class="image-wrapper p-relative h-100">
+          <img :src="this.Obj_Stand.Banner_Izquierda.url" alt="" />
+        </div>
+      </div>
+      <div class="p-absolute vw:w-250 vw:h-50 bg-red top right mr-50 mt-50">
+        <div class="image-wrapper p-relative h-100">
+          <img :src="this.Obj_Stand.Banner_Derecha.url" alt="" />
+        </div>
+      </div>
+    </StandsLayout>
+  </div>
 </template>
 
 <script>
@@ -32,15 +49,9 @@ export default {
     }
   },
   computed: {
-    computedStand: function() {
-      return this.stands;
-    },
     Obj_Stand() {
-      return this.computedStand[0];
-    },
-    standNameArt() {
-      return this.Obj_Stand.Arte.url;
+      return this.stands[0];
     }
-  },
+  }
 };
 </script>

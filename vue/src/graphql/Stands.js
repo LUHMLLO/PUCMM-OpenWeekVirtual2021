@@ -24,6 +24,9 @@ const GET_Stands_By_Name = gql`
       id
       Nombre
       Arte {url}
+      Banner_Centro {url}
+      Banner_Izquierda {url}
+      Banner_Derecha {url}
     }
   }
 `;

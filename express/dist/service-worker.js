@@ -14,7 +14,7 @@
 importScripts("https://storage.googleapis.com/workbox-cdn/releases/4.3.1/workbox-sw.js");
 
 importScripts(
-  "/precache-manifest.b53292f97d9b856e19fc11811f4489d3.js"
+  "/precache-manifest.71c638e8618aedeac6b40df1e7be1184.js"
 );
 
 workbox.core.setCacheNameDetails({prefix: "exhibicion"});

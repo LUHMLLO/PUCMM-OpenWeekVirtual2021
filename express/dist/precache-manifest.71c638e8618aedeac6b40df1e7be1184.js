@@ -32,11 +32,19 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/assets/textures/keith-misner-h0Vxgz5tyXA-unsplash.png"
   },
   {
+    "revision": "c6e0b828db73d261c9e1",
+    "url": "/css/app.993564f3.css"
+  },
+  {
+    "revision": "c6e0b828db73d261c9e1",
+    "url": "/css/app.993564f3.css.map"
+  },
+  {
     "revision": "7e0e6abc3f44d7c084808ed739d49375",
     "url": "/favicon.ico"
   },
   {
-    "revision": "7e0e6abc3f44d7c084808ed739d49375",
+    "revision": "78494794ad33ec7f902fd08505230cb5",
     "url": "/icon.png"
   },
   {
@@ -44,12 +52,20 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/img/auditorio-1.a23de0ef.png"
   },
   {
+    "revision": "a23de0ef471e2a9ae07972b1399ab326",
+    "url": "/img/auditorio-2.a23de0ef.png"
+  },
+  {
+    "revision": "a23de0ef471e2a9ae07972b1399ab326",
+    "url": "/img/auditorio-3.a23de0ef.png"
+  },
+  {
     "revision": "db7f0f4991602c08bf0161a1e8659722",
-    "url": "/img/auditorio-2.db7f0f49.png"
+    "url": "/img/bk-auditorio-2.db7f0f49.png"
   },
   {
     "revision": "d6bb539d71c4653eed3adf0219f76c8e",
-    "url": "/img/auditorio-3.d6bb539d.png"
+    "url": "/img/bk-auditorio-3.d6bb539d.png"
   },
   {
     "revision": "025737a38a6103af91a080e26d564e1e",
@@ -92,8 +108,8 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/img/exterior.efab694c.png"
   },
   {
-    "revision": "7e0e6abc3f44d7c084808ed739d49375",
-    "url": "/img/icon.7e0e6abc.png"
+    "revision": "78494794ad33ec7f902fd08505230cb5",
+    "url": "/img/icon.78494794.png"
   },
   {
     "revision": "3c9227f8c04d4a10ce9ce77dacc1a830",
@@ -104,68 +120,68 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/img/lobby.4351cb49.png"
   },
   {
-    "revision": "da436a179fcb75ff1daab1e994978c41",
-    "url": "/img/logo.da436a17.png"
+    "revision": "5bdade38fd94fd9bb4a845a687597176",
+    "url": "/img/stand-1.5bdade38.png"
   },
   {
-    "revision": "54e77a22564d0b1a7741b0ffbdd0e85f",
+    "revision": "a36d7550746861549bbe946417df5cfc",
     "url": "/index.html"
   },
   {
-    "revision": "70f637df9c04b3569c0d",
-    "url": "/js/app.e9ca40e5.js"
+    "revision": "c6e0b828db73d261c9e1",
+    "url": "/js/app.3c849588.js"
   },
   {
-    "revision": "70f637df9c04b3569c0d",
-    "url": "/js/app.e9ca40e5.js.map"
+    "revision": "c6e0b828db73d261c9e1",
+    "url": "/js/app.3c849588.js.map"
   },
   {
-    "revision": "7e49b0e2ad6ca463145e",
-    "url": "/js/chunk-2d0bff16.b32f9e3c.js"
+    "revision": "3f40d266bf929428c512",
+    "url": "/js/chunk-2d0bff16.be6589b8.js"
   },
   {
-    "revision": "7e49b0e2ad6ca463145e",
-    "url": "/js/chunk-2d0bff16.b32f9e3c.js.map"
+    "revision": "3f40d266bf929428c512",
+    "url": "/js/chunk-2d0bff16.be6589b8.js.map"
   },
   {
-    "revision": "1f8963acad17746e473d",
-    "url": "/js/chunk-2d230ca4.ccc4b09c.js"
+    "revision": "c9cbaf8a150702079163",
+    "url": "/js/chunk-2d0e6c76.a8c42428.js"
   },
   {
-    "revision": "1f8963acad17746e473d",
-    "url": "/js/chunk-2d230ca4.ccc4b09c.js.map"
+    "revision": "c9cbaf8a150702079163",
+    "url": "/js/chunk-2d0e6c76.a8c42428.js.map"
   },
   {
-    "revision": "0095359eac609679c4e8",
-    "url": "/js/chunk-2d237ca6.0b8df91b.js"
+    "revision": "12c8bd4b08868befb91d",
+    "url": "/js/chunk-2d237ca6.06a56fd7.js"
   },
   {
-    "revision": "0095359eac609679c4e8",
-    "url": "/js/chunk-2d237ca6.0b8df91b.js.map"
+    "revision": "12c8bd4b08868befb91d",
+    "url": "/js/chunk-2d237ca6.06a56fd7.js.map"
   },
   {
-    "revision": "172990b6f802745586c9",
-    "url": "/js/chunk-2d5bb993.aa14e87e.js"
+    "revision": "5b8941b0c7bf221a8780",
+    "url": "/js/chunk-5999a864.e1fdfaf9.js"
   },
   {
-    "revision": "172990b6f802745586c9",
-    "url": "/js/chunk-2d5bb993.aa14e87e.js.map"
+    "revision": "5b8941b0c7bf221a8780",
+    "url": "/js/chunk-5999a864.e1fdfaf9.js.map"
   },
   {
-    "revision": "02d48b2cd385fd9f16ca",
-    "url": "/js/chunk-5999a864.b04cce26.js"
+    "revision": "9b59758cb87b49691524",
+    "url": "/js/chunk-a6fed8b0.1ddad52f.js"
   },
   {
-    "revision": "02d48b2cd385fd9f16ca",
-    "url": "/js/chunk-5999a864.b04cce26.js.map"
+    "revision": "9b59758cb87b49691524",
+    "url": "/js/chunk-a6fed8b0.1ddad52f.js.map"
   },
   {
-    "revision": "04894a57a28a4ba28133",
-    "url": "/js/chunk-a6fed8b0.4e2cd4a0.js"
+    "revision": "6571b3218711f1e24289",
+    "url": "/js/chunk-b0ecfe24.7d402759.js"
   },
   {
-    "revision": "04894a57a28a4ba28133",
-    "url": "/js/chunk-a6fed8b0.4e2cd4a0.js.map"
+    "revision": "6571b3218711f1e24289",
+    "url": "/js/chunk-b0ecfe24.7d402759.js.map"
   },
   {
     "revision": "5c91ff99b9000470b06e",
@@ -176,44 +192,44 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/js/chunk-vendors.66ebfbcc.js.map"
   },
   {
-    "revision": "2dfb1c7b17bcf1aad43b",
-    "url": "/js/rooms.b5d6fa8d.js"
+    "revision": "397dcb45cabeed817620",
+    "url": "/js/rooms.74fb0586.js"
   },
   {
-    "revision": "2dfb1c7b17bcf1aad43b",
-    "url": "/js/rooms.b5d6fa8d.js.map"
+    "revision": "397dcb45cabeed817620",
+    "url": "/js/rooms.74fb0586.js.map"
   },
   {
-    "revision": "388215d6034b8426bd83",
-    "url": "/js/rooms0.83858962.js"
+    "revision": "9ff9f46155334187fd9d",
+    "url": "/js/rooms0.0e83d2dd.js"
   },
   {
-    "revision": "388215d6034b8426bd83",
-    "url": "/js/rooms0.83858962.js.map"
+    "revision": "9ff9f46155334187fd9d",
+    "url": "/js/rooms0.0e83d2dd.js.map"
   },
   {
-    "revision": "663694c0b720a278206f",
-    "url": "/js/rooms1.9adb6b5b.js"
+    "revision": "f98e8985d205e4a9f6f5",
+    "url": "/js/rooms1.a0d7b292.js"
   },
   {
-    "revision": "663694c0b720a278206f",
-    "url": "/js/rooms1.9adb6b5b.js.map"
+    "revision": "f98e8985d205e4a9f6f5",
+    "url": "/js/rooms1.a0d7b292.js.map"
   },
   {
-    "revision": "9e2c4b5cb7752ffbb0fc",
-    "url": "/js/stands.64e9200b.js"
+    "revision": "23251bf8317bfb5bf58e",
+    "url": "/js/stands.960cb061.js"
   },
   {
-    "revision": "9e2c4b5cb7752ffbb0fc",
-    "url": "/js/stands.64e9200b.js.map"
+    "revision": "23251bf8317bfb5bf58e",
+    "url": "/js/stands.960cb061.js.map"
   },
   {
-    "revision": "75c3b1d6967258adba31",
-    "url": "/js/test.032b3fc7.js"
+    "revision": "00df52b51d81e95a0c4a",
+    "url": "/js/test.f651c506.js"
   },
   {
-    "revision": "75c3b1d6967258adba31",
-    "url": "/js/test.032b3fc7.js.map"
+    "revision": "00df52b51d81e95a0c4a",
+    "url": "/js/test.f651c506.js.map"
   },
   {
     "revision": "6634708b4c6f35999c9ca23af0789bcb",
