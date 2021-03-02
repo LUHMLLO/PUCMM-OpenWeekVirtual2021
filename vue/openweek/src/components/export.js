@@ -1,7 +1,7 @@
-import Vue from 'vue'
+import Vue from "vue";
 Vue.mixin({
-    components:{
-        //Navbar:()=>import('@/components/Navbar'),
-        Footer:()=>import('@/components/Footer'),
-    }
-})
+  components: {
+    Navbar: () => import("@/components/Navbar"),
+    Footer: () => import("@/components/Footer")
+  }
+});

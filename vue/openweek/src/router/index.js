@@ -6,6 +6,7 @@ Vue.use(VueRouter);
 const routes = [
   {
     path: "/",
+    alias: "/inicio",
     component: () => import(/* webpackChunkName: "static" */ "@/views/static/landing.vue"),
     meta: {
       name: "landing"
