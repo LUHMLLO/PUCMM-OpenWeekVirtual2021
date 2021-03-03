@@ -34,21 +34,13 @@
           <h2 :class="[theme.font.title]">explora la plataforma</h2>
         </div>
         <div class="row offset-x-16 flex-grow-1 justify-center flex-nowrap">
-          <router-link to="/inicio/santiago" class="col-6 p-0">
-            <div :class="[theme.height.tile]">
+          <router-link to="/inicio/santiago" class="border d-inline-flex justify-center" :class="[theme.padding.p]">
+            <div class="width-200 flex-grow-1 m-auto debug" :class="[theme.margin.mr]">
               <div class="image-wrapper h-100">
                 <img src="@/assets/landing/background.png" alt="citybg" />
               </div>
             </div>
-            <h3 :class="[theme.font.subtitle, theme.margin.mt]">Campus de Santiago</h3>
-          </router-link>
-          <router-link to="/inicio/santodomingo" class="col-6 p-0">
-            <div :class="[theme.height.tile]">
-              <div class="image-wrapper h-100">
-                <img src="@/assets/landing/background.png" alt="citybg" />
-              </div>
-            </div>
-            <h3 :class="[theme.font.subtitle, theme.margin.mt]">Campus de SantoDomingo</h3>
+            <h3 class="m-auto debug" :class="[theme.font.subtitle]">Campus de Santiago</h3>
           </router-link>
         </div>
       </div>
