@@ -12,7 +12,7 @@
     <link type="text/css" rel="stylesheet" href="https://unicons.iconscout.com/release/v3.0.6/css/line.css" />
   </head>
   <body>
-    <div id="app" class="font-sans bg-grey-lighten-4">
+    <div id="app" class="font-sans bg-grey-lighten-4 overflow-hidden w-100 sm:d-none">
       <!----------------------------------------------------------------->
       <div class="navbar bg-white">
         <div class="navbar-content container p-y-16">
@@ -52,33 +52,33 @@
       </div>
       <!----------------------------------------------------------------->
       <header class="w-100 d-block vh:h-600 overflow-hidden">
-        <div class="p-relative w-100 h-100" style="object-fit: fill !important;">
-          <img class="w-100 h-100" src="./assets/OpenWeekBannerPrincipal.png" alt="" />
+        <div class="image-wrapper h-100">
+          <img src="./assets/OpenWeekBannerPrincipal.png" alt="" />
         </div>
       </header>
       <!----------------------------------------------------------------->
       <section class="p-y-50">
-        <div class="container d-flex flex-column">
+        <div class="container d-flex flex-column p-y-50">
           <h4 class="font-xl uppercase text-center">Conoce nuestros campus</h4>
           <div class="row flex-grow-1">
             <a href="/exterior.html" class="flex-grow-1 p-16">
               <div class="p-16 depth-1-grey d-flex content-center bg-white">
-                <div class="width-50 heihgt-50 m-auto mr-8">
+                <div class="width-50 heihgt-50 m-y-auto mr-16 ml-0">
                   <div class="image-wrapper h-100">
                     <img src="./assets/campus_santodomingo.png" alt="" />
                   </div>
                 </div>
-                <h3 class="m-auto">Campus de Santo Domingo</h3>
+                <h3 class="m-auto  ml-0">Campus de Santo Domingo</h3>
               </div>
             </a>
             <div class="flex-grow-1 p-16">
               <a href="/exterior.html" class="p-16 depth-1-grey d-flex content-center bg-white">
-                <div class="width-50 heihgt-50 m-auto mr-8">
+                <div class="width-50 heihgt-50 m-y-auto mr-16 ml-0">
                   <div class="image-wrapper h-100">
                     <img src="./assets/campus_santiago.png" alt="" />
                   </div>
                 </div>
-                <h3 class="m-auto">Campus de Santiago</h3>
+                <h3 class="m-auto  ml-0">Campus de Santiago</h3>
               </a>
             </div>
           </div>
@@ -194,6 +194,22 @@
       </footer>
       <!----------------------------------------------------------------->
     </div>
+    <!---------------->
+    <div class="d-none sm:d-flex p-fixed inset h-100 w-100 z-index-11 justify-center content-center items-center color-baby-powder">
+      <div class="image-wrapper image-background w-100 h-100 image-blur-12 image-overlay-6">
+        <img src="./assets/OpenWeekBannerPrincipal.png" alt="" />
+      </div>
+      <div class="container m-auto text-center p-relative">
+        <div class="width-200 m-auto">
+          <div class="image-wrapper">
+            <img src="./assets/icon.png" alt="" />
+          </div>
+        </div>
+        <h1 class="font-4xl xs:font-2xl font-sans">OPEN WEEK VIRTUAL no puede ser visualizado de manera vertical</h1>
+        <h2 class="font-2xl xs:font-xl font-sans">Porfavor rota tu dispositivo</h2>
+      </div>
+    </div>
+    <!---------------->
   </body>
 </html>
 
