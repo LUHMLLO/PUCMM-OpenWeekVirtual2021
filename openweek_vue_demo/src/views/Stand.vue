@@ -8,7 +8,7 @@
           <div class="p-absolute bg-black w-100 h-100 inset opacity-0"></div>
         </div>
 
-        <div class="vw:w-180 vw:h-110 p-absolute top left vw:mt-170 vw:ml-460 d-flex justify-center bg-black depth-1">
+        <div class="vw:w-190 vw:h-110 p-absolute top left vw:mt-155 vw:ml-460 d-flex justify-center bg-black depth-1">
           <iframe
             width="100%"
             height="100%"
@@ -19,19 +19,19 @@
           ></iframe>
         </div>
 
-        <div class="vw:w-243 vw:h-63 p-absolute bottom right vw:mb-38 vw:mr-105">
+        <div class="vw:w-244 vw:h-66 p-absolute bottom right vw:mb-20 vw:mr-105">
           <div class="image-wrapper h-100">
             <img src="@/assets/Nombres de Carreras para Counter P3-06.jpg" />
           </div>
         </div>
 
-        <div class="vw:w-126 vw:h-300 p-absolute bottom left vw:mb-20 vw:ml-120">
+        <div class="vw:w-126 vw:h-300 p-absolute bottom left vw:mb-10 vw:ml-120">
           <div class="image-wrapper h-100">
             <img src="@/assets/solicitainfo_stand.jpg" alt="stan" />
           </div>
         </div>
 
-        <div class="vw:w-60 vw:h-125 p-absolute top right vw:mt-160 vw:mr-208">
+        <div class="vw:w-60 vw:h-125 p-absolute top right vw:mt-155 vw:mr-208">
           <div class="image-wrapper h-100">
             <img src="@/assets/solicitainfo_stand.jpg" alt="stand" />
           </div>

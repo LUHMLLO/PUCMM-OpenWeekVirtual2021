@@ -6,8 +6,20 @@ import store from "./store";
 
 Vue.config.productionTip = false;
 
-new Vue({
+const app = new Vue({
+  data: { loading: false },
   router,
   store,
   render: h => h(App)
 }).$mount("#app");
+
+router.beforeEach((to, from, next) => {
+  app.loading = true;
+  next();
+});
+
+router.afterEach(() => {
+  setTimeout(() => {
+    (app.loading = false), 5000;
+  });
+});
