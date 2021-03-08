@@ -1,0 +1,40 @@
+import Vue from "vue";
+import VueRouter from "vue-router";
+
+Vue.use(VueRouter);
+
+const routes = [
+  {
+    path: "/",
+    name: "Home",
+    component: () => import(/* webpackChunkName: "home" */ "@/views/Home.vue")
+  },
+  {
+    path: "/exterior",
+    name: "Exterior",
+    component: () => import(/* webpackChunkName: "exterior" */ "@/views/Exterior.vue")
+  },
+  {
+    path: "/auditorio",
+    name: "Auditorio",
+    component: () => import(/* webpackChunkName: "auditorio" */ "@/views/Auditorio.vue")
+  },
+  {
+    path: "/facultad/:name",
+    name: "Facultad",
+    component: () => import(/* webpackChunkName: "facultad" */ "@/views/Facultad.vue")
+  },
+  {
+    path: "/stand/:name",
+    name: "Stand",
+    component: () => import(/* webpackChunkName: "stand" */ "@/views/Stand.vue")
+  }
+];
+
+const router = new VueRouter({
+  mode: "history",
+  base: process.env.BASE_URL,
+  routes
+});
+
+export default router;

@@ -1,0 +1,51 @@
+<template>
+  <div id="home">
+    <!----------------------------------------------------------------->
+    <header class="w-100 d-block height-400 overflow-hidden">
+      <div class="image-wrapper h-100">
+        <img src="@/assets/bannerevent.jpeg" alt="" />
+      </div>
+    </header>
+    <!----------------------------------------------------------------->
+    <section class="p-y-50">
+      <div class="container d-flex flex-column pb-50">
+        <h4 class="font-xl uppercase text-center mt-0">Conoce nuestros campus</h4>
+        <div class="row w-100 justify-center flex-grow-1">
+          <!----------------------------------------------------------------->
+          <div class="col-6" v-for="(city, index) in cities" :key="index">
+            <router-link to="/exterior" class="d-flex p-16 depth-1-grey w-100 h-100 bg-white">
+              <div class="width-50 heihgt-50 m-y-auto mr-16 ml-0">
+                <div class="image-wrapper">
+                  <img :src="city.icon" alt="" />
+                </div>
+              </div>
+
+              <h3 class="m-auto ml-0 d-inline-block">Campus de {{ city.name }}</h3>
+            </router-link>
+          </div>
+          <!----------------------------------------------------------------->
+        </div>
+      </div>
+    </section>
+    <!----------------------------------------------------------------->
+  </div>
+</template>
+
+<script>
+export default {
+  data() {
+    return {
+      cities: [
+        {
+          icon: require("@/assets/campus_santiago.png"),
+          name: "Santiago"
+        },
+        {
+          icon: require("@/assets/campus_santodomingo.png"),
+          name: "Santo Domingo"
+        }
+      ]
+    };
+  }
+};
+</script>
