@@ -15,7 +15,7 @@ const routes = [
     component: () => import(/* webpackChunkName: "exterior" */ "@/views/Exterior.vue")
   },
   {
-    path: "/auditorio",
+    path: "/auditorio/:city",
     name: "Auditorio",
     component: () => import(/* webpackChunkName: "auditorio" */ "@/views/Auditorio.vue")
   },

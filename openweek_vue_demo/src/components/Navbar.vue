@@ -2,7 +2,7 @@
   <div id="navbar" class="navbar bg-white">
     <div class="navbar-content container p-y-16">
       <div class="navbar-section">
-        <div class="width-250">
+        <div class="width-200">
           <router-link to="/" class="image-wrapper">
             <img src="@/assets/logo.png" alt="logo" />
           </router-link>
@@ -11,9 +11,14 @@
       <ul class="navbar-section sm:d-none">
         <li class="p-16 dropdown-wrapper m-y-auto">
           <button class="font-md font-bold uppercase toggle p-0 border-none bg-transparent">conferencias</button>
-          <div class="dropdown offset-l-16 mt-16 flex-column bg-white p-16 whitespace-nowrap depth-1-grey">
-            <a href="#" class="font-bold uppercase flex-shrink-0 flex-grow-1 p-16 w-100 text-left">Campus de Santiago</a>
-            <a href="#" class="font-bold uppercase flex-shrink-0 flex-grow-1 p-16 w-100 text-left">Campus de Santo Domingo</a>
+          <div class="dropdown tangible offset-l-16 mt-16 flex-column bg-white p-16 whitespace-nowrap depth-1-grey">
+            <router-link
+              :to="'/auditorio/' + city.name.replace(/\s/g, '').toLowerCase()"
+              class="font-bold uppercase flex-shrink-0 flex-grow-1 p-16 w-100 text-left"
+              v-for="(city, index) in cities"
+              :key="index"
+              >Campus de {{ city.name }}</router-link
+            >
           </div>
         </li>
         <li class="p-16 dropdown-wrapper m-y-auto">
@@ -28,12 +33,8 @@
             >
           </div>
         </li>
-        <li class="p-16 dropdown-wrapper m-y-auto">
+        <li class="p-16 m-y-auto">
           <button class="font-md font-bold uppercase toggle p-0 border-none bg-transparent">programa</button>
-          <div class="dropdown offset-l-16 mt-16 flex-column bg-white p-16 whitespace-nowrap depth-1-grey">
-            <a href="#" class="font-bold uppercase flex-shrink-0 flex-grow-1 p-16 w-100 text-left">Campus de Santiago</a>
-            <a href="#" class="font-bold uppercase flex-shrink-0 flex-grow-1 p-16 w-100 text-left">Campus de Santo Domingo</a>
-          </div>
         </li>
       </ul>
     </div>
@@ -44,6 +45,16 @@
 export default {
   data() {
     return {
+      cities: [
+        {
+          icon: require("@/assets/campus_santiago.png"),
+          name: "Santiago"
+        },
+        {
+          icon: require("@/assets/campus_santodomingo.png"),
+          name: "Santo Domingo"
+        }
+      ],
       facultades: [
         {
           name: "Ciencias Economicas y Administrativas",
