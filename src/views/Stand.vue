@@ -4,7 +4,7 @@
     <div class="w-100 p-relative overflow-hidden">
       <div class="vw:w-1000 vw:h-420 overflow-hidden p-relative">
         <div class="image-background">
-          <img src="@/assets/3-Stand.jpg" alt="bg" />
+          <img src="@/assets/stands/3-Stand.jpg" alt="bg" />
           <div class="p-absolute bg-black w-100 h-100 inset opacity-0"></div>
         </div>
 
@@ -21,7 +21,7 @@
 
         <div class="vw:w-244 vw:h-66 p-absolute bottom right vw:mb-20 vw:mr-105">
           <div class="image-wrapper h-100">
-            <img :src="require('@/assets/nombres_de_carreras/' + this.$route.params.name.replace(/\s/g, '').toLowerCase() + '.jpg')" />
+            <img :src="require('@/assets/nombres_de_carreras/' + this.$route.params.name.replace(/[, ]+/g, '').toLowerCase() + '.jpg')" />
           </div>
         </div>
 
