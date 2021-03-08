@@ -1,7 +1,7 @@
 <template>
   <div id="home">
     <!----------------------------------------------------------------->
-    <header class="w-100 d-block height-400 overflow-hidden">
+    <header class="w-100 d-block height-500 overflow-hidden">
       <div class="image-wrapper h-100">
         <img src="@/assets/OpenWeekBannerPrincipal.png" alt="banner" />
       </div>
