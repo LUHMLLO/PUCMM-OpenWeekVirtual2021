@@ -3,7 +3,7 @@
     <!----------------------------------------------------------------->
     <header class="w-100 d-block height-400 overflow-hidden">
       <div class="image-wrapper h-100">
-        <img src="@/assets/bannerevent.jpeg" alt="banner" />
+        <img src="@/assets/OpenWeekBannerPrincipal.png" alt="banner" />
       </div>
     </header>
     <!----------------------------------------------------------------->

@@ -120,6 +120,10 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/img/Nombres de Carreras para Counter P4-08.f0846d86.jpg"
   },
   {
+    "revision": "b1618d3b69ff9149523c15207fbbf8d2",
+    "url": "/img/OpenWeekBannerPrincipal.b1618d3b.png"
+  },
+  {
     "revision": "8f59214b65fa942ca5cf996b521ebeac",
     "url": "/img/administracionhotelera.8f59214b.jpg"
   },
@@ -200,16 +204,16 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/img/solicitainfo_stand.4fb02982.jpg"
   },
   {
-    "revision": "3db438700caf56c4376de30f69c4021c",
+    "revision": "e685423dc222e87cda6b2a0ea648fc3c",
     "url": "/index.html"
   },
   {
-    "revision": "3fb54a4c2a2c54c723ce",
-    "url": "/js/app.7fe1b8d2.js"
+    "revision": "8b89afc77d9f5fe8449a",
+    "url": "/js/app.a806b8fc.js"
   },
   {
-    "revision": "3fb54a4c2a2c54c723ce",
-    "url": "/js/app.7fe1b8d2.js.map"
+    "revision": "8b89afc77d9f5fe8449a",
+    "url": "/js/app.a806b8fc.js.map"
   },
   {
     "revision": "db256d71030529c08c44",
@@ -220,12 +224,12 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/js/auditorio.735a9ff8.js.map"
   },
   {
-    "revision": "24cd9357e1cbf9de45ef",
-    "url": "/js/chunk-0ad69d35.69d098a5.js"
+    "revision": "e6da4aed90be158c1d17",
+    "url": "/js/chunk-0ad69d35.5dfb467c.js"
   },
   {
-    "revision": "24cd9357e1cbf9de45ef",
-    "url": "/js/chunk-0ad69d35.69d098a5.js.map"
+    "revision": "e6da4aed90be158c1d17",
+    "url": "/js/chunk-0ad69d35.5dfb467c.js.map"
   },
   {
     "revision": "57b10bf016cff19ff412",
@@ -260,28 +264,28 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/js/chunk-vendors.3775b62a.js.map"
   },
   {
-    "revision": "21fa5fa358077151f8de",
-    "url": "/js/exterior.32ba9704.js"
+    "revision": "50a028edc14909aa89fb",
+    "url": "/js/exterior.31503688.js"
   },
   {
-    "revision": "21fa5fa358077151f8de",
-    "url": "/js/exterior.32ba9704.js.map"
+    "revision": "50a028edc14909aa89fb",
+    "url": "/js/exterior.31503688.js.map"
   },
   {
-    "revision": "d684674008f6ecf1018b",
-    "url": "/js/facultad.0e92413d.js"
+    "revision": "6aabc719ba493203b481",
+    "url": "/js/facultad.b183eee0.js"
   },
   {
-    "revision": "d684674008f6ecf1018b",
-    "url": "/js/facultad.0e92413d.js.map"
+    "revision": "6aabc719ba493203b481",
+    "url": "/js/facultad.b183eee0.js.map"
   },
   {
-    "revision": "383522c192b3adc1415c",
-    "url": "/js/home.3698fc3d.js"
+    "revision": "dae166afa7040e215241",
+    "url": "/js/home.e7156e48.js"
   },
   {
-    "revision": "383522c192b3adc1415c",
-    "url": "/js/home.3698fc3d.js.map"
+    "revision": "dae166afa7040e215241",
+    "url": "/js/home.e7156e48.js.map"
   },
   {
     "revision": "940bb198dec4e6f33d45",
