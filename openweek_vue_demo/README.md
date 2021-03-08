@@ -1,4 +1,4 @@
-# openweek_vue_demo
+# openweek2021
 
 ## Project setup
 ```
