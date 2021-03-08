@@ -1,6 +1,6 @@
 <template>
   <div id="app" class="font-sans w-100 h-100">
-    <Loading v-if="$root.loading"/>
+    <Loading v-if="isPageLoading" />
     <div v-else>
       <div class="sm:d-none">
         <Navbar />
@@ -19,7 +19,11 @@ export default {
     Navbar: () => import("@/components/Navbar"),
     Footer: () => import("@/components/Footer"),
     MovilAlert: () => import("@/components/MovilAlert")
+  },
+  computed: {
+    isPageLoading() {
+      return this.$root.loading;
+    }
   }
 };
 </script>
-

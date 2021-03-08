@@ -15,23 +15,10 @@ const app = new Vue({
 
 router.beforeEach((to, from, next) => {
   app.loading = true;
-
-  var imgs = document.images,
-    len = imgs.length,
-    counter = 0;
-
-  [].forEach.call(imgs, function(img) {
-    if (img.complete) incrementCounter();
-    else img.addEventListener("load", incrementCounter, false);
-  });
-
-  function incrementCounter() {
-    counter++;
-    if (counter === len) {
-      console.log("All images loaded!");
-      app.loading = false;
-    }
-  }
-
   next();
+});
+router.afterEach(() => {
+  app.$nextTick(function() {
+    app.loading = false;
+  });
 });

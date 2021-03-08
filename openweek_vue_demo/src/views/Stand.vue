@@ -21,7 +21,7 @@
 
         <div class="vw:w-244 vw:h-66 p-absolute bottom right vw:mb-20 vw:mr-105">
           <div class="image-wrapper h-100">
-            <img src="@/assets/Nombres de Carreras para Counter P3-06.jpg" />
+            <img :src="require('@/assets/nombres_de_carreras/' + this.$route.params.name + '.jpg')" />
           </div>
         </div>
 

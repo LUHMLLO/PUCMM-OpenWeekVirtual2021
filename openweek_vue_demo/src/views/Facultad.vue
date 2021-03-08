@@ -10,10 +10,10 @@
 
         <div class="vw:w-900 p-absolute inset m-auto d-flex justify-center">
           <div class="row w-100 justify-center m-auto color-baby-powder">
-            <div class="vw:w-220 vw:h-120 p-6" v-for="(carrera, index) in 12" :key="index">
-              <router-link to="/stand/carrera" class="bg-blue-darken-4 w-100 h-100 depth-1 text-center d-flex content-center justify-center p-8">
+            <div class="vw:w-220 vw:h-120 p-16" v-for="(carrera, index) in carreras" :key="index">
+              <router-link :to="'/stand/' + carrera.name.replace(/\s/g, '').toLowerCase()" class="bg-blue-darken-4 w-100 h-100 depth-1">
                 <div class="image-wrapper h-100">
-                  <img src="../assets/Nombres de Carreras para Counter P3-06.jpg" alt="carrera" />
+                  <img :src="require('@/assets/nombres_de_carreras/' + carrera.name.replace(/\s/g, '').toLowerCase() + '.jpg')" alt="carrera" />
                 </div>
               </router-link>
             </div>
@@ -24,3 +24,50 @@
     <!----------------------------------------------------------------->
   </div>
 </template>
+
+<script>
+export default {
+  data() {
+    return {
+      carreras: [
+        {
+          name: "Nutricion y Dietetica"
+        },
+        {
+          name: "Administracion Hotelera"
+        },
+        {
+          name: "Arquitectura"
+        },
+        {
+          name: "Derecho"
+        },
+        {
+          name: "Hospitalidad y Turismo"
+        },
+        {
+          name: "Comunicacion Corporativa"
+        },
+        {
+          name: "Enfermeria"
+        },
+        {
+          name: "Direccion Empresarial"
+        },
+        {
+          name: "Ingenieria Civil"
+        },
+        {
+          name: "Arte y Cultura"
+        },
+        {
+          name: "Estomatologia"
+        },
+        {
+          name: "Ingenieria Mecatronica"
+        }
+      ]
+    };
+  }
+};
+</script>

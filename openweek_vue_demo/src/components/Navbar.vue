@@ -25,7 +25,7 @@
           <button class="font-md font-bold uppercase toggle p-0 border-none bg-transparent">facultades</button>
           <div class="dropdown tangible offset-l-16 mt-16 flex-column bg-white p-16 whitespace-nowrap depth-1-grey">
             <router-link
-              :to="'/facultad/' + facultad.name.replace(/\s/g, '-')"
+              :to="'/facultad/' + facultad.name.replace(/\s/g, '').toLowerCase()"
               class="font-bold uppercase flex-shrink-0 flex-grow-1 p-16 w-100 text-left"
               v-for="(facultad, index) in facultades"
               :key="index"
