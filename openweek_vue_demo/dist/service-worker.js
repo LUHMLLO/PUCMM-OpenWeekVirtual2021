@@ -14,10 +14,10 @@
 importScripts("https://storage.googleapis.com/workbox-cdn/releases/4.3.1/workbox-sw.js");
 
 importScripts(
-  "/precache-manifest.56a47d1447eaa4571b2a2a0cb323ad5d.js"
+  "/precache-manifest.d78d6156a727d94599d999766a78cf26.js"
 );
 
-workbox.core.setCacheNameDetails({prefix: "openweek_vue_demo"});
+workbox.core.setCacheNameDetails({prefix: "openweek2021"});
 
 workbox.core.skipWaiting();
 

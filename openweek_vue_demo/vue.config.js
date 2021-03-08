@@ -12,8 +12,8 @@ module.exports = {
           type: "image/png"
         }
       ],
-      name: "PUCMM OPEN WEEK",
-      short_name: "OPENWEEK",
+      name: "PUCMM OPEN WEEK VIRTUAL 2021",
+      short_name: "OPENWEEK VIRTUAL 2021",
       display: "standalone",
       orientation: "landscape",
       theme_color: "#000000",
