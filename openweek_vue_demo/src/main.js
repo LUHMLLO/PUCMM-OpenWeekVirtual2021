@@ -15,11 +15,22 @@ const app = new Vue({
 
 router.beforeEach((to, from, next) => {
   app.loading = true;
-  next();
-});
 
-router.afterEach(() => {
-  setTimeout(() => {
-    (app.loading = false), 5000;
+  var imgs = document.images,
+    len = imgs.length,
+    counter = 0;
+
+  [].forEach.call(imgs, function(img) {
+    if (img.complete) incrementCounter();
+    else img.addEventListener("load", incrementCounter, false);
   });
+
+  function incrementCounter() {
+    counter++;
+    if (counter === len) {
+      app.loading = false;
+    }
+  }
+
+  next();
 });

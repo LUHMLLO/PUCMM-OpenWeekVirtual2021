@@ -1,5 +1,5 @@
 <template>
-  <div class="d-none sm:d-flex p-fixed inset h-100 w-100 z-index-11 justify-center content-center items-center color-baby-powder">
+  <div class="d-flex p-fixed inset h-100 w-100 z-index-11 justify-center content-center items-center color-baby-powder">
     <div class="image-wrapper image-background w-100 h-100 image-blur-12 image-overlay-6">
       <img src="@/assets/bannerevent.jpeg" alt="banner" />
     </div>
