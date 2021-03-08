@@ -1,7 +1,7 @@
 self.__precacheManifest = (self.__precacheManifest || []).concat([
   {
-    "revision": "1ba2ae710d927f13d483fd5d1e548c9b",
-    "url": "/favicon.ico"
+    "revision": "7a5a24b35965ed796226b38634bf55e6",
+    "url": "/.htaccess"
   },
   {
     "revision": "78494794ad33ec7f902fd08505230cb5",
