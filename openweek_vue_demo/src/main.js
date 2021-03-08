@@ -28,6 +28,7 @@ router.beforeEach((to, from, next) => {
   function incrementCounter() {
     counter++;
     if (counter === len) {
+      console.log("All images loaded!");
       app.loading = false;
     }
   }
