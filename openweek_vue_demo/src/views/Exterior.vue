@@ -10,7 +10,7 @@
 
         <div class="bg-blue-darken-4 color-baby-powder depth-1 p-absolute vw:w-250 vw:h-80 top vw:ml-390 vw:mt-40 d-flex content-center">
           <div class="image-background">
-            <img src="@/assets/bannerevent.jpeg" alt="" />
+            <img src="@/assets/bannerevent.jpeg" alt="banner" />
           </div>
         </div>
 
@@ -33,7 +33,7 @@
           </div>
           <div class="color-baby-powder depth-1 p-absolute top inset m-auto vw:h-172 vw:w-110 vw:mt-3 d-flex flex-column justify-center">
             <router-link
-              :to="'/facultad/' + facultad.name.replace(/\s/g, '_')"
+              :to="'/facultad/' + facultad.name.replace(/\s/g, '-')"
               class="vw:h-50 m-0 vw:font-sm vw:w-110 d-flex uppercase text-center content-center justify-center items-center"
               :class="facultad.color"
               v-for="(facultad, index) in facultades"

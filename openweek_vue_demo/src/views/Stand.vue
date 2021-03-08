@@ -21,27 +21,27 @@
 
         <div class="vw:w-243 vw:h-63 p-absolute bottom right vw:mb-38 vw:mr-105">
           <div class="image-wrapper h-100">
-            <img src="@/assets/Nombres de Carreras para Counter P3-06.jpg" alt="" />
+            <img src="@/assets/Nombres de Carreras para Counter P3-06.jpg" />
           </div>
         </div>
 
         <div class="vw:w-126 vw:h-300 p-absolute bottom left vw:mb-20 vw:ml-120">
           <div class="image-wrapper h-100">
-            <img src="@/assets/solicitainfo_stand.jpg" alt="" />
+            <img src="@/assets/solicitainfo_stand.jpg" alt="stan" />
           </div>
         </div>
 
         <div class="vw:w-60 vw:h-125 p-absolute top right vw:mt-160 vw:mr-208">
           <div class="image-wrapper h-100">
-            <img src="@/assets/solicitainfo_stand.jpg" alt="" />
+            <img src="@/assets/solicitainfo_stand.jpg" alt="stand" />
           </div>
         </div>
       </div>
     </div>
     <!----------------------------------------------------------------->
-    <section class="pt-12 pb-50">
-      <div class="container">
-        <h5 class="font-lg mb-0">Titulo de la carrera</h5>
+    <section class="p-y-50">
+      <div class="container pb-50">
+        <h5 class="font-lg m-0">Titulo de la carrera</h5>
         <p class="font-base m-y-16">
           Descripcion.... Lorem ipsum dolor, sit amet consectetur adipisicing elit. Totam ullam nemo aliquam quis cupiditate eius deleniti dolores ea doloremque id, facere minus perferendis. Quisquam
           sint ducimus, quae qui accusamus animi?

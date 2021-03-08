@@ -3,7 +3,7 @@
     <!----------------------------------------------------------------->
     <header class="w-100 d-block height-400 overflow-hidden">
       <div class="image-wrapper h-100">
-        <img src="@/assets/bannerevent.jpeg" alt="" />
+        <img src="@/assets/bannerevent.jpeg" alt="banner" />
       </div>
     </header>
     <!----------------------------------------------------------------->
@@ -16,7 +16,7 @@
             <router-link to="/exterior" class="d-flex p-16 depth-1-grey w-100 h-100 bg-white">
               <div class="width-50 heihgt-50 m-y-auto mr-16 ml-0">
                 <div class="image-wrapper">
-                  <img :src="city.icon" alt="" />
+                  <img :src="city.icon" alt="icon" />
                 </div>
               </div>
 
