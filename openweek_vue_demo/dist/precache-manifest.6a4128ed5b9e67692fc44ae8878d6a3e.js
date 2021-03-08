@@ -1,15 +1,15 @@
 self.__precacheManifest = (self.__precacheManifest || []).concat([
   {
-    "revision": "f5c1f5cb9d885d43ab0e1e7204033bfe",
-    "url": "/img/3-Stand.f5c1f5cb.png"
+    "revision": "e55e1d4314148c206a6e5e4a22907b1b",
+    "url": "/img/3-Stand.e55e1d43.jpg"
   },
   {
     "revision": "c2131b306bdb4de749b5e1de0a3fa4cf",
     "url": "/img/Nombres de Carreras para Counter P3-06.c2131b30.jpg"
   },
   {
-    "revision": "a23de0ef471e2a9ae07972b1399ab326",
-    "url": "/img/auditorio.a23de0ef.png"
+    "revision": "6619d5b5323c2f6643974f64186c2999",
+    "url": "/img/auditorio.6619d5b5.jpg"
   },
   {
     "revision": "4b0c5c52ba03d45bae7025bb17403cef",
@@ -32,24 +32,24 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/img/monolito.80094f05.png"
   },
   {
-    "revision": "8ae51b9a21c8c420dc161337f61f76a9",
-    "url": "/img/sala_de_facultades_1.8ae51b9a.png"
+    "revision": "7e3c9b8d96e8f762d92fb5c278124e3d",
+    "url": "/img/sala_de_facultades_1.7e3c9b8d.jpg"
   },
   {
     "revision": "4fb029826213572a4001f4ccc9a5a93f",
     "url": "/img/solicitainfo_stand.4fb02982.jpg"
   },
   {
-    "revision": "bd627043599ae6d29b2535597efcdce8",
+    "revision": "7a2eb15f598f5ec0e635f8ffc05e615f",
     "url": "/index.html"
   },
   {
-    "revision": "7921fd013d25c075b5de",
-    "url": "/js/app.560e16bf.js"
+    "revision": "9c0ee7b426b3eb12f089",
+    "url": "/js/app.ee712c24.js"
   },
   {
-    "revision": "c31d164553f9c9ce936f",
-    "url": "/js/auditorio.b52be18d.js"
+    "revision": "483033f6658b035b357e",
+    "url": "/js/auditorio.5d17f103.js"
   },
   {
     "revision": "ce5718e4a8635651e24c",
@@ -72,16 +72,16 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/js/exterior.bd4b95d1.js"
   },
   {
-    "revision": "5593fba5c2eb04ed15d5",
-    "url": "/js/facultad.03b242b7.js"
+    "revision": "f7ea80e8e648a835187f",
+    "url": "/js/facultad.b7ef70b8.js"
   },
   {
     "revision": "e165dd2f4e90ace3f4cb",
     "url": "/js/home.8a39a929.js"
   },
   {
-    "revision": "1fb581c73396158c675d",
-    "url": "/js/stand.7ad0f1b1.js"
+    "revision": "203035f2e075a5f162da",
+    "url": "/js/stand.78c00901.js"
   },
   {
     "revision": "66fd2e7b310a43f78d7b08c000f5fa6c",

@@ -4,7 +4,7 @@
     <div class="w-100 p-relative overflow-hidden">
       <div class="vw:w-1000 vw:h-420 overflow-hidden p-relative">
         <div class="image-background h-100">
-          <img src="@/assets/sala_de_facultades_1.png" alt="bg" />
+          <img src="@/assets/sala_de_facultades_1.jpg" alt="bg" />
           <div class="p-absolute bg-black w-100 h-100 inset opacity-50"></div>
         </div>
 
