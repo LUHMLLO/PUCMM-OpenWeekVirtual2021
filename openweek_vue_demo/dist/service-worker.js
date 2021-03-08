@@ -14,16 +14,12 @@
 importScripts("https://storage.googleapis.com/workbox-cdn/releases/4.3.1/workbox-sw.js");
 
 importScripts(
-  "/precache-manifest.6a4128ed5b9e67692fc44ae8878d6a3e.js"
+  "/precache-manifest.56a47d1447eaa4571b2a2a0cb323ad5d.js"
 );
 
 workbox.core.setCacheNameDetails({prefix: "openweek_vue_demo"});
 
-self.addEventListener('message', (event) => {
-  if (event.data && event.data.type === 'SKIP_WAITING') {
-    self.skipWaiting();
-  }
-});
+workbox.core.skipWaiting();
 
 /**
  * The workboxSW.precacheAndRoute() method efficiently caches and responds to

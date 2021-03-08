@@ -1,5 +1,13 @@
 self.__precacheManifest = (self.__precacheManifest || []).concat([
   {
+    "revision": "1ba2ae710d927f13d483fd5d1e548c9b",
+    "url": "/favicon.ico"
+  },
+  {
+    "revision": "78494794ad33ec7f902fd08505230cb5",
+    "url": "/icon.png"
+  },
+  {
     "revision": "e55e1d4314148c206a6e5e4a22907b1b",
     "url": "/img/3-Stand.e55e1d43.jpg"
   },
@@ -48,43 +56,83 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/js/app.ee712c24.js"
   },
   {
+    "revision": "9c0ee7b426b3eb12f089",
+    "url": "/js/app.ee712c24.js.map"
+  },
+  {
     "revision": "483033f6658b035b357e",
     "url": "/js/auditorio.5d17f103.js"
+  },
+  {
+    "revision": "483033f6658b035b357e",
+    "url": "/js/auditorio.5d17f103.js.map"
   },
   {
     "revision": "ce5718e4a8635651e24c",
     "url": "/js/chunk-0ad69d35.ea78e7fc.js"
   },
   {
+    "revision": "ce5718e4a8635651e24c",
+    "url": "/js/chunk-0ad69d35.ea78e7fc.js.map"
+  },
+  {
     "revision": "59a5d435d461afe63817",
     "url": "/js/chunk-2d237ca6.04172c84.js"
+  },
+  {
+    "revision": "59a5d435d461afe63817",
+    "url": "/js/chunk-2d237ca6.04172c84.js.map"
   },
   {
     "revision": "b08afca435698115249b",
     "url": "/js/chunk-99df4cec.9dad2ecb.js"
   },
   {
+    "revision": "b08afca435698115249b",
+    "url": "/js/chunk-99df4cec.9dad2ecb.js.map"
+  },
+  {
     "revision": "515881354836bec1358e",
     "url": "/js/chunk-vendors.3775b62a.js"
+  },
+  {
+    "revision": "515881354836bec1358e",
+    "url": "/js/chunk-vendors.3775b62a.js.map"
   },
   {
     "revision": "c3de9ff6e24f27af005d",
     "url": "/js/exterior.bd4b95d1.js"
   },
   {
+    "revision": "c3de9ff6e24f27af005d",
+    "url": "/js/exterior.bd4b95d1.js.map"
+  },
+  {
     "revision": "f7ea80e8e648a835187f",
     "url": "/js/facultad.b7ef70b8.js"
+  },
+  {
+    "revision": "f7ea80e8e648a835187f",
+    "url": "/js/facultad.b7ef70b8.js.map"
   },
   {
     "revision": "e165dd2f4e90ace3f4cb",
     "url": "/js/home.8a39a929.js"
   },
   {
+    "revision": "e165dd2f4e90ace3f4cb",
+    "url": "/js/home.8a39a929.js.map"
+  },
+  {
     "revision": "203035f2e075a5f162da",
     "url": "/js/stand.78c00901.js"
   },
   {
-    "revision": "66fd2e7b310a43f78d7b08c000f5fa6c",
+    "revision": "203035f2e075a5f162da",
+    "url": "/js/stand.78c00901.js.map"
+  },
+  {
+    "revision": "309208327f2104a19011aca32380009b",
     "url": "/manifest.json"
   },
   {
