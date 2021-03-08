@@ -21,7 +21,7 @@
 
         <div class="vw:w-244 vw:h-66 p-absolute bottom right vw:mb-20 vw:mr-105">
           <div class="image-wrapper h-100">
-            <img :src="require('@/assets/nombres_de_carreras/' + this.$route.params.name + '.jpg')" />
+            <img :src="require('@/assets/nombres_de_carreras/' + this.$route.params.name.replace(/\s/g, '').toLowerCase() + '.jpg')" />
           </div>
         </div>
 
@@ -41,7 +41,7 @@
     <!----------------------------------------------------------------->
     <section class="p-y-50">
       <div class="container pb-50">
-        <h5 class="font-lg m-0">Titulo de la carrera</h5>
+        <h5 class="font-lg m-0">Stand de {{ this.$route.params.name }}</h5>
         <p class="font-base m-y-16">
           Descripcion.... Lorem ipsum dolor, sit amet consectetur adipisicing elit. Totam ullam nemo aliquam quis cupiditate eius deleniti dolores ea doloremque id, facere minus perferendis. Quisquam
           sint ducimus, quae qui accusamus animi?
@@ -53,8 +53,11 @@
           <a href="https://www.pucmm.edu.do/salud/nutricion-dietetica" class="width-50 height-50 bg-blue-darken-4 d-flex justify-center content-center round-6 m-x-8">
             <i class="uil-globe font-xl icon m-auto color-baby-powder"></i>
           </a>
-          <a class="width-50 height-50 bg-blue-darken-4 d-flex justify-center content-center round-6 m-x-8">
-            <i class="uil-share font-xl icon m-auto color-baby-powder"></i>
+          <a href="https://www.facebook.com/pucmm/" class="width-50 height-50 bg-blue-darken-4 d-flex justify-center content-center round-6 m-x-8">
+            <i class="uil-facebook font-xl icon m-auto color-baby-powder"></i>
+          </a>
+          <a href="https://www.instagram.com/pucmm" class="width-50 height-50 bg-blue-darken-4 d-flex justify-center content-center round-6 m-x-8">
+            <i class="uil-instagram font-xl icon m-auto color-baby-powder"></i>
           </a>
         </div>
       </div>

@@ -11,7 +11,7 @@
         <div class="vw:w-900 p-absolute inset m-auto d-flex justify-center">
           <div class="row w-100 justify-center m-auto color-baby-powder">
             <div class="vw:w-225 vw:h-100 p-16" v-for="(carrera, index) in carreras" :key="index">
-              <router-link :to="'/stand/' + carrera.name.replace(/\s/g, '').toLowerCase()" class="d-flex justify-center w-100 h-100">
+              <router-link :to="'/stand/' + carrera.name" class="d-flex justify-center w-100 h-100">
                 <div class="image-wrapper depth-1">
                   <img :src="require('@/assets/nombres_de_carreras/' + carrera.name.replace(/\s/g, '').toLowerCase() + '.jpg')" alt="carrera" />
                 </div>
