@@ -1,5 +1,5 @@
 <template>
-  <div id="home">
+  <div id="facultad">
     <!----------------------------------------------------------------->
     <div class="w-100 p-relative overflow-hidden">
       <div class="vw:w-1000 vw:h-420 overflow-hidden p-relative">
@@ -11,64 +11,64 @@
         <div class="vw:w-500 p-absolute inset m-auto d-flex justify-center">
           <div class="row w-100 justify-center m-auto color-baby-powder">
             <div class="vw:w-120 vw:h-120 p-16">
-              <a href="./stand.html" class="bg-blue-darken-4 w-100 h-100 depth-1 text-center d-flex content-center justify-center p-8">
+              <router-link to="/stand" class="bg-blue-darken-4 w-100 h-100 depth-1 text-center d-flex content-center justify-center p-8">
                 <h4 class="vw:font-base uppercase m-auto">Carrera</h4>
-              </a>
+              </router-link>
             </div>
             <div class="vw:w-120 vw:h-120 p-16">
-              <a href="./stand.html" class="bg-blue-darken-4 w-100 h-100 depth-1 text-center d-flex content-center justify-center p-8">
+              <router-link to="/stand" class="bg-blue-darken-4 w-100 h-100 depth-1 text-center d-flex content-center justify-center p-8">
                 <h4 class="vw:font-base uppercase m-auto">Carrera</h4>
-              </a>
+              </router-link>
             </div>
             <div class="vw:w-120 vw:h-120 p-16">
-              <a href="./stand.html" class="bg-blue-darken-4 w-100 h-100 depth-1 text-center d-flex content-center justify-center p-8">
+              <router-link to="/stand" class="bg-blue-darken-4 w-100 h-100 depth-1 text-center d-flex content-center justify-center p-8">
                 <h4 class="vw:font-base uppercase m-auto">Carrera</h4>
-              </a>
+              </router-link>
             </div>
             <div class="vw:w-120 vw:h-120 p-16">
-              <a href="./stand.html" class="bg-blue-darken-4 w-100 h-100 depth-1 text-center d-flex content-center justify-center p-8">
+              <router-link to="/stand" class="bg-blue-darken-4 w-100 h-100 depth-1 text-center d-flex content-center justify-center p-8">
                 <h4 class="vw:font-base uppercase m-auto">Carrera</h4>
-              </a>
+              </router-link>
             </div>
             <div class="vw:w-120 vw:h-120 p-16">
-              <a href="./stand.html" class="bg-blue-darken-4 w-100 h-100 depth-1 text-center d-flex content-center justify-center p-8">
+              <router-link to="/stand" class="bg-blue-darken-4 w-100 h-100 depth-1 text-center d-flex content-center justify-center p-8">
                 <h4 class="vw:font-base uppercase m-auto">Carrera</h4>
-              </a>
+              </router-link>
             </div>
             <div class="vw:w-120 vw:h-120 p-16">
-              <a href="./stand.html" class="bg-blue-darken-4 w-100 h-100 depth-1 text-center d-flex content-center justify-center p-8">
+              <router-link to="/stand" class="bg-blue-darken-4 w-100 h-100 depth-1 text-center d-flex content-center justify-center p-8">
                 <h4 class="vw:font-base uppercase m-auto">Carrera</h4>
-              </a>
+              </router-link>
             </div>
             <div class="vw:w-120 vw:h-120 p-16">
-              <a href="./stand.html" class="bg-blue-darken-4 w-100 h-100 depth-1 text-center d-flex content-center justify-center p-8">
+              <router-link to="/stand" class="bg-blue-darken-4 w-100 h-100 depth-1 text-center d-flex content-center justify-center p-8">
                 <h4 class="vw:font-base uppercase m-auto">Carrera</h4>
-              </a>
+              </router-link>
             </div>
             <div class="vw:w-120 vw:h-120 p-16">
-              <a href="./stand.html" class="bg-blue-darken-4 w-100 h-100 depth-1 text-center d-flex content-center justify-center p-8">
+              <router-link to="/stand" class="bg-blue-darken-4 w-100 h-100 depth-1 text-center d-flex content-center justify-center p-8">
                 <h4 class="vw:font-base uppercase m-auto">Carrera</h4>
-              </a>
+              </router-link>
             </div>
             <div class="vw:w-120 vw:h-120 p-16">
-              <a href="./stand.html" class="bg-blue-darken-4 w-100 h-100 depth-1 text-center d-flex content-center justify-center p-8">
+              <router-link to="/stand" class="bg-blue-darken-4 w-100 h-100 depth-1 text-center d-flex content-center justify-center p-8">
                 <h4 class="vw:font-base uppercase m-auto">Carrera</h4>
-              </a>
+              </router-link>
             </div>
             <div class="vw:w-120 vw:h-120 p-16">
-              <a href="./stand.html" class="bg-blue-darken-4 w-100 h-100 depth-1 text-center d-flex content-center justify-center p-8">
+              <router-link to="/stand" class="bg-blue-darken-4 w-100 h-100 depth-1 text-center d-flex content-center justify-center p-8">
                 <h4 class="vw:font-base uppercase m-auto">Carrera</h4>
-              </a>
+              </router-link>
             </div>
             <div class="vw:w-120 vw:h-120 p-16">
-              <a href="./stand.html" class="bg-blue-darken-4 w-100 h-100 depth-1 text-center d-flex content-center justify-center p-8">
+              <router-link to="/stand" class="bg-blue-darken-4 w-100 h-100 depth-1 text-center d-flex content-center justify-center p-8">
                 <h4 class="vw:font-base uppercase m-auto">Carrera</h4>
-              </a>
+              </router-link>
             </div>
             <div class="vw:w-120 vw:h-120 p-16">
-              <a href="./stand.html" class="bg-blue-darken-4 w-100 h-100 depth-1 text-center d-flex content-center justify-center p-8">
+              <router-link to="/stand" class="bg-blue-darken-4 w-100 h-100 depth-1 text-center d-flex content-center justify-center p-8">
                 <h4 class="vw:font-base uppercase m-auto">Carrera</h4>
-              </a>
+              </router-link>
             </div>
           </div>
         </div>

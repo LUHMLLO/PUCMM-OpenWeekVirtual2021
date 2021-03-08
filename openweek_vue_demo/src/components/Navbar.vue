@@ -3,9 +3,9 @@
     <div class="navbar-content container p-y-16">
       <div class="navbar-section">
         <div class="width-250">
-          <a href="./index.html" class="image-wrapper">
+          <router-link to="/" class="image-wrapper">
             <img src="@/assets/logo.png" alt="logo" />
-          </a>
+          </router-link>
         </div>
       </div>
       <ul class="navbar-section sm:d-none">

@@ -1,5 +1,5 @@
 <template>
-  <div id="home">
+  <div id="auditorio">
     <!----------------------------------------------------------------->
     <div class="w-100 p-relative overflow-hidden">
       <div class="vw:w-1000 vw:h-420 overflow-hidden p-relative">

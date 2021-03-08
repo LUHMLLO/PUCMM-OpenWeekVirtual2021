@@ -14,28 +14,32 @@
           </div>
         </div>
 
-        <div href="./facultad.html" class="p-absolute vw:w-120 vw:h-220 bottom left vw:ml-100 overflow-hidden">
-          <div class="w-100 h-100 p-absolute inset">
-            <img src="@/assets/monolito.png" class="w-100 h-100" />
-          </div>
-          <div href="./facultad.html" class="color-baby-powder depth-1 p-absolute top inset m-auto vw:h-172 vw:w-110 vw:mt-3 d-flex flex-column content-center justify-center items-center">
-            <div class="w-100 h-100 p-absolute inset image-overlay-3 image-blur-12">
-              <img src="@/assets/bannerevent.jpeg" class="w-100 h-100" />
-            </div>
-            <a href="./facultad.html" class="vw:h-50 m-0 vw:font-lg vw:w-110 d-flex uppercase text-center content-center justify-center items-center">Auditorio</a>
-            <a href="./facultad.html" class="vw:h-50 m-0 vw:font-sm vw:w-110 d-flex uppercase text-center content-center justify-center items-center">Area de Servicio</a>
-          </div>
-        </div>
-
-        <div href="./facultad.html" class="p-absolute vw:w-120 vw:h-220 bottom right vw:mr-100 overflow-hidden">
+        <div class="p-absolute vw:w-120 vw:h-220 bottom left vw:ml-100 overflow-hidden">
           <div class="w-100 h-100 p-absolute inset">
             <img src="@/assets/monolito.png" class="w-100 h-100" />
           </div>
           <div class="color-baby-powder depth-1 p-absolute top inset m-auto vw:h-172 vw:w-110 vw:mt-3 d-flex flex-column content-center justify-center items-center">
-            <a href="./facultad.html" class="vw:h-50 m-0 vw:font-sm vw:w-110 bg-amber d-flex uppercase text-center content-center justify-center items-center">Ciencias Economicas y Administrativas</a>
-            <a href="./facultad.html" class="vw:h-50 m-0 vw:font-sm vw:w-110 bg-blue d-flex uppercase text-center content-center justify-center items-center">Ciencias Sociales, Humanidades y Artes</a>
-            <a href="./facultad.html" class="vw:h-50 m-0 vw:font-sm vw:w-110 bg-blue-darken-4 d-flex uppercase text-center content-center justify-center items-center">Ciencias e Ingenierias</a>
-            <a href="./facultad.html" class="vw:h-50 m-0 vw:font-sm vw:w-110 bg-amber-lighten-2 color-dark-powder d-flex uppercase text-center content-center justify-center items-center">Ciencias de la Salud</a>
+            <div class="w-100 h-100 p-absolute inset image-overlay-3 image-blur-12 bg-blue-darken-4">
+              <img src="@/assets/bannerevent.jpeg" class="w-100 h-100" />
+            </div>
+            <router-link to="/auditorio" class="vw:h-50 m-0 vw:font-lg vw:w-110 d-flex uppercase text-center content-center justify-center items-center">Auditorio</router-link>
+            <router-link to="/auditorio" class="vw:h-50 m-0 vw:font-sm vw:w-110 d-flex uppercase text-center content-center justify-center items-center">Area de Servicio</router-link>
+          </div>
+        </div>
+
+        <div to="/facultad" class="p-absolute vw:w-120 vw:h-220 bottom right vw:mr-100 overflow-hidden">
+          <div class="w-100 h-100 p-absolute inset">
+            <img src="@/assets/monolito.png" class="w-100 h-100" />
+          </div>
+          <div class="color-baby-powder depth-1 p-absolute top inset m-auto vw:h-172 vw:w-110 vw:mt-3 d-flex flex-column justify-center">
+            <router-link
+              :to="'/facultad/' + facultad.name.replace(/\s/g, '_')"
+              class="vw:h-50 m-0 vw:font-sm vw:w-110 d-flex uppercase text-center content-center justify-center items-center"
+              :class="facultad.color"
+              v-for="(facultad, index) in facultades"
+              :key="index"
+              >{{ facultad.name }}</router-link
+            >
           </div>
         </div>
       </div>
@@ -43,3 +47,30 @@
     <!----------------------------------------------------------------->
   </div>
 </template>
+
+<script>
+export default {
+  data() {
+    return {
+      facultades: [
+        {
+          name: "Ciencias Economicas y Administrativas",
+          color: "bg-amber"
+        },
+        {
+          name: "Ciencias Sociales, Humanidades y Artes",
+          color: "bg-blue"
+        },
+        {
+          name: "Ciencias e Ingenierias",
+          color: "bg-blue-darken-4"
+        },
+        {
+          name: "Ciencias de la Salud",
+          color: "bg-amber-lighten-2"
+        }
+      ]
+    };
+  }
+};
+</script>
