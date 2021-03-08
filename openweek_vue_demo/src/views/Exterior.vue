@@ -22,8 +22,7 @@
             <div class="w-100 h-100 p-absolute inset image-overlay-3 image-blur-12 bg-blue-darken-4">
               <img src="@/assets/bannerevent.jpeg" class="w-100 h-100" />
             </div>
-            <router-link to="/auditorio" class="vw:h-50 m-0 vw:font-lg vw:w-110 d-flex uppercase text-center content-center justify-center items-center">Auditorio</router-link>
-            <router-link to="/auditorio" class="vw:h-50 m-0 vw:font-sm vw:w-110 d-flex uppercase text-center content-center justify-center items-center">Area de Servicio</router-link>
+            <router-link to="/auditorio/santiago" class="vw:h-50 m-0 vw:font-lg vw:w-110 d-flex uppercase text-center content-center justify-center items-center">Auditorio</router-link>
           </div>
         </div>
 
