@@ -4,11 +4,14 @@
     <div class="w-100 p-relative overflow-hidden">
       <div class="vw:w-1000 vw:h-420 overflow-hidden p-relative">
         <div class="image-background">
-          <img src="@/assets/stands/3-Stand.jpg" alt="bg" />
-          <div class="p-absolute bg-black w-100 h-100 inset opacity-0"></div>
+          <img src="@/assets/stands/stand.jpg" alt="bg" />
+          <img src="@/assets/stands/standfurniture.png" alt="bg" />
+          <img src="@/assets/stands/color.png" alt="bg" />
+          <img src="@/assets/stands/light.png" alt="bg" class="opacity-50" />
+          <img src="@/assets/stands/shadow.png" alt="bg" class="opacity-25" />
         </div>
 
-        <div class="vw:w-190 vw:h-110 p-absolute top left vw:mt-155 vw:ml-460 d-flex justify-center bg-black depth-1">
+        <div class="vw:w-190 vw:h-110 p-absolute top left vw:mt-180 vw:ml-450 d-flex justify-center bg-black depth-1">
           <iframe
             width="100%"
             height="100%"
@@ -19,21 +22,21 @@
           ></iframe>
         </div>
 
-        <div class="vw:w-244 vw:h-66 p-absolute bottom right vw:mb-20 vw:mr-105">
-          <div class="image-wrapper h-100">
-            <img :src="require('@/assets/nombres_de_carreras/' + this.$route.params.name.replace(/[, ]+/g, '').toLowerCase() + '.jpg')" />
+        <div class="vw:w-79 vw:h-78 p-absolute bottom left vw:mb-41 vw:ml-255">
+          <div class="w-100 h-100 overflow-hidden" style="object: contain !important">
+            <img src="@/assets/solicitainfo_stand.jpg" alt="stan" class="w-100 h-100" style="object: contain !important" />
           </div>
         </div>
 
-        <div class="vw:w-126 vw:h-300 p-absolute bottom left vw:mb-10 vw:ml-120">
-          <div class="image-wrapper h-100">
-            <img src="@/assets/solicitainfo_stand.jpg" alt="stan" />
+        <div class="vw:w-126 vw:h-250 p-absolute bottom left vw:mb-35 vw:ml-35" style="object: contain !important">
+          <div class="w-100 h-100 overflow-hidden" style="object: contain !important">
+            <img src="@/assets/solicitainfo_stand.jpg" alt="stan" class="w-100 h-100" style="object: contain !important" />
           </div>
         </div>
 
-        <div class="vw:w-60 vw:h-125 p-absolute top right vw:mt-155 vw:mr-208">
-          <div class="image-wrapper h-100">
-            <img src="@/assets/solicitainfo_stand.jpg" alt="stand" />
+        <div class="vw:w-126 vw:h-250 p-absolute bottom right vw:mb-35 vw:mr-85" style="object: contain !important">
+          <div class="w-100 h-100 overflow-hidden" style="object: contain !important">
+            <img src="@/assets/solicitainfo_stand.jpg" alt="stan" class="w-100 h-100" style="object: contain !important" />
           </div>
         </div>
       </div>
