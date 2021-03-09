@@ -12,8 +12,13 @@
           <div class="row w-100 justify-center m-auto color-baby-powder">
             <div class="vw:w-225 vw:h-100 p-16" v-for="(carrera, index) in carreras" :key="index">
               <router-link :to="'/stand/' + carrera.name.replace(/[, ]+/g, '').toLowerCase()" class="d-flex justify-center w-100 h-100">
-                <div class="image-wrapper depth-1">
-                  <img :src="require('@/assets/carreras/'+$route.params.name+'/'+ carrera.name.replace(/[, ]+/g, '').toLowerCase() + '.jpg')" alt="carrera" />
+                <div class="image-wrapper p-absolute inset">
+                  <img src="../assets/stands/modulo.png" alt="modulo" style="transform: scale(1.3)" />
+                </div>
+                <div class="depth-1 vw:w-100 vw:h-25 m-auto">
+                  <div class="image-wrapper h-100">
+                    <img :src="require('@/assets/carreras/' + $route.params.name + '/' + carrera.name.replace(/[, ]+/g, '').toLowerCase() + '.jpg')" alt="carrera" />
+                  </div>
                 </div>
               </router-link>
             </div>
@@ -32,9 +37,8 @@ export default {
       carreras: [
         {
           name: "Nutricion y Dietetica"
-        },
+        }
       ],
-
 
       carreras2: [
         {

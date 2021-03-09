@@ -172,6 +172,10 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/img/medicina.e881a866.jpg"
   },
   {
+    "revision": "0c591fca5157925ad1ebf3d6741de9bd",
+    "url": "/img/modulo.0c591fca.png"
+  },
+  {
     "revision": "80094f0539afc21116b1b29fb8e72866",
     "url": "/img/monolito.80094f05.png"
   },
@@ -216,16 +220,16 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/img/trabajo_social.3a434983.jpg"
   },
   {
-    "revision": "a659adb69544de95fbbb76819458137b",
+    "revision": "e8a9f0c83828ddae9c66d2e0ceba8b31",
     "url": "/index.html"
   },
   {
-    "revision": "2551b89fb2e121d7d659",
-    "url": "/js/app.f579ad4b.js"
+    "revision": "e9ca30f70796798bfe90",
+    "url": "/js/app.6a920f5c.js"
   },
   {
-    "revision": "2551b89fb2e121d7d659",
-    "url": "/js/app.f579ad4b.js.map"
+    "revision": "e9ca30f70796798bfe90",
+    "url": "/js/app.6a920f5c.js.map"
   },
   {
     "revision": "db256d71030529c08c44",
@@ -284,12 +288,12 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/js/exterior.eae2914d.js.map"
   },
   {
-    "revision": "feadd96d96d93c4eb277",
-    "url": "/js/facultad.db82d744.js"
+    "revision": "ff261ece764e1de48647",
+    "url": "/js/facultad.7d199d13.js"
   },
   {
-    "revision": "feadd96d96d93c4eb277",
-    "url": "/js/facultad.db82d744.js.map"
+    "revision": "ff261ece764e1de48647",
+    "url": "/js/facultad.7d199d13.js.map"
   },
   {
     "revision": "1e0aa9eeee1e876d4031",
@@ -300,12 +304,12 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/js/home.ac83f969.js.map"
   },
   {
-    "revision": "de939f04e3dabe702386",
-    "url": "/js/stand.9f7fee15.js"
+    "revision": "fe3539c9941ba5d26574",
+    "url": "/js/stand.5d0f89be.js"
   },
   {
-    "revision": "de939f04e3dabe702386",
-    "url": "/js/stand.9f7fee15.js.map"
+    "revision": "fe3539c9941ba5d26574",
+    "url": "/js/stand.5d0f89be.js.map"
   },
   {
     "revision": "e3f1f84d23cf0497eeb1b96f70368b5e",
