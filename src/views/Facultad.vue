@@ -12,7 +12,7 @@
           <div class="row w-100 justify-center m-auto color-baby-powder">
             <!----------------------------------------------------------------->
             <div class="vw:w-225 vw:h-100 p-16" v-for="(carrera, index) in lista_de_carreras_por_facultad" :key="index">
-              <router-link :to="'/stand/' + carrera.replace(/[, ]+/g, '').toLowerCase()" class="d-flex justify-center w-100 h-100">
+              <router-link :to="'/stand/' + $route.params.name + '/' + carrera.replace(/[, ]+/g, '').toLowerCase()" class="d-flex justify-center w-100 h-100">
                 <div class="image-wrapper p-absolute inset">
                   <img src="../assets/stands/modulo.png" alt="modulo" style="transform: scale(1.3)" />
                 </div>
@@ -37,42 +37,29 @@ export default {
   data() {
     return {
       Ciencias_de_Ingenieria: [
-            "ingenieria civil",
-            "ingenieria electrica",
-            "ingenieria electronica",
-            "ingenieria en ciencias de la computacion",
-            "ingenieria industrial y de sistemas",
-            "ingenieria mecanica",
-            "ingenieria mecatronica",
-            "ingenieria telematica",
+        "ingenieria civil",
+        "ingenieria electrica",
+        "ingenieria electronica",
+        "ingenieria en ciencias de la computacion",
+        "ingenieria industrial y de sistemas",
+        "ingenieria mecanica",
+        "ingenieria mecatronica",
+        "ingenieria telematica"
       ],
-      Ciencias_de_la_Salud: [
-            "enfermeria",
-            "estomatologia",
-            "medicina",
-            "nutricion y dietetica",
-            "terapia fisica",
-      ],
-      Ciencias_Economicas_y_Administrativas: [
-            "administracion hotelera",
-            "direccion empresarial",
-            "economia",
-            "hospitalidad y turismo",
-            "gestion financiera y auditoria",
-            "marketing",
-      ],
+      Ciencias_de_la_Salud: ["enfermeria", "estomatologia", "medicina", "nutricion y dietetica", "terapia fisica"],
+      Ciencias_Economicas_y_Administrativas: ["administracion hotelera", "direccion empresarial", "economia", "hospitalidad y turismo", "gestion financiera y auditoria", "marketing"],
       Ciencias_Sociales_Humanidades_y_Arte: [
-            "arquitectura",
-            "arte y cultura",
-            "comunicacion audio visual y artes cinematograficas",
-            "comunicacion corporativa",
-            "derecho",
-            "diseño e interiorismo",
-            "educacion",
-            "filosofia",
-            "psicologia",
-            "trabajo social",
-      ],
+        "arquitectura",
+        "arte y cultura",
+        "comunicacion audio visual y artes cinematograficas",
+        "comunicacion corporativa",
+        "derecho",
+        "diseño e interiorismo",
+        "educacion",
+        "filosofia",
+        "psicologia",
+        "trabajo social"
+      ]
     };
   },
   computed: {

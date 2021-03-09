@@ -24,7 +24,7 @@
 
         <div class="vw:w-300 vw:h-52 p-absolute top left vw:mt-57 vw:ml-200">
           <div class="w-100 h-100 overflow-hidden">
-            <img src="../assets/carreras/cienciasdelasalud/nutricionydietetica.jpg" alt="stan" class="w-100 h-100" />
+            <img :src="require('@/assets/carreras/' + $route.params.facultad + '/' + $route.params.carrera + '.jpg')" alt="stan" class="w-100 h-100" />
           </div>
         </div>
 
@@ -50,7 +50,7 @@
     <!----------------------------------------------------------------->
     <section class="p-y-50">
       <div class="container pb-50">
-        <h5 class="font-lg m-0">Stand de {{ this.$route.params.name }}</h5>
+        <h5 class="font-lg m-0">Stand de {{ this.$route.params.carrera }}</h5>
         <p class="font-base m-y-16">
           Descripcion.... Lorem ipsum dolor, sit amet consectetur adipisicing elit. Totam ullam nemo aliquam quis cupiditate eius deleniti dolores ea doloremque id, facere minus perferendis. Quisquam
           sint ducimus, quae qui accusamus animi?
