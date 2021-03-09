@@ -61,7 +61,7 @@ export default {
           color: "bg-blue"
         },
         {
-          name: "Ciencias e Ingenierias",
+          name: "Ciencias de ingenieria",
           color: "bg-blue-darken-4"
         },
         {

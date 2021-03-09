@@ -8,26 +8,6 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/icon.png"
   },
   {
-    "revision": "00217ed9f76822db8a7a70bbfab3e13c",
-    "url": "/img/Nombres de Carreras para Counter P1-04.00217ed9.jpg"
-  },
-  {
-    "revision": "f6f94f233a34f2b2b1064969097491f7",
-    "url": "/img/Nombres de Carreras para Counter P1-09.f6f94f23.jpg"
-  },
-  {
-    "revision": "0a709373f119edb1993135f7187d3086",
-    "url": "/img/Nombres de Carreras para Counter P2-03.0a709373.jpg"
-  },
-  {
-    "revision": "41de6266bcf8286b06d7945316a119cc",
-    "url": "/img/Nombres de Carreras para Counter P2-05.41de6266.jpg"
-  },
-  {
-    "revision": "f527010b8be2839e6a641f010f8d5c2a",
-    "url": "/img/Nombres de Carreras para Counter P3-05.f527010b.jpg"
-  },
-  {
     "revision": "a3fee9659802832eba6be22cc5603b91",
     "url": "/img/Nombres de Carreras para Counter P4-02.a3fee965.jpg"
   },
@@ -84,6 +64,10 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/img/color.b0923994.png"
   },
   {
+    "revision": "00217ed9f76822db8a7a70bbfab3e13c",
+    "url": "/img/comunicacionaudiovisualyartescinematograficas.00217ed9.jpg"
+  },
+  {
     "revision": "13cf52f2456ac9db6d338f39f36e1499",
     "url": "/img/comunicacioncorporativa.13cf52f2.jpg"
   },
@@ -96,8 +80,12 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/img/direccionempresarial.200e9714.jpg"
   },
   {
-    "revision": "536b9300b849aad1d4f3714f8e7b8dea",
-    "url": "/img/ecologiaygestionambiental.536b9300.jpg"
+    "revision": "f6f94f233a34f2b2b1064969097491f7",
+    "url": "/img/diseñoeinteriorismo.f6f94f23.jpg"
+  },
+  {
+    "revision": "0a709373f119edb1993135f7187d3086",
+    "url": "/img/economia.0a709373.jpg"
   },
   {
     "revision": "00ba00db0e366f56dd820dec9505d5b9",
@@ -118,6 +106,10 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
   {
     "revision": "77f5dcc12b83aae26b05f979b7c50db0",
     "url": "/img/filosofia.77f5dcc1.jpg"
+  },
+  {
+    "revision": "41de6266bcf8286b06d7945316a119cc",
+    "url": "/img/gestionfinancierayauditoria.41de6266.jpg"
   },
   {
     "revision": "12cd309decce9672efa5981d42f49c8e",
@@ -166,6 +158,10 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
   {
     "revision": "da436a179fcb75ff1daab1e994978c41",
     "url": "/img/logo.da436a17.png"
+  },
+  {
+    "revision": "f527010b8be2839e6a641f010f8d5c2a",
+    "url": "/img/marketing.f527010b.jpg"
   },
   {
     "revision": "e881a866c27af872fb641591da721b56",
@@ -217,19 +213,19 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
   },
   {
     "revision": "3a4349839c14fe1a99d4f0271c38af4d",
-    "url": "/img/trabajo_social.3a434983.jpg"
+    "url": "/img/trabajosocial.3a434983.jpg"
   },
   {
-    "revision": "e8a9f0c83828ddae9c66d2e0ceba8b31",
+    "revision": "a2f89c576d6864e15e34df67f987f79b",
     "url": "/index.html"
   },
   {
-    "revision": "e9ca30f70796798bfe90",
-    "url": "/js/app.6a920f5c.js"
+    "revision": "6c7748b898ba95f6859c",
+    "url": "/js/app.9dd26286.js"
   },
   {
-    "revision": "e9ca30f70796798bfe90",
-    "url": "/js/app.6a920f5c.js.map"
+    "revision": "6c7748b898ba95f6859c",
+    "url": "/js/app.9dd26286.js.map"
   },
   {
     "revision": "db256d71030529c08c44",
@@ -280,20 +276,20 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/js/chunk-vendors.3775b62a.js.map"
   },
   {
-    "revision": "f9f81143fa5e12ec9ef2",
-    "url": "/js/exterior.eae2914d.js"
+    "revision": "4e0526784e423b928437",
+    "url": "/js/exterior.b368801a.js"
   },
   {
-    "revision": "f9f81143fa5e12ec9ef2",
-    "url": "/js/exterior.eae2914d.js.map"
+    "revision": "4e0526784e423b928437",
+    "url": "/js/exterior.b368801a.js.map"
   },
   {
-    "revision": "ff261ece764e1de48647",
-    "url": "/js/facultad.7d199d13.js"
+    "revision": "bb21f2a57c0fa7aa961b",
+    "url": "/js/facultad.fae5a481.js"
   },
   {
-    "revision": "ff261ece764e1de48647",
-    "url": "/js/facultad.7d199d13.js.map"
+    "revision": "bb21f2a57c0fa7aa961b",
+    "url": "/js/facultad.fae5a481.js.map"
   },
   {
     "revision": "1e0aa9eeee1e876d4031",
