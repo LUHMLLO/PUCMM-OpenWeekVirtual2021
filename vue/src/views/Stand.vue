@@ -62,20 +62,30 @@
         <div class="row offset-x-6">
           <a
             href="https://sway.office.com/34Q7D9NqBpvtoDPa?ref=Link"
-            class="width-50 height-50 bg-blue-darken-4 d-flex justify-center content-center round-6 m-x-8"
+            class="width-50 height-50 d-flex justify-center content-center round-6 m-x-8"
+            :class="[theme.background.accent]"
           >
             <i class="uil-calendar-alt font-xl icon m-auto color-baby-powder"></i>
           </a>
           <a
             href="https://www.pucmm.edu.do/salud/nutricion-dietetica"
-            class="width-50 height-50 bg-blue-darken-4 d-flex justify-center content-center round-6 m-x-8"
+            class="width-50 height-50 d-flex justify-center content-center round-6 m-x-8"
+            :class="[theme.background.accent]"
           >
             <i class="uil-globe font-xl icon m-auto color-baby-powder"></i>
           </a>
-          <a href="https://www.facebook.com/pucmm/" class="width-50 height-50 bg-blue-darken-4 d-flex justify-center content-center round-6 m-x-8">
+          <a
+            href="https://www.facebook.com/pucmm/"
+            class="width-50 height-50 d-flex justify-center content-center round-6 m-x-8"
+            :class="[theme.background.accent]"
+          >
             <i class="uil-facebook font-xl icon m-auto color-baby-powder"></i>
           </a>
-          <a href="https://www.instagram.com/pucmm" class="width-50 height-50 bg-blue-darken-4 d-flex justify-center content-center round-6 m-x-8">
+          <a
+            href="https://www.instagram.com/pucmm"
+            class="width-50 height-50 d-flex justify-center content-center round-6 m-x-8"
+            :class="[theme.background.accent]"
+          >
             <i class="uil-instagram font-xl icon m-auto color-baby-powder"></i>
           </a>
         </div>

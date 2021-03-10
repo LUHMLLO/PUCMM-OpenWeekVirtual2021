@@ -28,7 +28,7 @@
             </div>
             <router-link
               :to="'/auditorio/' + $route.params.city"
-              class="vw:h-50 m-0 vw:font-lg vw:w-110 d-flex uppercase text-center content-center justify-center items-center"
+              class="vw:h-50 m-0 vw:font-lg vw:w-110 d-flex uppercase text-center content-center justify-center items-center font-bold"
             >
               Auditorio
             </router-link>
@@ -42,7 +42,7 @@
           <div class="color-baby-powder depth-1 p-absolute top inset m-auto vw:h-172 vw:w-110 vw:mt-3 d-flex flex-column justify-center">
             <router-link
               :to="'/facultad/' + facultad.name.replace(/[, ]+/g, '').toLowerCase()"
-              class="vw:h-50 m-0 vw:font-sm vw:w-110 d-flex uppercase text-center content-center justify-center items-center"
+              class="vw:h-50 m-0 vw:font-sm vw:w-110 d-flex uppercase text-center content-center justify-center items-center font-bold"
               :class="facultad.color"
               v-for="(facultad, index) in facultades"
               :key="index"

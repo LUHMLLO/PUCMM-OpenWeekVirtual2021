@@ -4,6 +4,7 @@ import "./registerServiceWorker";
 import router from "./router";
 import store from "./store";
 import "./store/export";
+import "./theme";
 
 Vue.config.productionTip = false;
 

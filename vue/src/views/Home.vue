@@ -9,18 +9,18 @@
     <!----------------------------------------------------------------->
     <section class="p-y-50">
       <div class="container d-flex flex-column pb-50">
-        <h4 class="font-xl uppercase text-center mt-0">Conoce nuestros campus</h4>
+        <h4 class="font-xl uppercase text-center mt-0" :class="[theme.color.primary]">Conoce nuestros campus</h4>
         <div class="row w-100 justify-center flex-grow-1">
           <!----------------------------------------------------------------->
           <div class="col-6" v-for="(city, index) in cities" :key="index">
-            <router-link :to="'/exterior/' + city.name.replace(/[, ]+/g, '').toLowerCase()" class="d-flex p-16 depth-1-grey w-100 h-100 bg-white">
+            <router-link :to="'/exterior/' + city.name.replace(/[, ]+/g, '').toLowerCase()" class="d-flex p-16 depth-1-grey-darken-4 w-100 h-100" :class="[theme.background.secondary]">
               <div class="width-50 heihgt-50 m-y-auto mr-16 ml-0">
                 <div class="image-wrapper">
                   <img :src="city.icon" alt="icon" />
                 </div>
               </div>
 
-              <h3 class="m-auto ml-0 d-inline-block">Campus de {{ city.name }}</h3>
+              <h5 class="font-lg m-auto ml-0 d-inline-block" :class="[theme.color.primary]">Campus de {{ city.name }}</h5>
             </router-link>
           </div>
           <!----------------------------------------------------------------->
