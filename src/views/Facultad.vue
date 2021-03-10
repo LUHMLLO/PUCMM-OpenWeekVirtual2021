@@ -4,7 +4,7 @@
     <div class="w-100 p-relative overflow-hidden">
       <div class="vw:w-1000 vw:h-420 overflow-hidden p-relative">
         <div class="image-background h-100">
-          <img src="@/assets/sala_de_facultades_1.jpg" alt="bg" />
+          <img src="@/assets/rooms/facultad-1.jpg" alt="bg" />
           <div class="p-absolute bg-black w-100 h-100 inset opacity-50"></div>
         </div>
 
@@ -12,13 +12,19 @@
           <div class="row w-100 justify-center m-auto color-baby-powder">
             <!----------------------------------------------------------------->
             <div class="vw:w-225 vw:h-100 p-16" v-for="(carrera, index) in lista_de_carreras_por_facultad" :key="index">
-              <router-link :to="'/stand/' + $route.params.name + '/' + carrera.replace(/[, ]+/g, '').toLowerCase()" class="d-flex justify-center w-100 h-100">
+              <router-link
+                :to="'/stand/' + $route.params.name + '/' + carrera.replace(/[, ]+/g, '').toLowerCase()"
+                class="d-flex justify-center w-100 h-100"
+              >
                 <div class="image-wrapper p-absolute inset">
-                  <img src="../assets/stands/modulo.png" alt="modulo" style="transform: scale(1.3)" />
+                  <img src="@/assets/stands/expocibao/modulo.png" alt="modulo" style="transform: scale(1.3)" />
                 </div>
                 <div class="depth-1 vw:w-100 vw:h-25 m-auto">
                   <div class="image-wrapper h-100">
-                    <img :src="require('@/assets/carreras/' + $route.params.name + '/' + carrera.replace(/[, ]+/g, '').toLowerCase() + '.jpg')" alt="carrera" />
+                    <img
+                      :src="require('@/assets/carreras/' + $route.params.name + '/' + carrera.replace(/[, ]+/g, '').toLowerCase() + '.jpg')"
+                      alt="carrera"
+                    />
                   </div>
                 </div>
               </router-link>
@@ -47,7 +53,14 @@ export default {
         "ingenieria telematica"
       ],
       Ciencias_de_la_Salud: ["enfermeria", "estomatologia", "medicina", "nutricion y dietetica", "terapia fisica"],
-      Ciencias_Economicas_y_Administrativas: ["administracion hotelera", "direccion empresarial", "economia", "hospitalidad y turismo", "gestion financiera y auditoria", "marketing"],
+      Ciencias_Economicas_y_Administrativas: [
+        "administracion hotelera",
+        "direccion empresarial",
+        "economia",
+        "hospitalidad y turismo",
+        "gestion financiera y auditoria",
+        "marketing"
+      ],
       Ciencias_Sociales_Humanidades_y_Arte: [
         "arquitectura",
         "arte y cultura",

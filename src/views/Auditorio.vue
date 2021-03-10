@@ -4,7 +4,7 @@
     <div class="w-100 p-relative overflow-hidden">
       <div class="vw:w-1000 vw:h-420 overflow-hidden p-relative">
         <div class="image-background h-100">
-          <img src="@/assets/auditorio.jpg" alt="bg" />
+          <img src="@/assets/rooms/auditorio.jpg" alt="bg" />
           <div class="p-absolute bg-black w-100 h-100 inset opacity-50"></div>
         </div>
 
@@ -25,14 +25,20 @@
       <div class="container pb-50">
         <h5 class="font-lg m-0">Titulo del streaming</h5>
         <p class="font-base m-y-16">
-          Descripcion.... Lorem ipsum dolor, sit amet consectetur adipisicing elit. Totam ullam nemo aliquam quis cupiditate eius deleniti dolores ea doloremque id, facere minus perferendis. Quisquam
-          sint ducimus, quae qui accusamus animi?
+          Descripcion.... Lorem ipsum dolor, sit amet consectetur adipisicing elit. Totam ullam nemo aliquam quis cupiditate eius deleniti dolores ea
+          doloremque id, facere minus perferendis. Quisquam sint ducimus, quae qui accusamus animi?
         </p>
         <div class="row offset-x-6">
-          <a href="https://sway.office.com/34Q7D9NqBpvtoDPa?ref=Link" class="width-50 height-50 bg-blue-darken-4 d-flex justify-center content-center round-6 m-x-8">
+          <a
+            href="https://sway.office.com/34Q7D9NqBpvtoDPa?ref=Link"
+            class="width-50 height-50 bg-blue-darken-4 d-flex justify-center content-center round-6 m-x-8"
+          >
             <i class="uil-calendar-alt font-xl icon m-auto color-baby-powder"></i>
           </a>
-          <a href="https://www.pucmm.edu.do/salud/nutricion-dietetica" class="width-50 height-50 bg-blue-darken-4 d-flex justify-center content-center round-6 m-x-8">
+          <a
+            href="https://www.pucmm.edu.do/salud/nutricion-dietetica"
+            class="width-50 height-50 bg-blue-darken-4 d-flex justify-center content-center round-6 m-x-8"
+          >
             <i class="uil-globe font-xl icon m-auto color-baby-powder"></i>
           </a>
           <a class="width-50 height-50 bg-blue-darken-4 d-flex justify-center content-center round-6 m-x-8">

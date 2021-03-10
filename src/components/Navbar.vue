@@ -4,7 +4,7 @@
       <div class="navbar-section z-index-11">
         <div class="width-200">
           <router-link to="/" class="image-wrapper">
-            <img src="@/assets/logo.png" alt="logo" />
+            <img src="@/assets/brand/logo.png" alt="logo" />
           </router-link>
         </div>
       </div>
@@ -31,7 +31,12 @@
           <li class="w-100 m-y-auto text-left" v-for="(item, index) in menuItems" :key="index">
             <h6 class="font-md font-bold uppercase mb-16 color-grey-darken-3">{{ item.name }}</h6>
             <div class="d-flex flex-column bg-white p-y-8 bg-grey-lighten-4">
-              <router-link :to="item.route + child.name.replace(/[, ]+/g, '').toLowerCase()" class="font-bold uppercase p-8" v-for="(child, index) in item.children" :key="index">
+              <router-link
+                :to="item.route + child.name.replace(/[, ]+/g, '').toLowerCase()"
+                class="font-bold uppercase p-8"
+                v-for="(child, index) in item.children"
+                :key="index"
+              >
                 {{ child.name }}
               </router-link>
             </div>
@@ -62,7 +67,12 @@ export default {
         {
           name: "Facultades",
           route: "/facultad/",
-          children: [{ name: "Ciencias Economicas y Administrativas" }, { name: "Ciencias Sociales, Humanidades y Artes" }, { name: "Ciencias e Ingenierias" }, { name: "Ciencias de la Salud" }]
+          children: [
+            { name: "Ciencias Economicas y Administrativas" },
+            { name: "Ciencias Sociales, Humanidades y Artes" },
+            { name: "Ciencias e Ingenierias" },
+            { name: "Ciencias de la Salud" }
+          ]
         },
         {
           name: "Programa",

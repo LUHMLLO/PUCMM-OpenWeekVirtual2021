@@ -4,31 +4,38 @@
     <div class="w-100 p-relative overflow-hidden">
       <div class="vw:w-1000 vw:h-420 overflow-hidden p-relative">
         <div class="image-background h-100">
-          <img src="@/assets/exterior.png" alt="bg" />
+          <img src="@/assets/rooms/exterior.png" alt="bg" />
           <div class="p-absolute bg-black w-100 h-100 inset opacity-20"></div>
         </div>
 
         <div class="bg-blue-darken-4 color-baby-powder depth-1 p-absolute vw:w-250 vw:h-80 top vw:ml-390 vw:mt-40 d-flex content-center">
           <div class="image-background">
-            <img src="@/assets/OpenWeekBannerPrincipal.png" alt="banner" />
+            <img src="@/assets/landing/OpenWeekBannerPrincipal.png" alt="banner" />
           </div>
         </div>
 
         <div class="p-absolute vw:w-120 vw:h-220 bottom left vw:ml-100 overflow-hidden">
           <div class="w-100 h-100 p-absolute inset">
-            <img src="@/assets/monolito.png" class="w-100 h-100" />
+            <img src="@/assets/extras/monolito.png" class="w-100 h-100" />
           </div>
-          <div class="color-baby-powder depth-1 p-absolute top inset m-auto vw:h-172 vw:w-110 vw:mt-3 d-flex flex-column content-center justify-center items-center">
+          <div
+            class="color-baby-powder depth-1 p-absolute top inset m-auto vw:h-172 vw:w-110 vw:mt-3 d-flex flex-column content-center justify-center items-center"
+          >
             <div class="w-100 h-100 p-absolute inset image-overlay-3 image-blur-12 bg-blue-darken-4">
-              <img src="@/assets/OpenWeekBannerPrincipal.png" class="w-100 h-100" />
+              <img src="@/assets/landing/OpenWeekBannerPrincipal.png" class="w-100 h-100" />
             </div>
-            <router-link to="/auditorio/santiago" class="vw:h-50 m-0 vw:font-lg vw:w-110 d-flex uppercase text-center content-center justify-center items-center">Auditorio</router-link>
+            <router-link
+              to="/auditorio/santiago"
+              class="vw:h-50 m-0 vw:font-lg vw:w-110 d-flex uppercase text-center content-center justify-center items-center"
+            >
+              Auditorio
+            </router-link>
           </div>
         </div>
 
         <div to="/facultad" class="p-absolute vw:w-120 vw:h-220 bottom right vw:mr-100 overflow-hidden">
           <div class="w-100 h-100 p-absolute inset">
-            <img src="@/assets/monolito.png" class="w-100 h-100" />
+            <img src="@/assets/extras/monolito.png" class="w-100 h-100" />
           </div>
           <div class="color-baby-powder depth-1 p-absolute top inset m-auto vw:h-172 vw:w-110 vw:mt-3 d-flex flex-column justify-center">
             <router-link
@@ -37,8 +44,9 @@
               :class="facultad.color"
               v-for="(facultad, index) in facultades"
               :key="index"
-              >{{ facultad.name }}</router-link
             >
+              {{ facultad.name }}
+            </router-link>
           </div>
         </div>
       </div>

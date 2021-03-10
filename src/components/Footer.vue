@@ -14,7 +14,10 @@
         <a href="https://www.youtube.com/user/PucmmTV" class="width-50 height-50 bg-blue-darken-4 d-flex justify-center content-center round-6 m-x-8">
           <i class="uil-youtube font-xl icon m-auto color-baby-powder"></i>
         </a>
-        <a href="https://do.linkedin.com/school/pontificia-universidad-catolica-madre-y-maestra/" class="width-50 height-50 bg-blue-darken-4 d-flex justify-center content-center round-6 m-x-8">
+        <a
+          href="https://do.linkedin.com/school/pontificia-universidad-catolica-madre-y-maestra/"
+          class="width-50 height-50 bg-blue-darken-4 d-flex justify-center content-center round-6 m-x-8"
+        >
           <i class="uil-linkedin font-xl icon m-auto color-baby-powder"></i>
         </a>
       </div>

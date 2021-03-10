@@ -3,7 +3,7 @@
     <!----------------------------------------------------------------->
     <header class="w-100 d-block md:height-300 overflow-hidden">
       <div class="image-wrapper h-100">
-        <img src="@/assets/OpenWeekBannerPrincipal.png" alt="banner" />
+        <img src="@/assets/landing/OpenWeekBannerPrincipal.png" alt="banner" />
       </div>
     </header>
     <!----------------------------------------------------------------->
@@ -37,11 +37,11 @@ export default {
     return {
       cities: [
         {
-          icon: require("@/assets/campus_santiago.png"),
+          icon: require("@/assets/landing/campus_santiago.png"),
           name: "Santiago"
         },
         {
-          icon: require("@/assets/campus_santodomingo.png"),
+          icon: require("@/assets/landing/campus_santodomingo.png"),
           name: "Santo Domingo"
         }
       ]
