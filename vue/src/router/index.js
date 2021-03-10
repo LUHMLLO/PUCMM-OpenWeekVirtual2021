@@ -10,7 +10,7 @@ const routes = [
     component: () => import(/* webpackChunkName: "home" */ "@/views/Home.vue")
   },
   {
-    path: "/exterior",
+    path: "/exterior/:city",
     name: "Exterior",
     component: () => import(/* webpackChunkName: "exterior" */ "@/views/Exterior.vue")
   },
@@ -20,7 +20,7 @@ const routes = [
     component: () => import(/* webpackChunkName: "auditorio" */ "@/views/Auditorio.vue")
   },
   {
-    path: "/facultad/:name",
+    path: "/facultad/:facultad",
     name: "Facultad",
     component: () => import(/* webpackChunkName: "facultad" */ "@/views/Facultad.vue")
   },

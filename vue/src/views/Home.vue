@@ -13,7 +13,7 @@
         <div class="row w-100 justify-center flex-grow-1">
           <!----------------------------------------------------------------->
           <div class="col-6" v-for="(city, index) in cities" :key="index">
-            <router-link to="/exterior" class="d-flex p-16 depth-1-grey w-100 h-100 bg-white">
+            <router-link :to="'/exterior/' + city.name.replace(/[, ]+/g, '').toLowerCase()" class="d-flex p-16 depth-1-grey w-100 h-100 bg-white">
               <div class="width-50 heihgt-50 m-y-auto mr-16 ml-0">
                 <div class="image-wrapper">
                   <img :src="city.icon" alt="icon" />
