@@ -40,26 +40,37 @@ export default {
     return {
       menuItems: [
         {
-          name: "Auditorio",
-          route: "/auditorio/",
+          name: "Programa",
+          route: "/programa",
+          children: [
+            { name: "General" }, 
+            { name: "Lunes" }, 
+            { name: "Martes" }, 
+            { name: "Miercoles" }, 
+            { name: "Jueves" }, 
+            { name: "Viernes" }]
+        },
+        {
+          name: "Tour Virtual",
+          route: "/tourvirtual",
           children: [{ name: "Campus de Santiago" }, { name: "Campus de Santo Domingo" }]
         },
         {
-          name: "Facultades",
+          name: "Modulos Informativos",
           route: "/facultad/",
           children: [
             { name: "Ciencias Economicas y Administrativas" },
             { name: "Ciencias Sociales, Humanidades y Artes" },
             { name: "Ciencias e Ingenierias" },
-            { name: "Ciencias de la Salud" }
+            { name: "Ciencias de la Salud" },
+            { name: "Carreras Tecnicas" },
+            { name: "Investigacion" },
+            { name: "Servicios Estudiantiles" },
           ]
         },
         {
-          name: "Programa",
-          children: [{ name: "Campus de Santiago" }, { name: "Campus de Santo Domingo" }]
-        },
-        {
-          name: "Tour Virtual",
+          name: "Auditorio",
+          route: "/auditorio/",
           children: [{ name: "Campus de Santiago" }, { name: "Campus de Santo Domingo" }]
         }
       ]
@@ -87,7 +98,7 @@ small,
 button {
   font-family: "Open Sans", sans-serif !important;
 }
-img{
+img {
   pointer-events: none !important;
   user-select: none !important;
 }

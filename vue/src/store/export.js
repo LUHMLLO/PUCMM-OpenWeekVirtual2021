@@ -4,7 +4,8 @@ Vue.mixin({
   computed: {
     ...mapGetters({
       sidebarState: "get_sidebarState",
-      settingsState: "get_settingsState"
+      settingsState: "get_settingsState",
+      themeState: "get_themeState"
     })
   },
   methods: {

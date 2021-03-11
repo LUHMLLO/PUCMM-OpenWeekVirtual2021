@@ -9,9 +9,9 @@ Vue.mixin({
           accent: "color-blue-darken-4"
         },
         background: {
-            primary: "bg-grey-lighten-4",
-            secondary: "bg-white",
-            accent: "bg-blue-darken-4"
+          primary: "bg-grey-lighten-4",
+          secondary: "bg-white",
+          accent: "bg-blue-darken-4"
         }
       },
       theme_dark: {
@@ -21,16 +21,21 @@ Vue.mixin({
           accent: "color-blue-darken-3"
         },
         background: {
-            primary: "bg-dark-powder",
-            secondary: "bg-white-fade-1",
-            accent: "bg-blue-darken-3"
+          primary: "bg-dark-powder",
+          secondary: "bg-white-fade-1",
+          accent: "bg-blue-darken-3"
         }
       }
     };
   },
-  computed:{
-      theme(){
-          return this.theme_dark
+  computed: {
+    theme() {
+      switch (this.themeState) {
+        case true:
+          return this.theme_dark;
+        default:
+          return this.theme_light;
       }
+    }
   }
 });
