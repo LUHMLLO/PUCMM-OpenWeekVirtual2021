@@ -4,6 +4,14 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/.htaccess"
   },
   {
+    "revision": "737b47daa5288c8bbf17",
+    "url": "/css/app.59d22e07.css"
+  },
+  {
+    "revision": "737b47daa5288c8bbf17",
+    "url": "/css/app.59d22e07.css.map"
+  },
+  {
     "revision": "78494794ad33ec7f902fd08505230cb5",
     "url": "/icon.png"
   },
@@ -152,10 +160,6 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/img/light.d9b3b2e3.png"
   },
   {
-    "revision": "da436a179fcb75ff1daab1e994978c41",
-    "url": "/img/logo.da436a17.png"
-  },
-  {
     "revision": "f527010b8be2839e6a641f010f8d5c2a",
     "url": "/img/marketing.f527010b.jpg"
   },
@@ -208,6 +212,34 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/img/solicitainfo_stand.4fb02982.jpg"
   },
   {
+    "revision": "ffe9cc95e6167ac76a0d033571bf52f5",
+    "url": "/img/stand-1.ffe9cc95.png"
+  },
+  {
+    "revision": "5b05c94baad4cc86efa1f75c8aaaec7c",
+    "url": "/img/stand-2.5b05c94b.png"
+  },
+  {
+    "revision": "e55e1d4314148c206a6e5e4a22907b1b",
+    "url": "/img/stand-3.e55e1d43.png"
+  },
+  {
+    "revision": "e382be7ce4ee9cc0135ad1121bd79319",
+    "url": "/img/stand-4.e382be7c.png"
+  },
+  {
+    "revision": "b5a7a9149e486fed9fbe762b4245a976",
+    "url": "/img/stand-5.b5a7a914.png"
+  },
+  {
+    "revision": "f044770b5ee53e9569a5bdbe6b8c01c3",
+    "url": "/img/stand-6.f044770b.png"
+  },
+  {
+    "revision": "71b1968e14c73c9fd81046c44e47f8bf",
+    "url": "/img/stand-7.71b1968e.png"
+  },
+  {
     "revision": "038303cae9fc55ee4a7f5195fe1e1788",
     "url": "/img/stand.038303ca.jpg"
   },
@@ -224,56 +256,56 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/img/trabajosocialycienciassociales.3b0d6a3a.jpg"
   },
   {
-    "revision": "9974bfbac21358dd3bd79c19308a903c",
+    "revision": "a034497286cbc6831a097211bf47c171",
     "url": "/index.html"
   },
   {
-    "revision": "810fdf51cbe2453a28df",
-    "url": "/js/app.86e32e4b.js"
+    "revision": "737b47daa5288c8bbf17",
+    "url": "/js/app.22c56695.js"
   },
   {
-    "revision": "810fdf51cbe2453a28df",
-    "url": "/js/app.86e32e4b.js.map"
+    "revision": "737b47daa5288c8bbf17",
+    "url": "/js/app.22c56695.js.map"
   },
   {
-    "revision": "6411909b5f4f7546b157",
-    "url": "/js/auditorio.0e3bc51c.js"
+    "revision": "a842f83467d82ea336bd",
+    "url": "/js/auditorio.c5fb8870.js"
   },
   {
-    "revision": "6411909b5f4f7546b157",
-    "url": "/js/auditorio.0e3bc51c.js.map"
+    "revision": "a842f83467d82ea336bd",
+    "url": "/js/auditorio.c5fb8870.js.map"
   },
   {
-    "revision": "ee492699a8a790abfddb",
-    "url": "/js/chunk-2d0d3fba.392c9268.js"
+    "revision": "a4e743e1a23957dd7183",
+    "url": "/js/chunk-12c5e10e.0e667ac3.js"
   },
   {
-    "revision": "ee492699a8a790abfddb",
-    "url": "/js/chunk-2d0d3fba.392c9268.js.map"
+    "revision": "a4e743e1a23957dd7183",
+    "url": "/js/chunk-12c5e10e.0e667ac3.js.map"
   },
   {
-    "revision": "ab5858aaa53950709eba",
-    "url": "/js/chunk-2d208ac4.7e4122c3.js"
+    "revision": "85ac9225c5cacc968c6f",
+    "url": "/js/chunk-2d0d3fba.bece7cf4.js"
   },
   {
-    "revision": "ab5858aaa53950709eba",
-    "url": "/js/chunk-2d208ac4.7e4122c3.js.map"
+    "revision": "85ac9225c5cacc968c6f",
+    "url": "/js/chunk-2d0d3fba.bece7cf4.js.map"
   },
   {
-    "revision": "eb51bd55187500f65d44",
-    "url": "/js/chunk-2d22e165.9e3248f6.js"
+    "revision": "f17cbd68260c54f53641",
+    "url": "/js/chunk-2d208ac4.5a0c5655.js"
   },
   {
-    "revision": "eb51bd55187500f65d44",
-    "url": "/js/chunk-2d22e165.9e3248f6.js.map"
+    "revision": "f17cbd68260c54f53641",
+    "url": "/js/chunk-2d208ac4.5a0c5655.js.map"
   },
   {
-    "revision": "174653e8b446b21b2e67",
-    "url": "/js/chunk-2d237ca6.4a617491.js"
+    "revision": "37a85ae739cf7e3bcc47",
+    "url": "/js/chunk-2d237ca6.33be034e.js"
   },
   {
-    "revision": "174653e8b446b21b2e67",
-    "url": "/js/chunk-2d237ca6.4a617491.js.map"
+    "revision": "37a85ae739cf7e3bcc47",
+    "url": "/js/chunk-2d237ca6.33be034e.js.map"
   },
   {
     "revision": "2b14d91eedbb69dfd32a",
@@ -284,12 +316,12 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/js/chunk-5482363b.be54fb5f.js.map"
   },
   {
-    "revision": "72a8fc62988281bf6815",
-    "url": "/js/chunk-b8de8502.6498e86c.js"
+    "revision": "ae9604881c1c8ac0cfa4",
+    "url": "/js/chunk-8c2c699c.cd37229e.js"
   },
   {
-    "revision": "72a8fc62988281bf6815",
-    "url": "/js/chunk-b8de8502.6498e86c.js.map"
+    "revision": "ae9604881c1c8ac0cfa4",
+    "url": "/js/chunk-8c2c699c.cd37229e.js.map"
   },
   {
     "revision": "be704158c6897dbd3814",
@@ -308,36 +340,36 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/js/chunk-vendors.1f1bb966.js.map"
   },
   {
-    "revision": "052fd7403d6642d37629",
-    "url": "/js/exterior.86c5da4e.js"
+    "revision": "ce256da40e79ab14e571",
+    "url": "/js/exterior.cc7357a6.js"
   },
   {
-    "revision": "052fd7403d6642d37629",
-    "url": "/js/exterior.86c5da4e.js.map"
+    "revision": "ce256da40e79ab14e571",
+    "url": "/js/exterior.cc7357a6.js.map"
   },
   {
-    "revision": "9d08efa058da71e60512",
-    "url": "/js/facultad.b6bfb738.js"
+    "revision": "8d03434cb3fd56275e4a",
+    "url": "/js/facultad.f25e6038.js"
   },
   {
-    "revision": "9d08efa058da71e60512",
-    "url": "/js/facultad.b6bfb738.js.map"
+    "revision": "8d03434cb3fd56275e4a",
+    "url": "/js/facultad.f25e6038.js.map"
   },
   {
-    "revision": "9924e1ade8e278e5181c",
-    "url": "/js/home.73f8226d.js"
+    "revision": "994f71cad3ba02081cfa",
+    "url": "/js/home.f753a2a3.js"
   },
   {
-    "revision": "9924e1ade8e278e5181c",
-    "url": "/js/home.73f8226d.js.map"
+    "revision": "994f71cad3ba02081cfa",
+    "url": "/js/home.f753a2a3.js.map"
   },
   {
-    "revision": "4b3772adf1ed3cf631bc",
-    "url": "/js/stand.11f51063.js"
+    "revision": "c95a29aead582280449e",
+    "url": "/js/stand.243b5ee4.js"
   },
   {
-    "revision": "4b3772adf1ed3cf631bc",
-    "url": "/js/stand.11f51063.js.map"
+    "revision": "c95a29aead582280449e",
+    "url": "/js/stand.243b5ee4.js.map"
   },
   {
     "revision": "e3f1f84d23cf0497eeb1b96f70368b5e",

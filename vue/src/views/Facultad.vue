@@ -44,10 +44,9 @@ export default {
     return {
       Ciencias_de_Ingenieria: [
         "ciencias naturales y exactas",
-        "ecologia y gestion ambiental",
+        "ecologia y gestion ambiental",///hay que cambiarlo
         "ingenieria civil",
         "ingenieria electrica",
-        "ingenieria electronica",
         "ingenieria en ciencias de la computacion",
         "ingenieria industrial y de sistemas",
         "ingenieria mecanica",

@@ -52,45 +52,5 @@
       </div>
     </div>
     <!----------------------------------------------------------------->
-    <section class="p-y-50">
-      <div class="container pb-50">
-        <h5 class="font-lg m-0">Stand de {{ this.$route.params.carrera }}</h5>
-        <p class="font-base m-y-16">
-          Descripcion.... Lorem ipsum dolor, sit amet consectetur adipisicing elit. Totam ullam nemo aliquam quis cupiditate eius deleniti dolores ea
-          doloremque id, facere minus perferendis. Quisquam sint ducimus, quae qui accusamus animi?
-        </p>
-        <div class="row offset-x-6">
-          <a
-            href="https://sway.office.com/34Q7D9NqBpvtoDPa?ref=Link"
-            class="width-50 height-50 d-flex justify-center content-center round-6 m-x-8"
-            :class="[theme.background.accent]"
-          >
-            <i class="uil-calendar-alt font-xl icon m-auto color-baby-powder"></i>
-          </a>
-          <a
-            href="https://www.pucmm.edu.do/salud/nutricion-dietetica"
-            class="width-50 height-50 d-flex justify-center content-center round-6 m-x-8"
-            :class="[theme.background.accent]"
-          >
-            <i class="uil-globe font-xl icon m-auto color-baby-powder"></i>
-          </a>
-          <a
-            href="https://www.facebook.com/pucmm/"
-            class="width-50 height-50 d-flex justify-center content-center round-6 m-x-8"
-            :class="[theme.background.accent]"
-          >
-            <i class="uil-facebook font-xl icon m-auto color-baby-powder"></i>
-          </a>
-          <a
-            href="https://www.instagram.com/pucmm"
-            class="width-50 height-50 d-flex justify-center content-center round-6 m-x-8"
-            :class="[theme.background.accent]"
-          >
-            <i class="uil-instagram font-xl icon m-auto color-baby-powder"></i>
-          </a>
-        </div>
-      </div>
-    </section>
-    <!----------------------------------------------------------------->
   </div>
 </template>

@@ -8,7 +8,7 @@
           <div class="p-absolute bg-black w-100 h-100 inset opacity-20"></div>
         </div>
 
-        <div
+        <div v-if="$route.params.city == 'santiago'"
           class="bg-blue-darken-4 color-baby-powder depth-1 p-absolute vw:w-300 vw:h-100 top right left vw:mt-40 d-flex ml-auto mr-auto content-center"
         >
           <div class="image-background">
@@ -77,6 +77,18 @@ export default {
         {
           name: "Ciencias de la Salud",
           color: "bg-amber-lighten-2"
+        },
+        {
+          name: "Carreras tecnicas",
+          color: "bg-red"
+        },
+        {
+          name: "Investigaciones",
+          color: "bg-blue-grey-darken-2"
+        },
+        {
+          name: "Servicios estudiantiles",
+          color: "bg-blue"
         }
       ]
     };

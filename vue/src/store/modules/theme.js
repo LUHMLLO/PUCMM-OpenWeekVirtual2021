@@ -10,7 +10,7 @@ const mutations = {
   }
 };
 const actions = {
-  toggletheme({ commit }) {
+  toggle_Theme({ commit }) {
     return commit("toggletheme");
   }
 };

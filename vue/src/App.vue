@@ -61,7 +61,7 @@ export default {
           children: [
             { name: "Ciencias Economicas y Administrativas" },
             { name: "Ciencias Sociales, Humanidades y Artes" },
-            { name: "Ciencias e Ingenierias" },
+            { name: "Ciencias de Ingenierias" },
             { name: "Ciencias de la Salud" },
             { name: "Carreras Tecnicas" },
             { name: "Investigacion" },

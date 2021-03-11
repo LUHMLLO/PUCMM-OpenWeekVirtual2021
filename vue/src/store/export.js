@@ -16,7 +16,7 @@ Vue.mixin({
       this.$store.dispatch("toggleSettings");
     },
     toggleTheme() {
-      this.$store.dispatch("toggleTheme");
+      this.$store.dispatch("toggle_Theme");
     }
   }
 });
