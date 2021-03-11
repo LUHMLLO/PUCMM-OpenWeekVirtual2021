@@ -22,7 +22,7 @@ Vue.mixin({
         },
         background: {
           primary: "bg-dark-powder",
-          secondary: "bg-white-fade-1",
+          secondary: "bg-graphite",
           accent: "bg-blue-darken-3"
         }
       }

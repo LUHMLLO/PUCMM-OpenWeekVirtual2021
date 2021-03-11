@@ -16,10 +16,12 @@ const app = new Vue({
 }).$mount("#app");
 
 router.beforeEach((to, from, next) => {
+  store.dispatch("set_theme");
   app.loading = true;
   next();
 });
 router.afterEach(() => {
+  store.dispatch("set_theme");
   app.$nextTick(function() {
     app.loading = false;
   });

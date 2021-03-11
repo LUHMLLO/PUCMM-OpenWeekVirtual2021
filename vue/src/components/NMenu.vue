@@ -1,9 +1,13 @@
 <template>
   <div class="d-flex justify-end content-center items-center overscroll-y-contain">
     <ul :class="[menuStyles]">
-      <li  class="p-16 dropdown-wrapper mb-0 m-y-auto" v-for="(item, index) in menu" :key="index">
+      <li class="p-16 dropdown-wrapper mb-0 m-y-auto" v-for="(item, index) in menu" :key="index">
         <button :class="[theme.color.primary]" class="font-md font-bold uppercase toggle p-0 border-none bg-transparent">{{ item.name }}</button>
-        <div :class="[theme.color.primary,theme.background.secondary]" class="dropdown tangible offset-l-16 mt-16 flex-column p-16 whitespace-nowrap depth-1-grey" v-if="item.route">
+        <div
+          :class="[theme.color.primary, theme.background.secondary]"
+          class="dropdown tangible offset-l-16 mt-16 flex-column p-16 whitespace-nowrap depth-1-grey-darken-4"
+          v-if="item.route"
+        >
           <router-link
             :to="item.route + child.name.replace(/[, ]+/g, '').toLowerCase()"
             class="font-bold uppercase flex-shrink-0 flex-grow-1 p-16 w-100 text-left"

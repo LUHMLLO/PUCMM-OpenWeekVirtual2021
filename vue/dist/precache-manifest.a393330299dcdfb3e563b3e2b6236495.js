@@ -4,11 +4,11 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/.htaccess"
   },
   {
-    "revision": "737b47daa5288c8bbf17",
+    "revision": "72ab6acf8837ba12dd26",
     "url": "/css/app.59d22e07.css"
   },
   {
-    "revision": "737b47daa5288c8bbf17",
+    "revision": "72ab6acf8837ba12dd26",
     "url": "/css/app.59d22e07.css.map"
   },
   {
@@ -256,16 +256,16 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/img/trabajosocialycienciassociales.3b0d6a3a.jpg"
   },
   {
-    "revision": "a034497286cbc6831a097211bf47c171",
+    "revision": "299406e10a6e35e9ef104d0b11c5c873",
     "url": "/index.html"
   },
   {
-    "revision": "737b47daa5288c8bbf17",
-    "url": "/js/app.22c56695.js"
+    "revision": "72ab6acf8837ba12dd26",
+    "url": "/js/app.e44f6ad6.js"
   },
   {
-    "revision": "737b47daa5288c8bbf17",
-    "url": "/js/app.22c56695.js.map"
+    "revision": "72ab6acf8837ba12dd26",
+    "url": "/js/app.e44f6ad6.js.map"
   },
   {
     "revision": "a842f83467d82ea336bd",
@@ -292,12 +292,12 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/js/chunk-2d0d3fba.bece7cf4.js.map"
   },
   {
-    "revision": "f17cbd68260c54f53641",
-    "url": "/js/chunk-2d208ac4.5a0c5655.js"
+    "revision": "76cc85675b9e446787c1",
+    "url": "/js/chunk-2d208ac4.ff7abf56.js"
   },
   {
-    "revision": "f17cbd68260c54f53641",
-    "url": "/js/chunk-2d208ac4.5a0c5655.js.map"
+    "revision": "76cc85675b9e446787c1",
+    "url": "/js/chunk-2d208ac4.ff7abf56.js.map"
   },
   {
     "revision": "37a85ae739cf7e3bcc47",
@@ -332,12 +332,12 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/js/chunk-dc91b734.ad1a2f54.js.map"
   },
   {
-    "revision": "56809649a60725af15f2",
-    "url": "/js/chunk-vendors.1f1bb966.js"
+    "revision": "1b0078ba739e5149fe64",
+    "url": "/js/chunk-vendors.30493bc9.js"
   },
   {
-    "revision": "56809649a60725af15f2",
-    "url": "/js/chunk-vendors.1f1bb966.js.map"
+    "revision": "1b0078ba739e5149fe64",
+    "url": "/js/chunk-vendors.30493bc9.js.map"
   },
   {
     "revision": "ce256da40e79ab14e571",
