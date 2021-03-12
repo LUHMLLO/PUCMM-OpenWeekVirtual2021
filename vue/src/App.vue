@@ -5,7 +5,7 @@
     :class="[theme.background.primary, theme.color.primary, sidebarState || settingsState ? '' : 'overflow-y-scroll']"
   >
     <Loading v-if="isPageLoading" />
-    <div v-else>
+    <div>
       <div class="sm:d-none">
         <Navbar :menuItems="computedMenuItems" />
         <Sidebar :menuItems="computedMenuItems" />

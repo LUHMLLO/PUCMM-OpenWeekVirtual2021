@@ -20,9 +20,12 @@ router.beforeEach((to, from, next) => {
   app.loading = true;
   next();
 });
+
 router.afterEach(() => {
   store.dispatch("set_theme");
   app.$nextTick(function() {
-    app.loading = false;
+    setTimeout(function() {
+      app.loading = false;
+    }, 700);
   });
 });
