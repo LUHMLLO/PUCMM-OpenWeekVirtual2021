@@ -7,7 +7,7 @@
         <h6 class="font-md font-bold uppercase mb-16" :class="[theme.color.primary]">{{ item.name }}</h6>
         <div class="d-flex flex-column p-y-8">
           <router-link
-            :to="item.route + child.name.replace(/[, ]+/g, '').toLowerCase()"
+            :to="item.route + child.name.replace(/[, ]+/g, '-').toLowerCase()"
             class="font-bold uppercase p-8"
             v-for="(child, index) in item.children"
             :key="index"

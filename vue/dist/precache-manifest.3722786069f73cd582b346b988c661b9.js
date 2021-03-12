@@ -4,11 +4,11 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/.htaccess"
   },
   {
-    "revision": "155897e5ac6f398ea9f3",
+    "revision": "a0e4f6a5adc68ed97bcc",
     "url": "/css/app.3d0ca1c0.css"
   },
   {
-    "revision": "155897e5ac6f398ea9f3",
+    "revision": "a0e4f6a5adc68ed97bcc",
     "url": "/css/app.3d0ca1c0.css.map"
   },
   {
@@ -332,16 +332,16 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/img/stand.038303ca.jpg"
   },
   {
-    "revision": "e43e8f9c922a0eab23d6a3fd4f864e5d",
+    "revision": "ee62731dc6d2d3ba1d6660296809fd55",
     "url": "/index.html"
   },
   {
-    "revision": "155897e5ac6f398ea9f3",
-    "url": "/js/app.a65979e4.js"
+    "revision": "a0e4f6a5adc68ed97bcc",
+    "url": "/js/app.fe638b86.js"
   },
   {
-    "revision": "155897e5ac6f398ea9f3",
-    "url": "/js/app.a65979e4.js.map"
+    "revision": "a0e4f6a5adc68ed97bcc",
+    "url": "/js/app.fe638b86.js.map"
   },
   {
     "revision": "a842f83467d82ea336bd",
@@ -360,20 +360,20 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/js/chunk-12c5e10e.0e667ac3.js.map"
   },
   {
-    "revision": "256cd0d0d677444a5075",
-    "url": "/js/chunk-2d0d3fba.f5431393.js"
+    "revision": "6e822bdcf1a72bc2b523",
+    "url": "/js/chunk-2d0d3fba.47eae2c1.js"
   },
   {
-    "revision": "256cd0d0d677444a5075",
-    "url": "/js/chunk-2d0d3fba.f5431393.js.map"
+    "revision": "6e822bdcf1a72bc2b523",
+    "url": "/js/chunk-2d0d3fba.47eae2c1.js.map"
   },
   {
-    "revision": "76cc85675b9e446787c1",
-    "url": "/js/chunk-2d208ac4.ff7abf56.js"
+    "revision": "88c9297024f3f3856d80",
+    "url": "/js/chunk-2d208ac4.a1fba136.js"
   },
   {
-    "revision": "76cc85675b9e446787c1",
-    "url": "/js/chunk-2d208ac4.ff7abf56.js.map"
+    "revision": "88c9297024f3f3856d80",
+    "url": "/js/chunk-2d208ac4.a1fba136.js.map"
   },
   {
     "revision": "37a85ae739cf7e3bcc47",
@@ -424,12 +424,12 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/js/exterior.a13e09af.js.map"
   },
   {
-    "revision": "5bf49cf055a21a7dbf16",
-    "url": "/js/facultad.efae5514.js"
+    "revision": "59b9c4523b6a4a692e67",
+    "url": "/js/facultad.ba3d1bee.js"
   },
   {
-    "revision": "5bf49cf055a21a7dbf16",
-    "url": "/js/facultad.efae5514.js.map"
+    "revision": "59b9c4523b6a4a692e67",
+    "url": "/js/facultad.ba3d1bee.js.map"
   },
   {
     "revision": "ef5d12745b62365bca45",
@@ -440,12 +440,12 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/js/home.07a92103.js.map"
   },
   {
-    "revision": "f8b45c9d84453cd860b7",
-    "url": "/js/stand.e3a5a933.js"
+    "revision": "fffa74e02cc5d79fc917",
+    "url": "/js/stand.6ffd2b3a.js"
   },
   {
-    "revision": "f8b45c9d84453cd860b7",
-    "url": "/js/stand.e3a5a933.js.map"
+    "revision": "fffa74e02cc5d79fc917",
+    "url": "/js/stand.6ffd2b3a.js.map"
   },
   {
     "revision": "e3f1f84d23cf0497eeb1b96f70368b5e",
