@@ -22,31 +22,29 @@
           ></iframe>
         </div>
 
-        <div class="vw:w-300 vw:h-52 p-absolute top left vw:mt-57 vw:ml-200">
+        <div class="vw:w-79 vw:h-78 p-absolute bottom left vw:mb-41 vw:ml-255">
           <div class="w-100 h-100 overflow-hidden">
             <img
-              :src="require('@/assets/carreras/' + $route.params.facultad + '/' + $route.params.carrera + '.jpg')"
+              :src="require('@/assets/carreras/' + $route.params.facultad + '/' + $route.params.carrera + '/logo.png')"
               alt="stan"
               class="w-100 h-100"
             />
           </div>
         </div>
 
-        <div class="vw:w-79 vw:h-78 p-absolute bottom left vw:mb-41 vw:ml-255">
+        <div class="vw:w-126 vw:h-230 p-absolute bottom left vw:mb-40 vw:ml-35">
           <div class="w-100 h-100 overflow-hidden">
-            <img src="@/assets/extras/solicitainfo_stand.jpg" alt="stan" class="w-100 h-100" />
+            <img
+              :src="require('@/assets/carreras/' + $route.params.facultad + '/' + $route.params.carrera + '/banner.png')"
+              alt="banner"
+              class="w-100 h-100"
+            />
           </div>
         </div>
 
-        <div class="vw:w-126 vw:h-250 p-absolute bottom left vw:mb-35 vw:ml-35">
-          <div class="w-100 h-100 overflow-hidden vw:pt-15 vw:pb-15 vw:pl-15 vw:pr-15">
-            <img src="@/assets/extras/solicitainfo_stand.jpg" alt="stan" class="w-100 h-100" />
-          </div>
-        </div>
-
-        <div class="vw:w-126 vw:h-250 p-absolute bottom right vw:mb-35 vw:mr-85">
-          <div class="w-100 h-100 overflow-hidden vw:pt-15 vw:pb-15 vw:pl-15 vw:pr-15">
-            <img src="@/assets/extras/solicitainfo_stand.jpg" alt="stan" class="w-100 h-100" />
+        <div class="vw:w-126 vw:h-230 p-absolute bottom right vw:mb-40 vw:mr-85">
+          <div class="w-100 h-100 overflow-hidden">
+            <img src="@/assets/carreras/banner-general.png" alt="banner" class="w-100 h-100" />
           </div>
         </div>
       </div>

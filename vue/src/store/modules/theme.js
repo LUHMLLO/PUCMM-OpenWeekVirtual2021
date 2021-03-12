@@ -11,7 +11,6 @@ const mutations = {
   toggletheme(state) {
     state.theme = !state.theme;
     localStorage.setItem("theme", JSON.stringify(state.theme));
-    console.log(localStorage.getItem("theme"));
   }
 };
 const actions = {
@@ -19,7 +18,6 @@ const actions = {
     return commit("toggletheme");
   },
   async set_theme({ commit }) {
-    console.log("Checking theme value: " + localStorage.getItem("theme"));
     let asyncTheme = JSON.parse(localStorage.getItem("theme"));
     await commit("checkTheme");
     if (!asyncTheme) {

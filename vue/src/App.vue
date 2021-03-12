@@ -42,13 +42,7 @@ export default {
         {
           name: "Programa",
           route: "/programa",
-          children: [
-            { name: "General" }, 
-            { name: "Lunes" }, 
-            { name: "Martes" }, 
-            { name: "Miercoles" }, 
-            { name: "Jueves" }, 
-            { name: "Viernes" }]
+          children: [{ name: "General" }, { name: "Lunes" }, { name: "Martes" }, { name: "Miercoles" }, { name: "Jueves" }, { name: "Viernes" }]
         },
         {
           name: "Tour Virtual",
@@ -61,11 +55,11 @@ export default {
           children: [
             { name: "Ciencias Economicas y Administrativas" },
             { name: "Ciencias Sociales, Humanidades y Artes" },
-            { name: "Ciencias de Ingenierias" },
+            { name: "Ciencias e Ingenierias" },
             { name: "Ciencias de la Salud" },
             { name: "Carreras Tecnicas" },
             { name: "Investigacion" },
-            { name: "Servicios Estudiantiles" },
+            { name: "Servicios Estudiantiles" }
           ]
         },
         {
@@ -78,7 +72,6 @@ export default {
   }
 };
 </script>
-
 
 <style>
 @import url("https://fonts.googleapis.com/css2?family=Open+Sans&display=swap");

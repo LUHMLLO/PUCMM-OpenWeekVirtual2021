@@ -11,7 +11,8 @@ Vue.mixin({
         background: {
           primary: "bg-grey-lighten-4",
           secondary: "bg-white",
-          accent: "bg-blue-darken-4"
+          accent: "bg-blue-darken-4",
+          navbar: "bg-white"
         }
       },
       theme_dark: {
@@ -23,7 +24,8 @@ Vue.mixin({
         background: {
           primary: "bg-dark-powder",
           secondary: "bg-graphite",
-          accent: "bg-blue-darken-3"
+          accent: "bg-blue-darken-3",
+          navbar: "bg-dark-powder"
         }
       }
     };

@@ -8,7 +8,8 @@
           <div class="p-absolute bg-black w-100 h-100 inset opacity-20"></div>
         </div>
 
-        <div v-if="$route.params.city == 'santiago'"
+        <div
+          v-if="$route.params.city == 'santiago'"
           class="bg-blue-darken-4 color-baby-powder depth-1 p-absolute vw:w-300 vw:h-100 top right left vw:mt-40 d-flex ml-auto mr-auto content-center"
         >
           <div class="image-background">
@@ -41,7 +42,7 @@
           </div>
           <div class="color-baby-powder depth-1 p-absolute top inset m-auto vw:h-172 vw:w-110 vw:mt-3 d-flex flex-column justify-center">
             <router-link
-              :to="'/facultad/' + facultad.name.replace(/[, ]+/g, '').toLowerCase()"
+              :to="'/facultad/' + facultad.name.replace(/[, ]+/g, '-').toLowerCase()"
               class="vw:h-50 m-0 vw:font-sm vw:w-110 d-flex uppercase text-center content-center justify-center items-center font-bold"
               :class="facultad.color"
               v-for="(facultad, index) in facultades"
@@ -71,7 +72,7 @@ export default {
           color: "bg-blue"
         },
         {
-          name: "Ciencias de ingenieria",
+          name: "Ciencias e ingenierias",
           color: "bg-blue-darken-4"
         },
         {

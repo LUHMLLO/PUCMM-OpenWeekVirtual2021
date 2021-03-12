@@ -1,27 +1,28 @@
 <template>
-  <div id="navbar" class="navbar z-index-11 depth-6" :class="[theme.background.secondary, theme.color.primary]">
+  <div id="navbar" class="navbar z-index-11 depth-6" :class="[theme.background.navbar, theme.color.primary]">
     <div class="navbar-content container p-y-16">
       <div class="navbar-section">
+        <!--------------------------------------------------------->
         <router-link to="/" class="d-flex">
-          <div class="width-85 m-y-auto ml-0 mr-16">
+          <!--------------------------------------------------------->
+          <div class="width-80 m-y-auto ml-0 mr-16">
             <div class="image-wrapper">
               <img src="@/assets/brand/icon.png" alt="logo" />
             </div>
           </div>
-
+          <!--------------------------------------------------------->
           <div class="m-y-auto" :class="[theme.color.primary]">
             <h4 class="font-xl mt-auto mb-0">PUCMM</h4>
-            <small class="font-sm font-bold mt-0 mb-auto">
-              Pontificia Universidad Catolica
-              <br />
-              Madre y Maestra
-            </small>
+            <small class="font-xs font-bold mt-0 mb-auto d-block">Pontificia Universidad Catolica</small>
+            <small class="font-xs font-bold m-y-0 d-block">Madre y Maestra</small>
           </div>
+          <!--------------------------------------------------------->
         </router-link>
+        <!--------------------------------------------------------->
       </div>
       <div class="navbar-section">
         <!--------------------------------------------------------->
-        <i class="cursor-pointer uil-apps font-xl d-none md:d-block" :class="[theme.color.primary]" @click="toggleSidebar" />
+        <i class="cursor-pointer uil-apps font-xl d-none md:d-block mr-16" :class="[theme.color.primary]" @click="toggleSidebar" />
         <Menu :menu="menuItems" />
         <i class="cursor-pointer font-xl d-block" :class="[theme.color.primary, this.themeState ? 'uil-moon' : 'uil-sun']" @click="toggleTheme" />
         <!--------------------------------------------------------->

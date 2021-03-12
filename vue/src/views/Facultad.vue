@@ -8,21 +8,21 @@
           <div class="p-absolute bg-black w-100 h-100 inset opacity-50"></div>
         </div>
 
-        <div class="vw:w-880 p-absolute inset m-auto d-flex justify-center">
+        <div class="p-absolute inset m-auto d-flex justify-center" :class="rowWidth">
           <div class="row w-100 justify-center m-auto color-baby-powder">
             <!----------------------------------------------------------------->
-            <div class="vw:w-221 vw:h-100 p-16" v-for="(carrera, index) in lista_de_carreras_por_facultad" :key="index">
+            <div class="vw:w-250 vw:h-150" v-for="carrera in lista_de_carreras_por_facultad" :key="carrera.index">
               <router-link
-                :to="'/stand/' + $route.params.facultad + '/' + carrera.replace(/[, ]+/g, '').toLowerCase()"
+                :to="'/stand/' + $route.params.facultad + '/' + carrera.replace(/[, ]+/g, '-').toLowerCase()"
                 class="d-flex justify-center w-100 h-100"
               >
                 <div class="image-wrapper p-absolute inset">
-                  <img src="@/assets/stands/expocibao/modulo.png" alt="modulo" style="transform: scale(1.3)" />
+                  <img src="@/assets/stands/expocibao/modulo.png" alt="modulo" style="transform: scale(1.9)" />
                 </div>
-                <div class="depth-1 vw:w-100 vw:h-25 m-auto">
+                <div class="depth-1 vw:w-90 vw:h-90 m-auto">
                   <div class="image-wrapper h-100">
                     <img
-                      :src="require('@/assets/carreras/' + $route.params.facultad + '/' + carrera.replace(/[, ]+/g, '').toLowerCase() + '.jpg')"
+                      :src="require('@/assets/carreras/' + $route.params.facultad + '/' + carrera.replace(/[, ]+/g, '-').toLowerCase() + '/logo.png')"
                       alt="carrera"
                     />
                   </div>
@@ -44,7 +44,7 @@ export default {
     return {
       Ciencias_de_Ingenieria: [
         "ciencias naturales y exactas",
-        "ecologia y gestion ambiental",///hay que cambiarlo
+        "ecologia y gestion ambiental", ///hay que cambiarlo
         "ingenieria civil",
         "ingenieria electrica",
         "ingenieria en ciencias de la computacion",
@@ -90,16 +90,32 @@ export default {
   computed: {
     lista_de_carreras_por_facultad() {
       switch (this.$route.params.facultad) {
-        case "cienciasdeingenieria":
+        case "ciencias-e-ingenierias":
           return this.Ciencias_de_Ingenieria;
-        case "cienciasdelasalud":
+        case "ciencias-de-la-salud":
           return this.Ciencias_de_la_Salud;
-        case "cienciaseconomicasyadministrativas":
+        case "ciencias-economicas-y-administrativas":
           return this.Ciencias_Economicas_y_Administrativas;
-        case "cienciassocialeshumanidadesyartes":
+        case "ciencias-sociales-humanidades-y-artes":
           return this.Ciencias_Sociales_Humanidades_y_Arte;
-        case "departamentosdeservicios":
+        case "departamentos-de-servicios":
           return this.Departamentos_de_Servicios;
+        default:
+          return "";
+      }
+    },
+    rowWidth() {
+      switch (this.$route.params.facultad) {
+        case "ciencias-e-ingenierias":
+          return "vw:w-880";
+        case "ciencias-de-la-salud":
+          return "vw:w-600";
+        case "ciencias-economicas-y-administrativas":
+          return "vw:w-880";
+        case "ciencias-sociales-humanidades-y-artes":
+          return "vw:w-880";
+        case "departamentos-de-servicios":
+          return "vw:w-880";
         default:
           return "";
       }
