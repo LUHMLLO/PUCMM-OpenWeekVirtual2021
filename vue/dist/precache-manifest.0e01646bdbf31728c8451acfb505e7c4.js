@@ -4,11 +4,11 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/.htaccess"
   },
   {
-    "revision": "2ae2cfc42912979c0883",
+    "revision": "9e0e85f16029c99f6629",
     "url": "/css/app.59d22e07.css"
   },
   {
-    "revision": "2ae2cfc42912979c0883",
+    "revision": "9e0e85f16029c99f6629",
     "url": "/css/app.59d22e07.css.map"
   },
   {
@@ -280,12 +280,20 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/img/monolito.80094f05.png"
   },
   {
+    "revision": "dc2af3191f907b91d9134d571a625c01",
+    "url": "/img/santiago.dc2af319.png"
+  },
+  {
     "revision": "e16d5be458faeb06870f252f33068639",
     "url": "/img/santiago.e16d5be4.png"
   },
   {
     "revision": "111220c490b05067e81141547d9e538a",
     "url": "/img/santodomingo.111220c4.png"
+  },
+  {
+    "revision": "12d480bdee74ac1fb12234233eeb5921",
+    "url": "/img/santodomingo.12d480bd.png"
   },
   {
     "revision": "5159e33602f91f4a5d010237a490fb7f",
@@ -324,16 +332,16 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/img/stand.038303ca.jpg"
   },
   {
-    "revision": "23cbb68c4da592ff7df0fba9e3122c4f",
+    "revision": "1be9817bcd2aa8ee6f9298a0dc30dec1",
     "url": "/index.html"
   },
   {
-    "revision": "2ae2cfc42912979c0883",
-    "url": "/js/app.36462b3f.js"
+    "revision": "9e0e85f16029c99f6629",
+    "url": "/js/app.4f108662.js"
   },
   {
-    "revision": "2ae2cfc42912979c0883",
-    "url": "/js/app.36462b3f.js.map"
+    "revision": "9e0e85f16029c99f6629",
+    "url": "/js/app.4f108662.js.map"
   },
   {
     "revision": "a842f83467d82ea336bd",
@@ -424,12 +432,12 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/js/facultad.efae5514.js.map"
   },
   {
-    "revision": "994f71cad3ba02081cfa",
-    "url": "/js/home.f753a2a3.js"
+    "revision": "a670c70ed8481d9ab839",
+    "url": "/js/home.992b9c4c.js"
   },
   {
-    "revision": "994f71cad3ba02081cfa",
-    "url": "/js/home.f753a2a3.js.map"
+    "revision": "a670c70ed8481d9ab839",
+    "url": "/js/home.992b9c4c.js.map"
   },
   {
     "revision": "f8b45c9d84453cd860b7",

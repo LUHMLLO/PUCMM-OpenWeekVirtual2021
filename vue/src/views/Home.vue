@@ -13,10 +13,14 @@
         <div class="row justify-center flex-grow-1 width-600">
           <!----------------------------------------------------------------->
           <div class="col-6" v-for="(city, index) in cities" :key="index">
-            <router-link :to="'/exterior/' + city.name.replace(/[, ]+/g, '').toLowerCase()" class="d-flex p-16 depth-1-grey-darken-4 w-100 h-100" :class="[theme.background.secondary]">
-              <div class="width-50 heihgt-50 m-y-auto mr-16 ml-0">
-                <div class="image-wrapper">
-                  <img :src="city.icon" alt="icon" />
+            <router-link
+              :to="'/exterior/' + city.name.replace(/[, ]+/g, '').toLowerCase()"
+              class="d-flex p-16 depth-1-grey-darken-4 w-100 h-100"
+              :class="[theme.background.secondary]"
+            >
+              <div class="width-50 heihgt-50 m-y-auto mr-16 ml-0 p-0 overflow-hidden" :class="[theme.background.accent]" style="border-radius: 50%">
+                <div class="image-wrapper h-100 w-100">
+                  <img :src="city.icon" alt="icon" class="h-100 w-100" />
                 </div>
               </div>
 
@@ -37,11 +41,11 @@ export default {
     return {
       cities: [
         {
-          icon: require("@/assets/landing/campus_santiago.png"),
+          icon: require("@/assets/landing/iconos/santiago.png"),
           name: "Santiago"
         },
         {
-          icon: require("@/assets/landing/campus_santodomingo.png"),
+          icon: require("@/assets/landing/iconos/santodomingo.png"),
           name: "Santo Domingo"
         }
       ]
