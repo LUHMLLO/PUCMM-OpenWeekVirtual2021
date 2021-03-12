@@ -11,7 +11,7 @@
         <div class="p-absolute inset m-auto d-flex justify-center" :class="rowWidth">
           <div class="row w-100 justify-center m-auto color-baby-powder">
             <!----------------------------------------------------------------->
-            <div class="vw:w-250 vw:h-150" v-for="carrera in lista_de_carreras_por_facultad" :key="carrera.index">
+            <div class="vw:w-220 vw:h-120" v-for="carrera in lista_de_carreras_por_facultad" :key="carrera.index">
               <router-link
                 :to="'/stand/' + $route.params.facultad + '/' + carrera.replace(/[, ]+/g, '-').toLowerCase()"
                 class="d-flex justify-center w-100 h-100"
@@ -43,8 +43,7 @@ export default {
   data() {
     return {
       Ciencias_de_Ingenieria: [
-        "ciencias naturales y exactas",
-        "ecologia y gestion ambiental", ///hay que cambiarlo
+        "ingenieria ambiental",
         "ingenieria civil",
         "ingenieria electrica",
         "ingenieria en ciencias de la computacion",
@@ -69,11 +68,10 @@ export default {
         "derecho",
         "diseño e interiorismo",
         "educacion",
-        "lengua y literatura aplicada a la educacion",
         "psicologia",
-        "trabajo social y ciencias sociales"
+        "trabajo social"
       ],
-      Departamentos_de_Servicios: [
+      Servicios_Estudiantiles: [
         "ademi",
         "admisiones",
         "arte y cultura",
@@ -84,7 +82,8 @@ export default {
         "orientacion",
         "servicios para la inclusion"
       ],
-      Carras_tecnicas: ["tep"]
+      Carras_tecnicas: ["tep"],
+      Investigaciones: ["investigacion"]
     };
   },
   computed: {
@@ -98,8 +97,8 @@ export default {
           return this.Ciencias_Economicas_y_Administrativas;
         case "ciencias-sociales-humanidades-y-artes":
           return this.Ciencias_Sociales_Humanidades_y_Arte;
-        case "departamentos-de-servicios":
-          return this.Departamentos_de_Servicios;
+        case "servicios-estudiantiles":
+          return this.Servicios_Estudiantiles;
         default:
           return "";
       }
@@ -107,15 +106,15 @@ export default {
     rowWidth() {
       switch (this.$route.params.facultad) {
         case "ciencias-e-ingenierias":
-          return "vw:w-880";
+          return "vw:w-700";
         case "ciencias-de-la-salud":
           return "vw:w-600";
         case "ciencias-economicas-y-administrativas":
-          return "vw:w-880";
+          return "vw:w-700";
         case "ciencias-sociales-humanidades-y-artes":
-          return "vw:w-880";
+          return "vw:w-700";
         case "departamentos-de-servicios":
-          return "vw:w-880";
+          return "vw:w-700";
         default:
           return "";
       }
