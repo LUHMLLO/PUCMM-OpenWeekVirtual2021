@@ -22,8 +22,8 @@
           ></iframe>
         </div>
 
-        <div class="vw:w-79 vw:h-78 p-absolute bottom left vw:mb-42 vw:ml-255">
-          <div class="w-100 h-100 overflow-hidden border-white-8 border-solid border-w-4 round-6">
+        <div class="vw:w-80 vw:h-80 p-absolute bottom left vw:mb-42 vw:ml-255">
+          <div class="w-100 h-100 overflow-hidden border-white-8 border-solid border-w-3 round-6">
             <img
               :src="require('@/assets/carreras/' + $route.params.facultad + '/' + $route.params.carrera + '/logo.png')"
               alt="stan"
@@ -33,7 +33,7 @@
         </div>
 
         <div class="vw:w-126 vw:h-230 p-absolute bottom left vw:mb-40 vw:ml-35">
-          <div class="w-100 h-100 overflow-hidden border-white-8 border-solid border-w-4 round-3 depth-1">
+          <div class="w-100 h-100 overflow-hidden border-white-8 border-solid border-w-2 round-4 depth-1">
             <img
               :src="require('@/assets/carreras/' + $route.params.facultad + '/' + $route.params.carrera + '/banner.png')"
               alt="banner"
@@ -43,7 +43,7 @@
         </div>
 
         <div class="vw:w-126 vw:h-230 p-absolute bottom right vw:mb-40 vw:mr-85">
-          <div class="w-100 h-100 overflow-hidden border-white-8 border-solid border-w-4 round-3 depth-6">
+          <div class="w-100 h-100 overflow-hidden border-white-8 border-solid border-w-2 round-4 depth-1">
             <img src="@/assets/carreras/banner-general.png" alt="banner" class="w-100 h-100" />
           </div>
         </div>
