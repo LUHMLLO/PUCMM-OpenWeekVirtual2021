@@ -6,7 +6,10 @@ Vue.mixin({
         color: {
           primary: "color-dark-powder",
           secondary: "color-grey-darken-3",
-          accent: "color-blue-darken-4"
+          accent: "color-blue-darken-4",
+          svg: {
+            landing: "landing-icon-color"
+          }
         },
         background: {
           primary: "bg-grey-lighten-4",
@@ -19,7 +22,10 @@ Vue.mixin({
         color: {
           primary: "color-baby-powder",
           secondary: "color-grey-darken-3",
-          accent: "color-blue-darken-3"
+          accent: "color-blue-darken-3",
+          svg: {
+            landing: "landing-icon-color"
+          }
         },
         background: {
           primary: "bg-dark-powder",

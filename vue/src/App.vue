@@ -95,4 +95,7 @@ img {
   pointer-events: none !important;
   user-select: none !important;
 }
+.landing-icon-color {
+  fill: white !important;
+}
 </style>

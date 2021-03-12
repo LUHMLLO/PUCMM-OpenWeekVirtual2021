@@ -18,9 +18,9 @@
               class="d-flex p-16 depth-1-grey-darken-4 w-100 h-100"
               :class="[theme.background.secondary]"
             >
-              <div class="width-50 heihgt-50 m-y-auto mr-16 ml-0 p-0 overflow-hidden" :class="[theme.background.accent]" style="border-radius: 50%">
+              <div class="width-50 heihgt-50 m-y-auto mr-16 ml-0 p-0 overflow-hidden round-6 p-4" :class="[theme.background.accent]">
                 <div class="image-wrapper h-100 w-100">
-                  <img :src="city.icon" alt="icon" class="h-100 w-100" />
+                  <component :is="city.icon" />
                 </div>
               </div>
 
@@ -36,16 +36,18 @@
 </template>
 
 <script>
+import santiagoSVG from "@/components/santiago-svg";
+import santodomingoSVG from "@/components/santodomingo-svg";
 export default {
   data() {
     return {
       cities: [
         {
-          icon: require("@/assets/landing/iconos/santiago.png"),
+          icon: santiagoSVG,
           name: "Santiago"
         },
         {
-          icon: require("@/assets/landing/iconos/santodomingo.png"),
+          icon: santodomingoSVG,
           name: "Santo Domingo"
         }
       ]

@@ -4,12 +4,20 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/.htaccess"
   },
   {
-    "revision": "5be59f162ea00e1236e0",
-    "url": "/css/app.59d22e07.css"
+    "revision": "155897e5ac6f398ea9f3",
+    "url": "/css/app.3d0ca1c0.css"
   },
   {
-    "revision": "5be59f162ea00e1236e0",
-    "url": "/css/app.59d22e07.css.map"
+    "revision": "155897e5ac6f398ea9f3",
+    "url": "/css/app.3d0ca1c0.css.map"
+  },
+  {
+    "revision": "ef5d12745b62365bca45",
+    "url": "/css/home.393da3c5.css"
+  },
+  {
+    "revision": "ef5d12745b62365bca45",
+    "url": "/css/home.393da3c5.css.map"
   },
   {
     "revision": "78494794ad33ec7f902fd08505230cb5",
@@ -280,20 +288,12 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/img/monolito.80094f05.png"
   },
   {
-    "revision": "dc2af3191f907b91d9134d571a625c01",
-    "url": "/img/santiago.dc2af319.png"
-  },
-  {
     "revision": "e16d5be458faeb06870f252f33068639",
     "url": "/img/santiago.e16d5be4.png"
   },
   {
     "revision": "111220c490b05067e81141547d9e538a",
     "url": "/img/santodomingo.111220c4.png"
-  },
-  {
-    "revision": "12d480bdee74ac1fb12234233eeb5921",
-    "url": "/img/santodomingo.12d480bd.png"
   },
   {
     "revision": "5159e33602f91f4a5d010237a490fb7f",
@@ -332,16 +332,16 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/img/stand.038303ca.jpg"
   },
   {
-    "revision": "bcde0afee5da019ef23da4c47f69c647",
+    "revision": "e43e8f9c922a0eab23d6a3fd4f864e5d",
     "url": "/index.html"
   },
   {
-    "revision": "5be59f162ea00e1236e0",
-    "url": "/js/app.c14d5d1d.js"
+    "revision": "155897e5ac6f398ea9f3",
+    "url": "/js/app.a65979e4.js"
   },
   {
-    "revision": "5be59f162ea00e1236e0",
-    "url": "/js/app.c14d5d1d.js.map"
+    "revision": "155897e5ac6f398ea9f3",
+    "url": "/js/app.a65979e4.js.map"
   },
   {
     "revision": "a842f83467d82ea336bd",
@@ -432,12 +432,12 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/js/facultad.efae5514.js.map"
   },
   {
-    "revision": "a670c70ed8481d9ab839",
-    "url": "/js/home.992b9c4c.js"
+    "revision": "ef5d12745b62365bca45",
+    "url": "/js/home.07a92103.js"
   },
   {
-    "revision": "a670c70ed8481d9ab839",
-    "url": "/js/home.992b9c4c.js.map"
+    "revision": "ef5d12745b62365bca45",
+    "url": "/js/home.07a92103.js.map"
   },
   {
     "revision": "f8b45c9d84453cd860b7",
