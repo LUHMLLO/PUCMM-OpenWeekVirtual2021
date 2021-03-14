@@ -1,0 +1,158 @@
+<template>
+  <div id="facultad">
+    <!----------------------------------------------------------------->
+    <div class="w-100 p-relative overflow-hidden">
+      <div class="vw:w-1000 vw:h-420 overflow-hidden p-relative">
+        <div class="image-background h-100">
+          <img src="@/assets/rooms/facultad-1.jpg" alt="bg" />
+          <div class="p-absolute bg-black w-100 h-100 inset opacity-50"></div>
+        </div>
+
+        <div class="p-absolute inset m-auto d-flex justify-center" :class="rowWidth">
+          <div class="row w-100 justify-center m-auto color-baby-powder">
+            <!----------------------------------------------------------------->
+            <div class="vw:w-220 vw:h-120" v-for="carrera in lista_de_carreras_por_facultad" :key="carrera.index">
+              <router-link
+                :to="'/stand/' + $route.params.facultad + '/' + carrera.replace(/[, ]+/g, '-').toLowerCase()"
+                class="w-100 h-100 p-absolute inset"
+              >
+                <!----------------------------------------------------------------->
+                <div class="image-wrapper p-absolute inset overflow-hidden">
+                  <img src="@/assets/stands/expocibao/modulo.png" alt="modulo" style="transform: scale(1.9)" />
+                </div>
+                <!----------------------------------------------------------------->
+
+                <div
+                  class="depth-1 vw:w-20 vw:h-20 p-absolute bottom left vw:mb-24 vw:ml-70 overflow-hidden border-white-8 border-solid border-w-1 round-3 depth-1"
+                >
+                  <div class="image-wrapper h-100">
+                    <img
+                      :src="require('@/assets/carreras/' + $route.params.facultad + '/' + carrera.replace(/[, ]+/g, '-').toLowerCase() + '/logo.png')"
+                      alt="carrera"
+                    />
+                  </div>
+                </div>
+                <!----------------------------------------------------------------->
+
+                <div
+                  class="depth-1 vw:w-30 vw:h-50 p-absolute bottom left vw:mb-16 vw:ml-27 overflow-hidden border-white-8 border-solid border-w-1 round-3 depth-1"
+                >
+                  <div class="image-wrapper h-100">
+                    <img
+                      :src="
+                        require('@/assets/carreras/' + $route.params.facultad + '/' + carrera.replace(/[, ]+/g, '-').toLowerCase() + '/banner.png')
+                      "
+                      alt="carrera"
+                    />
+                  </div>
+                </div>
+                <!----------------------------------------------------------------->
+
+                <div
+                  class="depth-1 vw:w-30 vw:h-50 p-absolute bottom right vw:mb-16 vw:mr-6 overflow-hidden border-white-8 border-solid border-w-1 round-3 depth-1"
+                >
+                  <div class="image-wrapper h-100">
+                    <img :src="require('@/assets/carreras/banner-general.png')" alt="carrera" />
+                  </div>
+                </div>
+
+                <!----------------------------------------------------------------->
+              </router-link>
+            </div>
+            <!----------------------------------------------------------------->
+          </div>
+        </div>
+      </div>
+    </div>
+    <!----------------------------------------------------------------->
+  </div>
+</template>
+
+<script>
+export default {
+  data() {
+    return {
+      Ciencias_de_Ingenieria: [
+        "ingenieria ambiental",
+        "ingenieria civil",
+        "ingenieria electrica",
+        "ingenieria en ciencias de la computacion",
+        "ingenieria industrial y de sistemas",
+        "ingenieria mecanica",
+        "ingenieria mecatronica",
+        "ingenieria telematica"
+      ],
+      Ciencias_de_la_Salud: ["estomatologia", "medicina", "nutricion y dietetica", "terapia fisica"],
+      Ciencias_económicas_y_Administrativas: [
+        "administracion hotelera",
+        "direccion empresarial",
+        "economia",
+        "gestion financiera y auditoria",
+        "hospitalidad y turismo",
+        "marketing"
+      ],
+      Ciencias_Sociales_Humanidades_y_Arte: [
+        "arquitectura",
+        "comunicacion audio visual y artes cinematograficas",
+        "comunicacion corporativa",
+        "derecho",
+        "diseño e interiorismo",
+        "educacion",
+        "psicologia",
+        "trabajo social"
+      ],
+      Servicios_Estudiantiles: [
+        "ademi",
+        "admisiones",
+        "arte y cultura",
+        "fondesa",
+        "fundapec",
+        "Investigaciónes",
+        "movilidad estudiantil",
+        "orientacion",
+        "servicios para la inclusion"
+      ],
+      Carras_técnicas: ["tep"],
+      Investigación: ["investigación"]
+    };
+  },
+  computed: {
+    lista_de_carreras_por_facultad() {
+      switch (this.$route.params.facultad) {
+        case "ciencias-e-ingenierías":
+          return this.Ciencias_de_Ingenieria;
+        case "ciencias-de-la-salud":
+          return this.Ciencias_de_la_Salud;
+        case "ciencias-económicas-y-administrativas":
+          return this.Ciencias_económicas_y_Administrativas;
+        case "ciencias-sociales-humanidades-y-artes":
+          return this.Ciencias_Sociales_Humanidades_y_Arte;
+        case "servicios-estudiantiles":
+          return this.Servicios_Estudiantiles;
+        case "carreras-técnicas":
+          return this.Carras_técnicas;
+        case "investigación":
+          return this.Investigación;
+        default:
+          return "";
+      }
+    },
+    rowWidth() {
+      switch (this.$route.params.facultad) {
+        case "ciencias-e-ingenierías":
+          return "vw:w-700";
+        case "ciencias-de-la-salud":
+          return "vw:w-600";
+        case "ciencias-económicas-y-administrativas":
+          return "vw:w-700";
+        case "ciencias-sociales-humanidades-y-artes":
+          return "vw:w-700";
+        case "departamentos-de-servicios":
+          return "vw:w-700";
+        default:
+          return "";
+      }
+    }
+  }
+};
+</script>
