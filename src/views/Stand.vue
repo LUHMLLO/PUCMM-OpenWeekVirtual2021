@@ -42,7 +42,7 @@
 
         <div class="vw:w-126 vw:h-230 p-absolute bottom right vw:mb-40 vw:mr-85">
           <div class="w-100 h-100 overflow-hidden border-white-8 border-solid border-w-2 round-4 depth-1">
-            <img src="@/assets/carreras/banner-general.png" alt="banner" class="w-100 h-100" />
+            <img src="@/assets/carreras/banner-general.jpg" alt="banner" class="w-100 h-100" />
           </div>
         </div>
       </div>
