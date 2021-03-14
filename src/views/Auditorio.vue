@@ -10,7 +10,7 @@
 
         <div class="vw:w-50 vw:h-50 p-absolute vw:ml-65 vw:mb-110 bottom d-flex justify-center">
           <div class="image-wrapper">
-            <img src="../assets/brand/icon.png" alt="">
+            <img src="../assets/brand/icon.png" alt="" />
           </div>
         </div>
 

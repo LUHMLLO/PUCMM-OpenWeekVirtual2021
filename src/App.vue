@@ -6,7 +6,7 @@
   >
     <Loading v-if="isPageLoading" />
     <div>
-      <div class="sm:d-none">
+      <div class="xs:d-none">
         <Navbar :menuItems="computedMenuItems" />
         <Sidebar :menuItems="computedMenuItems" />
         <Settings />

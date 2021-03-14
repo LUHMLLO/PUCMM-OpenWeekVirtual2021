@@ -1,10 +1,6 @@
 <template>
   <div id="navbar" class="navbar z-index-11 depth-6" :class="[theme.background.navbar, theme.color.primary]">
     <!--------------------------------------------------------->
-    <div class="top bottom m-y-auto pl-50 p-absolute d-flex justify-center content-center items-center z-index-11" v-if="this.$route.name != 'Home'">
-      <i class="cursor-pointer font-xl d-block uil-arrow-left m-y-auto" :class="[theme.color.primary]" @click.prevent="goBack" />
-    </div>
-    <!--------------------------------------------------------->
     <div class="navbar-content container p-y-16">
       <div class="navbar-section">
         <!--------------------------------------------------------->
@@ -28,13 +24,10 @@
       <div class="navbar-section">
         <!--------------------------------------------------------->
         <Menu :menu="menuItems" />
-        <i class="cursor-pointer uil-apps font-xl d-none md:d-block" :class="[theme.color.primary]" @click="toggleSidebar" />
+        <i class="cursor-pointer uil-apps font-xl d-none md:d-block pr-16" :class="[theme.color.primary]" @click="toggleSidebar" />
+        <i class="cursor-pointer font-xl d-block" :class="[theme.color.primary, this.themeState ? 'uil-moon' : 'uil-sun']" @click="toggleTheme" />
         <!--------------------------------------------------------->
       </div>
-    </div>
-    <!--------------------------------------------------------->
-    <div class="right top bottom m-y-auto pr-50 p-absolute d-flex justify-center content-center items-center z-index-11">
-      <i class="cursor-pointer font-xl d-block" :class="[theme.color.primary, this.themeState ? 'uil-moon' : 'uil-sun']" @click="toggleTheme" />
     </div>
     <!--------------------------------------------------------->
   </div>
