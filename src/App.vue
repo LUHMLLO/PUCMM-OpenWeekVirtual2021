@@ -2,14 +2,13 @@
   <div
     id="app"
     class="font-sans w-100 vh:h-1000 overflow-hidden"
-    :class="[theme.background.primary, theme.color.primary, sidebarState || settingsState ? '' : 'overflow-y-scroll']"
+    :class="[theme.background.primary, theme.color.primary, sidebarState ? '' : 'overflow-y-scroll']"
   >
     <Loading v-if="isPageLoading" />
     <div>
       <div class="xs:d-none">
         <Navbar :menuItems="computedMenuItems" />
         <Sidebar :menuItems="computedMenuItems" />
-        <Settings />
         <router-view />
         <Footer />
       </div>
@@ -24,7 +23,6 @@ export default {
     Loading: () => import("@/components/Loading"),
     Navbar: () => import("@/components/Navbar"),
     Sidebar: () => import("@/components/Sidebar"),
-    Settings: () => import("@/components/Settings"),
     Footer: () => import("@/components/Footer"),
     MovilAlert: () => import("@/components/MovilAlert")
   },
