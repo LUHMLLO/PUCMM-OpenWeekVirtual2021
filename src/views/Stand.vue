@@ -23,7 +23,7 @@
         <div class="vw:w-80 vw:h-80 p-absolute bottom left vw:mb-42 vw:ml-255">
           <div class="w-100 h-100 overflow-hidden border-white-8 border-solid border-w-3 round-6">
             <img
-              :src="require('@/assets/carreras/' + $route.params.facultad + '/' + $route.params.carrera + '/logo.png')"
+              :src="require('@/assets/carreras/' + $route.params.facultad + '/' + $route.params.carrera + '/logo.jpg')"
               alt="stan"
               class="w-100 h-100"
             />
@@ -33,7 +33,7 @@
         <div class="vw:w-126 vw:h-230 p-absolute bottom left vw:mb-40 vw:ml-35">
           <div class="w-100 h-100 overflow-hidden border-white-8 border-solid border-w-2 round-4 depth-1">
             <img
-              :src="require('@/assets/carreras/' + $route.params.facultad + '/' + $route.params.carrera + '/banner.png')"
+              :src="require('@/assets/carreras/' + $route.params.facultad + '/' + $route.params.carrera + '/banner.jpg')"
               alt="banner"
               class="w-100 h-100"
             />

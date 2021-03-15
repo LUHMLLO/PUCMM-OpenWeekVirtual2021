@@ -27,7 +27,7 @@
                 >
                   <div class="image-wrapper h-100">
                     <img
-                      :src="require('@/assets/carreras/' + $route.params.facultad + '/' + carrera.replace(/[, ]+/g, '-').toLowerCase() + '/logo.png')"
+                      :src="require('@/assets/carreras/' + $route.params.facultad + '/' + carrera.replace(/[, ]+/g, '-').toLowerCase() + '/logo.jpg')"
                       alt="carrera"
                     />
                   </div>
@@ -40,7 +40,7 @@
                   <div class="image-wrapper h-100">
                     <img
                       :src="
-                        require('@/assets/carreras/' + $route.params.facultad + '/' + carrera.replace(/[, ]+/g, '-').toLowerCase() + '/banner.png')
+                        require('@/assets/carreras/' + $route.params.facultad + '/' + carrera.replace(/[, ]+/g, '-').toLowerCase() + '/banner.jpg')
                       "
                       alt="carrera"
                     />
