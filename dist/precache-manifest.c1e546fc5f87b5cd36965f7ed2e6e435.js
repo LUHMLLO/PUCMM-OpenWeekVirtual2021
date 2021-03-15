@@ -4,11 +4,11 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/.htaccess"
   },
   {
-    "revision": "32b683828e75c251cf6c",
+    "revision": "d1138fdf1563fbc29ab9",
     "url": "/css/app.d2f410f0.css"
   },
   {
-    "revision": "32b683828e75c251cf6c",
+    "revision": "d1138fdf1563fbc29ab9",
     "url": "/css/app.d2f410f0.css.map"
   },
   {
@@ -20,12 +20,12 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/css/home.393da3c5.css.map"
   },
   {
-    "revision": "e8d04efcd36d5d77732e",
-    "url": "/css/stand.41dac456.css"
+    "revision": "8bf9cfce1858b2a17a5b",
+    "url": "/css/stand.8e82fb06.css"
   },
   {
-    "revision": "e8d04efcd36d5d77732e",
-    "url": "/css/stand.41dac456.css.map"
+    "revision": "8bf9cfce1858b2a17a5b",
+    "url": "/css/stand.8e82fb06.css.map"
   },
   {
     "revision": "78494794ad33ec7f902fd08505230cb5",
@@ -34,10 +34,6 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
   {
     "revision": "b1618d3b69ff9149523c15207fbbf8d2",
     "url": "/img/OpenWeekBannerPrincipal.b1618d3b.png"
-  },
-  {
-    "revision": "1b5cd04c5feb8206b954f0031cab631f",
-    "url": "/img/Stand 1.1b5cd04c.png"
   },
   {
     "revision": "6619d5b5323c2f6643974f64186c2999",
@@ -160,6 +156,10 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/img/banner.f4717b07.jpg"
   },
   {
+    "revision": "bd4c66f0cb803edc109ab2e159f2470c",
+    "url": "/img/color.bd4c66f0.svg"
+  },
+  {
     "revision": "7e3c9b8d96e8f762d92fb5c278124e3d",
     "url": "/img/facultad-1.7e3c9b8d.jpg"
   },
@@ -170,6 +170,10 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
   {
     "revision": "78494794ad33ec7f902fd08505230cb5",
     "url": "/img/icon.78494794.png"
+  },
+  {
+    "revision": "d9b3b2e3351aa6460b9bfe18a89ef5be",
+    "url": "/img/light.d9b3b2e3.png"
   },
   {
     "revision": "067eff8a271e19c2c9edca703f61360d",
@@ -300,20 +304,24 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/img/santodomingo.111220c4.png"
   },
   {
+    "revision": "5159e33602f91f4a5d010237a490fb7f",
+    "url": "/img/shadow.5159e336.png"
+  },
+  {
     "revision": "038303cae9fc55ee4a7f5195fe1e1788",
     "url": "/img/stand.038303ca.jpg"
   },
   {
-    "revision": "471b7e102638e7f03bd7cc99caa14fa7",
+    "revision": "45defa9a9b59aa4ee6b68fe4cce44dfb",
     "url": "/index.html"
   },
   {
-    "revision": "32b683828e75c251cf6c",
-    "url": "/js/app.7c6709f9.js"
+    "revision": "d1138fdf1563fbc29ab9",
+    "url": "/js/app.37726594.js"
   },
   {
-    "revision": "32b683828e75c251cf6c",
-    "url": "/js/app.7c6709f9.js.map"
+    "revision": "d1138fdf1563fbc29ab9",
+    "url": "/js/app.37726594.js.map"
   },
   {
     "revision": "553fd1c531f6f429d08c",
@@ -404,12 +412,12 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/js/home.ab404d10.js.map"
   },
   {
-    "revision": "e8d04efcd36d5d77732e",
-    "url": "/js/stand.8456e89b.js"
+    "revision": "8bf9cfce1858b2a17a5b",
+    "url": "/js/stand.3e0166ca.js"
   },
   {
-    "revision": "e8d04efcd36d5d77732e",
-    "url": "/js/stand.8456e89b.js.map"
+    "revision": "8bf9cfce1858b2a17a5b",
+    "url": "/js/stand.3e0166ca.js.map"
   },
   {
     "revision": "e3f1f84d23cf0497eeb1b96f70368b5e",

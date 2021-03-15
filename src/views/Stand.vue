@@ -5,8 +5,10 @@
       <div class="vw:w-1000 vw:h-420 overflow-hidden p-relative">
         <div class="image-background">
           <img src="@/assets/stands/expocibao/stand.jpg" alt="bg" />
-          <img src="@/assets/stands/expocibao/furniture.png" alt="bg" />
-          <img src="@/assets/stands/expocibao/Stand 1.png" alt="bg" class="huerotate" />
+          <img src="@/assets/stands/expocibao/furniture.png" alt="bg" class="" />
+          <div id="ColorHueDiv" class="color-mask bg-amber-darken-1" />
+          <img src="@/assets/stands/expocibao/light.png" alt="bg" class="saturate opacity-20" />
+          <img src="@/assets/stands/expocibao/shadow.png" alt="bg" class="contrast opacity-20" />
         </div>
 
         <div class="vw:w-190 vw:h-110 p-absolute top left vw:mt-180 vw:ml-450 d-flex justify-center bg-black depth-1">
@@ -66,5 +68,22 @@
 }
 .huerotate {
   filter: hue-rotate(340deg);
+}
+
+#ColorHueDiv {
+  mask: url(#standcolorMask);
+  -webkit-mask-image: url("../assets/stands/expocibao/color.svg");
+  mask-image: url("../assets/stands/expocibao/color.svg");
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  width: 100% !important;
+  height: 134% !important;
+  margin: auto !important;
+  overflow: hidden;
+  object-fit: cover !important;
+  filter: blur(6rem);
 }
 </style>
