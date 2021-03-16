@@ -12,6 +12,29 @@
     <link type="text/css" rel="stylesheet" href="https://unicons.iconscout.com/release/v3.0.6/css/line.css" />
   </head>
   <body>
+    <!--------------------------------------------------------->
+    <div id="navbar" class="navbar z-index-11 depth-6 bg-white color-dark-powder" :class="[theme.background.navbar, theme.color.primary]">
+      <div class="navbar-content container p-y-16">
+        <div class="navbar-section">
+          <a href="/" class="d-flex">
+            <!--------------------------------------------------------->
+            <div class="width-80 m-y-auto ml-0 mr-16">
+              <div class="image-wrapper">
+                <img src="http://openweek.pucmm.edu.do/platform/img/icon.78494794.png" alt="logo" />
+              </div>
+            </div>
+            <!--------------------------------------------------------->
+            <div class="m-y-auto text-left" :class="[theme.color.primary]">
+              <h4 class="font-xl mt-auto mb-0 font-helvetic font-bold">PUCMM</h4>
+              <small class="font-xs font-bold mt-0 mb-auto d-block font-helvetic font-bold">Pontificia Universidad Catolica</small>
+              <small class="font-xs font-bold m-y-0 d-block font-helvetic font-bold">Madre y Maestra</small>
+            </div>
+            <!--------------------------------------------------------->
+          </a>
+        </div>
+        <div class="navbar-section"></div>
+      </div>
+    </div>
     <!----------------------------------------------------------------->
     <header class="header height-350 overflow-hidden">
       <div class="image-wrapper h-100">
@@ -33,16 +56,16 @@
       <div class="container d-flex justify-center">
         <ul class="m-auto text-center d-inline-flex justify-center m-0" id="countdown1">
           <li class="p-16 mb-0 m-auto d-inline-flex flex-column justify-center content-center">
-            <h1 class="d-block uppercase font-bold font-4xl mb-0 color-blue-darken-4 mt-0  days">00</h1>
+            <h1 class="d-block uppercase font-bold font-4xl mb-0 color-blue-darken-4 mt-0 days">00</h1>
             <span class="d-block uppercase font-bold font-sm timeRefDays">dias</span>
           </li>
           <li class="p-16 mb-0 m-auto d-inline-flex flex-column justify-center content-center">
             <h2 class="d-block uppercase font-bold font-3xl mb-0 color-blue-darken-4 mt-0 hours">00</h2>
-            <span class="d-block uppercase font-bold font-sm  timeRefHours">horas</span>
+            <span class="d-block uppercase font-bold font-sm timeRefHours">horas</span>
           </li>
           <li class="p-16 mb-0 m-auto d-inline-flex flex-column justify-center content-center">
             <h3 class="d-block uppercase font-bold font-2xl mb-0 color-blue-darken-4 mt-0 minutes">00</h3>
-            <span class="d-block uppercase font-bold font-sm  timeRefMinutes">minutos</span>
+            <span class="d-block uppercase font-bold font-sm timeRefMinutes">minutos</span>
           </li>
           <li class="p-16 mb-0 m-auto d-inline-flex flex-column justify-center content-center">
             <h4 class="d-block uppercase font-bold font-xl mb-0 color-blue-darken-4 mt-0 seconds">00</h4>
