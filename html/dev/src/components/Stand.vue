@@ -1,0 +1,147 @@
+<template>
+  <div id="stand" v-if="Stand_Carrera">
+    <!----------------------------------------------------------------->
+    <div class="w-100 p-relative overflow-hidden">
+      <div class="vw:w-1000 vw:h-420 overflow-hidden p-relative">
+        <div class="image-background">
+          <img src="@/assets/stands/expocibao/stand.jpg" alt="bg" />
+          <img src="@/assets/stands/expocibao/furniture.png" alt="bg" class="" />
+          <div id="ColorHueDiv" class="color-mask bg-amber-darken-1" />
+          <img src="@/assets/stands/expocibao/light.png" alt="bg" class="saturate opacity-20" />
+          <img src="@/assets/stands/expocibao/shadow.png" alt="bg" class="contrast opacity-20" />
+        </div>
+
+        <div class="vw:w-190 vw:h-110 p-absolute top left vw:mt-180 vw:ml-450 d-flex justify-center bg-black depth-1">
+          <iframe
+            width="100%"
+            height="100%"
+            src="https://www.youtube-nocookie.com/embed/myz-UNx8Jlc?controls=0"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+          ></iframe>
+        </div>
+
+        <div class="vw:w-600 vw:h-50 p-absolute top left vw:mt-59 vw:ml-50 d-flex justify-center">
+          <h1 class="m-auto vw:font-2xl uppercase color-baby-powder">{{carrera.replace(/[- ]+/g, " ").toLowerCase()}}</h1>
+        </div>
+
+        <div class="vw:w-80 vw:h-80 p-absolute bottom left vw:mb-42 vw:ml-255">
+          <div class="w-100 h-100 overflow-hidden border-white-8 border-solid border-w-3 round-6">
+            <img :src="require('@/assets/carreras/' + facultad + '/' + carrera + '/logo.jpg')" alt="stan" class="w-100 h-100" />
+          </div>
+        </div>
+
+        <div class="vw:w-126 vw:h-230 p-absolute bottom left vw:mb-40 vw:ml-35">
+          <div class="w-100 h-100 overflow-hidden border-white-8 border-solid border-w-2 round-4 depth-1">
+            <img :src="require('@/assets/carreras/' + facultad + '/' + carrera + '/banner.jpg')" alt="banner" class="w-100 h-100" />
+          </div>
+        </div>
+
+        <div class="vw:w-126 vw:h-230 p-absolute bottom right vw:mb-40 vw:mr-85">
+          <div class="w-100 h-100 overflow-hidden border-white-8 border-solid border-w-2 round-4 depth-1">
+            <img src="@/assets/carreras/banner-general.jpg" alt="banner" class="w-100 h-100" />
+          </div>
+        </div>
+
+        <div class="vw:w-20 vw:h-20 d-flex justify-center p-absolute top left vw:mt-5 vw:ml-5">
+          <i class="cursor-pointer uil-multiply mt-0 mr-0 mb-0 ml-auto font-xl" @click="closeStand()"/>
+        </div>
+
+      </div>
+    </div>
+    <!----------------------------------------------------------------->
+  </div>
+</template>
+
+<script>
+export default {
+  props: {
+    Stand_Facultad: {
+      type: String,
+      default: ""
+    },
+    Stand_Carrera: {
+      type: String,
+      default: ""
+    }
+  },
+  data(){
+    return{
+      toggle: false,
+    }
+  },
+  computed:{
+    facultad(){
+      return this.Stand_Facultad
+    },
+    carrera(){
+      return this.Stand_Carrera
+    }
+  },
+  methods:{
+    closeStand: function(){
+      this.Stand_Carrera = ""
+    }
+  }
+};
+
+/*
+export default {
+  data() {
+    return {
+      standbyslug: ""
+    };
+  },
+  mounted() {
+    this.$axios
+      .get("http://openweek.pucmm.edu.do/api/wp-json/wp/v2/stands?slug=nutricion-y-dietetica")
+      .then(stand => {
+        this.standbyslug = stand.data[0];
+        console.log(this.stand);
+      })
+      .catch(console.log);
+  },
+  computed: {
+    stand() {
+      return this.standbyslug;
+    }
+  }
+};
+*/
+</script>
+
+<style scoped>
+.saturate {
+  filter: saturate(3);
+}
+.grayscale {
+  filter: grayscale(100%);
+}
+.contrast {
+  filter: contrast(80%);
+}
+.brightness {
+  filter: brightness(0.25);
+}
+.huerotate {
+  filter: hue-rotate(340deg);
+}
+
+#ColorHueDiv {
+  mask: url(#standcolorMask);
+  -webkit-mask-image: url("../assets/stands/expocibao/color.svg");
+  mask-image: url("../assets/stands/expocibao/color.svg");
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  width: 100% !important;
+  height: 134% !important;
+  margin: auto !important;
+  overflow: hidden;
+  object-fit: cover !important;
+  filter: blur(6rem);
+}
+</style>
