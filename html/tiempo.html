@@ -12,20 +12,47 @@
     <link type="text/css" rel="stylesheet" href="https://unicons.iconscout.com/release/v3.0.6/css/line.css" />
   </head>
   <body>
-    <img src="http://openweek.pucmm.edu.do/platform/img/OpenWeekBannerPrincipal.b1618d3b.png" alt="banner" class="responsive" />
-    <h1>Open Week PUCMM 2021</h1>
-    <h2>Tiempo para iniciar el evento</h2>
+    <!----------------------------------------------------------------->
+    <header class="header height-350 overflow-hidden">
+      <div class="image-wrapper h-100">
+        <img src="http://openweek.pucmm.edu.do/platform/img/OpenWeekBannerPrincipal.b1618d3b.png" alt="banner" />
+      </div>
+    </header>
+    <!----------------------------------------------------------------->
+    <section class="pt-50">
+      <div class="container d-flex flex-column pb-50">
+        <h1 class="font-4xl uppercase text-center mt-0 font-bold color-blue-darken-4 mb-16" :class="[theme.color.accent]">Open Week PUCMM 2021</h1>
+        <h4 class="font-xl uppercase text-center mt-0 font-bold color-dark-powder m-y-0" :class="[theme.color.primary]">
+          Tiempo para iniciar el evento
+        </h4>
+      </div>
+    </section>
+    <!----------------------------------------------------------------->
 
-    <div class="countdown" id="countdown1">
-      <span class="timeel days">00</span>
-      <span class="timeel timeRefDays">días</span>
-      <span class="timeel hours">00</span>
-      <span class="timeel timeRefHours">horas</span>
-      <span class="timeel minutes">00</span>
-      <span class="timeel timeRefMinutes">minutos</span>
-      <span class="timeel seconds">00</span>
-      <span class="timeel timeRefSeconds">segundos</span>
-    </div>
+    <section>
+      <div class="container d-flex justify-center">
+        <ul class="m-auto text-center d-inline-flex justify-center debug" id="countdown1">
+          <li class="p-16 m-auto d-inline-flex justify-center content-center">
+            <span class="timeel days">00</span>
+            <span class="timeel timeRefDays">d</span>
+          </li>
+          <li class="p-16 m-auto d-inline-flex justify-center content-center">
+            <span class="timeel hours">00</span>
+            <span class="timeel timeRefHours">h</span>
+          </li>
+          <li class="p-16 m-auto d-inline-flex justify-center content-center">
+            <span class="timeel minutes">00</span>
+            <span class="timeel timeRefMinutes">min</span>
+          </li>
+          <li class="p-16 m-auto d-inline-flex justify-center content-center">
+            <span class="timeel seconds">00</span>
+            <span class="timeel timeRefSeconds">sec</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!----------------------------------------------------------------->
   </body>
 </html>
 
@@ -83,40 +110,5 @@
   small,
   button {
     font-family: "Open Sans", sans-serif !important;
-  }
-  h1 {
-    text-align: center;
-    font-size: 3rem;
-    line-height: calc(1.25 * 2rem);
-    color: #0d47a1;
-  }
-
-  h2 {
-    text-align: center;
-    line-height: calc(1.25 * 2rem);
-  }
-  .responsive {
-    width: 100%;
-    height: auto;
-  }
-  .countdown {
-    text-align: center;
-    margin-bottom: 20px;
-  }
-  .countdown .timeel {
-    display: inline-block;
-    padding: 10px;
-    background: #0d47a1;
-    margin: 0;
-    color: white;
-    min-width: 2.6rem;
-    margin-left: 20px;
-    border-radius: 10px 0 0 10px;
-  }
-  .countdown span[class*="timeRef"] {
-    border-radius: 0 10px 10px 0;
-    margin-left: 0;
-    background: #e8c152;
-    color: black;
   }
 </style>
