@@ -4,27 +4,27 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/.htaccess"
   },
   {
-    "revision": "8e6253592f641b9fdff4",
+    "revision": "e2f2355dbb0399b39660",
     "url": "/platform/css/app.d2f410f0.css"
   },
   {
-    "revision": "8e6253592f641b9fdff4",
+    "revision": "e2f2355dbb0399b39660",
     "url": "/platform/css/app.d2f410f0.css.map"
   },
   {
-    "revision": "132dcf31dfec48f0eae2",
+    "revision": "9a0f1b3b1270cc835ee3",
     "url": "/platform/css/home.393da3c5.css"
   },
   {
-    "revision": "132dcf31dfec48f0eae2",
+    "revision": "9a0f1b3b1270cc835ee3",
     "url": "/platform/css/home.393da3c5.css.map"
   },
   {
-    "revision": "5074f3bb503a41120e1c",
+    "revision": "581fd79cad94fb6c41e8",
     "url": "/platform/css/stand.9266ad1f.css"
   },
   {
-    "revision": "5074f3bb503a41120e1c",
+    "revision": "581fd79cad94fb6c41e8",
     "url": "/platform/css/stand.9266ad1f.css.map"
   },
   {
@@ -312,72 +312,72 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/img/stand.038303ca.jpg"
   },
   {
-    "revision": "30bd97d152907ec8cb2154e568c313f6",
+    "revision": "89f9e5b56e3b6f71173fc7cd881f3fe1",
     "url": "/platform/index.html"
   },
   {
-    "revision": "8e6253592f641b9fdff4",
-    "url": "/platform/js/app.047e185f.js"
+    "revision": "e2f2355dbb0399b39660",
+    "url": "/platform/js/app.679b748d.js"
   },
   {
-    "revision": "8e6253592f641b9fdff4",
-    "url": "/platform/js/app.047e185f.js.map"
+    "revision": "e2f2355dbb0399b39660",
+    "url": "/platform/js/app.679b748d.js.map"
   },
   {
-    "revision": "510acd9adfacb7d51a98",
-    "url": "/platform/js/auditorio.95bfe2f3.js"
+    "revision": "9e7bcecceee2eee6dcbc",
+    "url": "/platform/js/auditorio.7af863b5.js"
   },
   {
-    "revision": "510acd9adfacb7d51a98",
-    "url": "/platform/js/auditorio.95bfe2f3.js.map"
+    "revision": "9e7bcecceee2eee6dcbc",
+    "url": "/platform/js/auditorio.7af863b5.js.map"
   },
   {
-    "revision": "137857b8c644dc5652f4",
-    "url": "/platform/js/chunk-2d0d3fba.2e960c9d.js"
+    "revision": "16220be8db48d2f09664",
+    "url": "/platform/js/chunk-2d0d3fba.ed839d1b.js"
   },
   {
-    "revision": "137857b8c644dc5652f4",
-    "url": "/platform/js/chunk-2d0d3fba.2e960c9d.js.map"
+    "revision": "16220be8db48d2f09664",
+    "url": "/platform/js/chunk-2d0d3fba.ed839d1b.js.map"
   },
   {
-    "revision": "01c7ca8b23f4e346d65d",
-    "url": "/platform/js/chunk-2d208ac4.47598482.js"
+    "revision": "6e61d8d165e1375785ef",
+    "url": "/platform/js/chunk-2d208ac4.d3c7e37f.js"
   },
   {
-    "revision": "01c7ca8b23f4e346d65d",
-    "url": "/platform/js/chunk-2d208ac4.47598482.js.map"
+    "revision": "6e61d8d165e1375785ef",
+    "url": "/platform/js/chunk-2d208ac4.d3c7e37f.js.map"
   },
   {
-    "revision": "d55180ee1d767e49ed3e",
-    "url": "/platform/js/chunk-2d237ca6.8c7175ad.js"
+    "revision": "54408dc3804c5c087540",
+    "url": "/platform/js/chunk-2d237ca6.894f0484.js"
   },
   {
-    "revision": "d55180ee1d767e49ed3e",
-    "url": "/platform/js/chunk-2d237ca6.8c7175ad.js.map"
+    "revision": "54408dc3804c5c087540",
+    "url": "/platform/js/chunk-2d237ca6.894f0484.js.map"
   },
   {
-    "revision": "43e295e598802bd885f1",
-    "url": "/platform/js/chunk-5482363b.c0416273.js"
+    "revision": "e8ebf47617fe5b30a4a8",
+    "url": "/platform/js/chunk-5482363b.88daad12.js"
   },
   {
-    "revision": "43e295e598802bd885f1",
-    "url": "/platform/js/chunk-5482363b.c0416273.js.map"
+    "revision": "e8ebf47617fe5b30a4a8",
+    "url": "/platform/js/chunk-5482363b.88daad12.js.map"
   },
   {
-    "revision": "e26b436b86aae6227374",
-    "url": "/platform/js/chunk-8c2c699c.3ec1e49e.js"
+    "revision": "ee1fe3dc2f9fd75c360f",
+    "url": "/platform/js/chunk-8c2c699c.c1cf7822.js"
   },
   {
-    "revision": "e26b436b86aae6227374",
-    "url": "/platform/js/chunk-8c2c699c.3ec1e49e.js.map"
+    "revision": "ee1fe3dc2f9fd75c360f",
+    "url": "/platform/js/chunk-8c2c699c.c1cf7822.js.map"
   },
   {
-    "revision": "aa7ba640249160b303f3",
-    "url": "/platform/js/chunk-dc91b734.78a86457.js"
+    "revision": "db02c012558a782b21c6",
+    "url": "/platform/js/chunk-dc91b734.7cdc11d4.js"
   },
   {
-    "revision": "aa7ba640249160b303f3",
-    "url": "/platform/js/chunk-dc91b734.78a86457.js.map"
+    "revision": "db02c012558a782b21c6",
+    "url": "/platform/js/chunk-dc91b734.7cdc11d4.js.map"
   },
   {
     "revision": "84a4b129038a80baf577",
@@ -388,36 +388,36 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/js/chunk-vendors.d91ed4a7.js.map"
   },
   {
-    "revision": "cafb69aa5b704fba46a2",
-    "url": "/platform/js/exterior.d22001ce.js"
+    "revision": "a05e92ece55a4bb83bd2",
+    "url": "/platform/js/exterior.ff92d500.js"
   },
   {
-    "revision": "cafb69aa5b704fba46a2",
-    "url": "/platform/js/exterior.d22001ce.js.map"
+    "revision": "a05e92ece55a4bb83bd2",
+    "url": "/platform/js/exterior.ff92d500.js.map"
   },
   {
-    "revision": "31f7c6bba5325e04e6b0",
-    "url": "/platform/js/facultad.576e8553.js"
+    "revision": "caeb80f84530d13cf677",
+    "url": "/platform/js/facultad.c0d476d5.js"
   },
   {
-    "revision": "31f7c6bba5325e04e6b0",
-    "url": "/platform/js/facultad.576e8553.js.map"
+    "revision": "caeb80f84530d13cf677",
+    "url": "/platform/js/facultad.c0d476d5.js.map"
   },
   {
-    "revision": "132dcf31dfec48f0eae2",
-    "url": "/platform/js/home.9b8767d8.js"
+    "revision": "9a0f1b3b1270cc835ee3",
+    "url": "/platform/js/home.9f587213.js"
   },
   {
-    "revision": "132dcf31dfec48f0eae2",
-    "url": "/platform/js/home.9b8767d8.js.map"
+    "revision": "9a0f1b3b1270cc835ee3",
+    "url": "/platform/js/home.9f587213.js.map"
   },
   {
-    "revision": "5074f3bb503a41120e1c",
-    "url": "/platform/js/stand.064fbd2e.js"
+    "revision": "581fd79cad94fb6c41e8",
+    "url": "/platform/js/stand.13132d35.js"
   },
   {
-    "revision": "5074f3bb503a41120e1c",
-    "url": "/platform/js/stand.064fbd2e.js.map"
+    "revision": "581fd79cad94fb6c41e8",
+    "url": "/platform/js/stand.13132d35.js.map"
   },
   {
     "revision": "e3f1f84d23cf0497eeb1b96f70368b5e",
