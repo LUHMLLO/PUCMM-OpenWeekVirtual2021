@@ -1,3 +1,5 @@
+
+const path = require("path");
 module.exports = {
   pwa: {
     workboxOptions: {
@@ -24,5 +26,12 @@ module.exports = {
     }
   },
 
-  publicPath: process.env.NODE_ENV === "production" ? "/platform" : "/"
+  publicPath: process.env.NODE_ENV === "production" ? "/platform" : "/",
+
+
+  outputDir: path.resolve(__dirname, "../app/"),
+  chainWebpack: config => {
+    config.resolve.alias
+      .set("@api", path.resolve(__dirname, "./src/api"));
+  },
 };
