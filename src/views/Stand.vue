@@ -53,6 +53,30 @@
   </div>
 </template>
 
+<script>
+export default {
+  data() {
+    return {
+      standbyslug: ""
+    };
+  },
+  mounted() {
+    this.$axios
+      .get("http://openweek.pucmm.edu.do/api/wp-json/wp/v2/stands?slug=nutricion-y-dietetica")
+      .then(stand => {
+        this.standbyslug = stand.data[0];
+        console.log(this.stand);
+      })
+      .catch(console.log);
+  },
+  computed: {
+    stand() {
+      return this.standbyslug;
+    }
+  }
+};
+</script>
+
 <style scoped>
 .saturate {
   filter: saturate(3);
