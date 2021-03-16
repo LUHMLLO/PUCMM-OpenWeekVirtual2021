@@ -22,5 +22,6 @@ module.exports = {
       appleMobileWebAppStatusBarStyle: "#000000",
       appleMobileWebAppCapable: "yes"
     }
-  }
+  },
+  publicPath: process.env.NODE_ENV === "production" ? "." : "/"
 };
