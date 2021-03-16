@@ -29,7 +29,7 @@ module.exports = {
   publicPath: process.env.NODE_ENV === "production" ? "/platform" : "/",
 
 
-  outputDir: path.resolve(__dirname, "../app/"),
+  outputDir: path.resolve(__dirname, "../platform/"),
   chainWebpack: config => {
     config.resolve.alias
       .set("@api", path.resolve(__dirname, "./src/api"));
