@@ -1,90 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <link rel="shortcut icon" href="./platform/icon.png" />
+    <title>OPEN WEEK VIRTUAL 2021</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/mindesignsystem@0.0.84/css/stable-1.0.0/main.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/mindesignsystem@0.0.84/css/theme/main.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/mindesignsystem@0.0.84/css/viewport/main.css" />
+    <link type="text/css" rel="stylesheet" href="https://unicons.iconscout.com/release/v3.0.6/css/line.css" />
+  </head>
+  <body>
+    <img src="http://openweek.pucmm.edu.do/platform/img/OpenWeekBannerPrincipal.b1618d3b.png" alt="banner" class="responsive" />
+    <h1>Open Week PUCMM 2021</h1>
+    <h2>Tiempo para iniciar el evento</h2>
+
+    <div class="countdown" id="countdown1">
+      <span class="timeel days">00</span>
+      <span class="timeel timeRefDays">días</span>
+      <span class="timeel hours">00</span>
+      <span class="timeel timeRefHours">horas</span>
+      <span class="timeel minutes">00</span>
+      <span class="timeel timeRefMinutes">minutos</span>
+      <span class="timeel seconds">00</span>
+      <span class="timeel timeRefSeconds">segundos</span>
+    </div>
+  </body>
+</html>
+
+<script>
+  /*
+   * Basic Count Down to Date and Time
+   * Author: @guwii / guwii.com
+   * https://guwii.com/bytes/easy-countdown-to-date-with-javascript-jquery/
+   */
+  window.onload = function () {
+    // Month Day, Year Hour:Minute:Second, id-of-element-container
+    countDownToTime("Mar 22, 2021 00:00:00", "countdown1"); // ****** Change this line!
+  };
+  function countDownToTime(countTo, id) {
+    countTo = new Date(countTo).getTime();
+    var now = new Date(),
+      countTo = new Date(countTo),
+      timeDifference = countTo - now;
+
+    var secondsInADay = 60 * 60 * 1000 * 24,
+      secondsInAHour = 60 * 60 * 1000;
+
+    days = Math.floor((timeDifference / secondsInADay) * 1);
+    hours = Math.floor(((timeDifference % secondsInADay) / secondsInAHour) * 1);
+    mins = Math.floor((((timeDifference % secondsInADay) % secondsInAHour) / (60 * 1000)) * 1);
+    secs = Math.floor(((((timeDifference % secondsInADay) % secondsInAHour) % (60 * 1000)) / 1000) * 1);
+
+    var idEl = document.getElementById(id);
+    idEl.getElementsByClassName("days")[0].innerHTML = days;
+    idEl.getElementsByClassName("hours")[0].innerHTML = hours;
+    idEl.getElementsByClassName("minutes")[0].innerHTML = mins;
+    idEl.getElementsByClassName("seconds")[0].innerHTML = secs;
+
+    clearTimeout(countDownToTime.interval);
+    countDownToTime.interval = setTimeout(function () {
+      countDownToTime(countTo, id);
+    }, 1000);
+  }
+</script>
+
 <style>
-    h1{
+  @import url("https://fonts.googleapis.com/css2?family=Open+Sans&display=swap");
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  p,
+  span,
+  ul,
+  li,
+  ol,
+  a,
+  small,
+  button {
+    font-family: "Open Sans", sans-serif !important;
+  }
+  h1 {
     text-align: center;
     font-size: 3rem;
     line-height: calc(1.25 * 2rem);
     color: #0d47a1;
-    }
+  }
 
-    h2{
-        text-align: center;
-        line-height: calc(1.25 * 2rem);
-    }
-    .responsive {
-  width: 100%;
-  height: auto;
-}
-.countdown {
-  text-align: center;
-  margin-bottom: 20px;
-}
-.countdown .timeel {
-  display: inline-block;
-  padding: 10px;
-  background: #0d47a1;
-  margin: 0;
-  color: white;
-  min-width: 2.6rem;
-  margin-left: 20px;
-  border-radius: 10px 0 0 10px;
-}
-.countdown span[class*="timeRef"] {
-  border-radius: 0 10px 10px 0;
-  margin-left: 0;
-  background: #e8c152;
-  color: black;
-}
+  h2 {
+    text-align: center;
+    line-height: calc(1.25 * 2rem);
+  }
+  .responsive {
+    width: 100%;
+    height: auto;
+  }
+  .countdown {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  .countdown .timeel {
+    display: inline-block;
+    padding: 10px;
+    background: #0d47a1;
+    margin: 0;
+    color: white;
+    min-width: 2.6rem;
+    margin-left: 20px;
+    border-radius: 10px 0 0 10px;
+  }
+  .countdown span[class*="timeRef"] {
+    border-radius: 0 10px 10px 0;
+    margin-left: 0;
+    background: #e8c152;
+    color: black;
+  }
 </style>
-
-
-<img src="http://openweek.pucmm.edu.do/platform/img/OpenWeekBannerPrincipal.b1618d3b.png" alt="banner" class="responsive">
-<h1>Open Week PUCMM 2021</h1>
-<h2>Tiempo para iniciar el evento</h2>
-
-<div class="countdown" id="countdown1">
-    <span class="timeel days">00</span>
-    <span class="timeel timeRefDays">días</span>
-    <span class="timeel hours">00</span>
-    <span class="timeel timeRefHours">horas</span>
-    <span class="timeel minutes">00</span>
-    <span class="timeel timeRefMinutes">minutos</span>
-    <span class="timeel seconds">00</span>
-    <span class="timeel timeRefSeconds">segundos</span>
-  </div>
-
-
-<script>
-/*
- * Basic Count Down to Date and Time
- * Author: @guwii / guwii.com
- * https://guwii.com/bytes/easy-countdown-to-date-with-javascript-jquery/
-*/
-window.onload = function() {
-  // Month Day, Year Hour:Minute:Second, id-of-element-container
-  countDownToTime("Mar 22, 2021 00:00:00", 'countdown1'); // ****** Change this line!
-}
-function countDownToTime(countTo, id) {
-  countTo = new Date(countTo).getTime();
-  var now = new Date(),
-      countTo = new Date(countTo),
-      timeDifference = (countTo - now);
-      
-  var secondsInADay = 60 * 60 * 1000 * 24,
-      secondsInAHour = 60 * 60 * 1000;
-
-  days = Math.floor(timeDifference / (secondsInADay) * 1);
-  hours = Math.floor((timeDifference % (secondsInADay)) / (secondsInAHour) * 1);
-  mins = Math.floor(((timeDifference % (secondsInADay)) % (secondsInAHour)) / (60 * 1000) * 1);
-  secs = Math.floor((((timeDifference % (secondsInADay)) % (secondsInAHour)) % (60 * 1000)) / 1000 * 1);
-
-  var idEl = document.getElementById(id);
-  idEl.getElementsByClassName('days')[0].innerHTML = days;
-  idEl.getElementsByClassName('hours')[0].innerHTML = hours;
-  idEl.getElementsByClassName('minutes')[0].innerHTML = mins;
-  idEl.getElementsByClassName('seconds')[0].innerHTML = secs;
-
-  clearTimeout(countDownToTime.interval);
-  countDownToTime.interval = setTimeout(function(){ countDownToTime(countTo, id); },1000);
-}
-
-</script>
