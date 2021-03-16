@@ -4,11 +4,11 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/.htaccess"
   },
   {
-    "revision": "c8e9638c3d1242af5a16",
+    "revision": "b9f0a4a409e6a2bb1f2d",
     "url": "/platform/css/app.d2f410f0.css"
   },
   {
-    "revision": "c8e9638c3d1242af5a16",
+    "revision": "b9f0a4a409e6a2bb1f2d",
     "url": "/platform/css/app.d2f410f0.css.map"
   },
   {
@@ -20,12 +20,12 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/css/home.393da3c5.css.map"
   },
   {
-    "revision": "f56976e95fec4c640df9",
-    "url": "/platform/css/stand.9bb796a7.css"
+    "revision": "322f08c452a69b48d723",
+    "url": "/platform/css/stand.072fa967.css"
   },
   {
-    "revision": "f56976e95fec4c640df9",
-    "url": "/platform/css/stand.9bb796a7.css.map"
+    "revision": "322f08c452a69b48d723",
+    "url": "/platform/css/stand.072fa967.css.map"
   },
   {
     "revision": "78494794ad33ec7f902fd08505230cb5",
@@ -312,16 +312,16 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/img/stand.038303ca.jpg"
   },
   {
-    "revision": "c011f460df80f92e03d7572501135f7c",
+    "revision": "1705260b79f661f93c40ae36da991380",
     "url": "/platform/index.html"
   },
   {
-    "revision": "c8e9638c3d1242af5a16",
-    "url": "/platform/js/app.2efd777b.js"
+    "revision": "b9f0a4a409e6a2bb1f2d",
+    "url": "/platform/js/app.b9ba6b09.js"
   },
   {
-    "revision": "c8e9638c3d1242af5a16",
-    "url": "/platform/js/app.2efd777b.js.map"
+    "revision": "b9f0a4a409e6a2bb1f2d",
+    "url": "/platform/js/app.b9ba6b09.js.map"
   },
   {
     "revision": "9e95df4301f97f9d3b6f",
@@ -412,12 +412,12 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/js/home.fd7591e2.js.map"
   },
   {
-    "revision": "f56976e95fec4c640df9",
-    "url": "/platform/js/stand.380d8a2e.js"
+    "revision": "322f08c452a69b48d723",
+    "url": "/platform/js/stand.17d6a26a.js"
   },
   {
-    "revision": "f56976e95fec4c640df9",
-    "url": "/platform/js/stand.380d8a2e.js.map"
+    "revision": "322f08c452a69b48d723",
+    "url": "/platform/js/stand.17d6a26a.js.map"
   },
   {
     "revision": "e3f1f84d23cf0497eeb1b96f70368b5e",

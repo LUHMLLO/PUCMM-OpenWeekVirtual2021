@@ -23,7 +23,7 @@
         </div>
 
         <div class="vw:w-600 vw:h-50 p-absolute top left vw:mt-59 vw:ml-50 d-flex justify-center">
-          <h1 class="m-auto vw:font-2xl uppercase">{{ $route.params.carrera.replace(/[- ]+/g, " ").toLowerCase() }}</h1>
+          <h1 class="m-auto vw:font-2xl uppercase color-baby-powder">{{ $route.params.carrera.replace(/[- ]+/g, " ").toLowerCase() }}</h1>
         </div>
 
         <div class="vw:w-80 vw:h-80 p-absolute bottom left vw:mb-42 vw:ml-255">
