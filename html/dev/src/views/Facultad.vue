@@ -68,7 +68,11 @@
           </div>
         </div>
 
-        <Stand :Stand_Facultad="this.$route.params.facultad" :Stand_Carrera="selected_stand"/>
+        <Stand v-if="selected_stand" :Stand_Facultad="this.$route.params.facultad" :Stand_Carrera="selected_stand" />
+
+        <div class="vw:w-20 vw:h-20 d-flex justify-center p-absolute top left vw:mt-5 vw:ml-5" v-if="selected_stand">
+          <i class="cursor-pointer uil-multiply mt-0 mr-0 mb-0 ml-auto font-xl" @click="selected_stand = false" />
+        </div>
       </div>
     </div>
     <!----------------------------------------------------------------->
@@ -166,9 +170,9 @@ export default {
     }
   },
   methods: {
-    setStand: function (stand) {
-      console.log(stand)
-      this.selected_stand = stand.replace(/[, ]+/g, '-').toLowerCase()
+    setStand: function(stand) {
+      console.log(stand);
+      this.selected_stand = stand.replace(/[, ]+/g, "-").toLowerCase();
     }
   }
 };

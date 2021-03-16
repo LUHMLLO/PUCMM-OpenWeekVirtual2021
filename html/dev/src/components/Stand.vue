@@ -1,5 +1,5 @@
 <template>
-  <div id="stand" v-if="Stand_Carrera">
+  <div id="stand">
     <!----------------------------------------------------------------->
     <div class="w-100 p-relative overflow-hidden">
       <div class="vw:w-1000 vw:h-420 overflow-hidden p-relative">
@@ -23,7 +23,7 @@
         </div>
 
         <div class="vw:w-600 vw:h-50 p-absolute top left vw:mt-59 vw:ml-50 d-flex justify-center">
-          <h1 class="m-auto vw:font-2xl uppercase color-baby-powder">{{carrera.replace(/[- ]+/g, " ").toLowerCase()}}</h1>
+          <h1 class="m-auto vw:font-2xl uppercase color-baby-powder">{{ carrera.replace(/[- ]+/g, " ").toLowerCase() }}</h1>
         </div>
 
         <div class="vw:w-80 vw:h-80 p-absolute bottom left vw:mb-42 vw:ml-255">
@@ -43,11 +43,6 @@
             <img src="@/assets/carreras/banner-general.jpg" alt="banner" class="w-100 h-100" />
           </div>
         </div>
-
-        <div class="vw:w-20 vw:h-20 d-flex justify-center p-absolute top left vw:mt-5 vw:ml-5">
-          <i class="cursor-pointer uil-multiply mt-0 mr-0 mb-0 ml-auto font-xl" @click="closeStand()"/>
-        </div>
-
       </div>
     </div>
     <!----------------------------------------------------------------->
@@ -66,22 +61,17 @@ export default {
       default: ""
     }
   },
-  data(){
-    return{
-      toggle: false,
-    }
+  data() {
+    return {
+      toggle: false
+    };
   },
-  computed:{
-    facultad(){
-      return this.Stand_Facultad
+  computed: {
+    facultad() {
+      return this.Stand_Facultad;
     },
-    carrera(){
-      return this.Stand_Carrera
-    }
-  },
-  methods:{
-    closeStand: function(){
-      this.Stand_Carrera = ""
+    carrera() {
+      return this.Stand_Carrera;
     }
   }
 };

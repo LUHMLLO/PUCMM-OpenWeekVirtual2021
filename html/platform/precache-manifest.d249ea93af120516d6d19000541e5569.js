@@ -4,20 +4,20 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/.htaccess"
   },
   {
-    "revision": "5860b3388811ff0924c5",
+    "revision": "66f78804999c2e10f389",
     "url": "/platform/css/app.d2f410f0.css"
   },
   {
-    "revision": "5860b3388811ff0924c5",
+    "revision": "66f78804999c2e10f389",
     "url": "/platform/css/app.d2f410f0.css.map"
   },
   {
-    "revision": "40bdab8c8ec648f4b1cf",
-    "url": "/platform/css/chunk-fadc60d6.d5e27fec.css"
+    "revision": "558b18d8c765c89ebd7f",
+    "url": "/platform/css/chunk-2786b042.17c47b51.css"
   },
   {
-    "revision": "40bdab8c8ec648f4b1cf",
-    "url": "/platform/css/chunk-fadc60d6.d5e27fec.css.map"
+    "revision": "558b18d8c765c89ebd7f",
+    "url": "/platform/css/chunk-2786b042.17c47b51.css.map"
   },
   {
     "revision": "8bdd7ef767dee48ad102",
@@ -320,16 +320,16 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/img/stand.038303ca.jpg"
   },
   {
-    "revision": "771faf57a211cc82bf643f06d055ea89",
+    "revision": "d60fd0bf531e49ece2beda3eac15e6b5",
     "url": "/platform/index.html"
   },
   {
-    "revision": "5860b3388811ff0924c5",
-    "url": "/platform/js/app.b466cc05.js"
+    "revision": "66f78804999c2e10f389",
+    "url": "/platform/js/app.f16fd17e.js"
   },
   {
-    "revision": "5860b3388811ff0924c5",
-    "url": "/platform/js/app.b466cc05.js.map"
+    "revision": "66f78804999c2e10f389",
+    "url": "/platform/js/app.f16fd17e.js.map"
   },
   {
     "revision": "9e95df4301f97f9d3b6f",
@@ -338,6 +338,14 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
   {
     "revision": "9e95df4301f97f9d3b6f",
     "url": "/platform/js/auditorio.f99e690d.js.map"
+  },
+  {
+    "revision": "558b18d8c765c89ebd7f",
+    "url": "/platform/js/chunk-2786b042.1f0fc313.js"
+  },
+  {
+    "revision": "558b18d8c765c89ebd7f",
+    "url": "/platform/js/chunk-2786b042.1f0fc313.js.map"
   },
   {
     "revision": "316f34d96a83ae2bb841",
@@ -388,14 +396,6 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/js/chunk-dc91b734.b10d2c1e.js.map"
   },
   {
-    "revision": "40bdab8c8ec648f4b1cf",
-    "url": "/platform/js/chunk-fadc60d6.1048f3c8.js"
-  },
-  {
-    "revision": "40bdab8c8ec648f4b1cf",
-    "url": "/platform/js/chunk-fadc60d6.1048f3c8.js.map"
-  },
-  {
     "revision": "84a4b129038a80baf577",
     "url": "/platform/js/chunk-vendors.d91ed4a7.js"
   },
@@ -412,12 +412,12 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/js/exterior.15d46255.js.map"
   },
   {
-    "revision": "e1fa953464b0f0c01bf2",
-    "url": "/platform/js/facultad.7d5c206e.js"
+    "revision": "240ff0117f330260fc04",
+    "url": "/platform/js/facultad.5ae37cef.js"
   },
   {
-    "revision": "e1fa953464b0f0c01bf2",
-    "url": "/platform/js/facultad.7d5c206e.js.map"
+    "revision": "240ff0117f330260fc04",
+    "url": "/platform/js/facultad.5ae37cef.js.map"
   },
   {
     "revision": "8bdd7ef767dee48ad102",
