@@ -4,7 +4,7 @@
     <div class="w-100 p-relative overflow-hidden">
       <div class="vw:w-1000 vw:h-420 overflow-hidden p-relative">
         <div class="image-background h-100">
-          <img :src="require('@/assets/rooms/' + $route.params.city + '.png')" alt="bg" />
+          <img :src="require('@/assets/rooms/' + $route.params.city + '.jpg')" alt="bg" />
           <div class="p-absolute bg-black w-100 h-100 inset opacity-20"></div>
         </div>
 

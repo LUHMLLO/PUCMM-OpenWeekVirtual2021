@@ -14,7 +14,7 @@
           <!--------------------------------------------------------->
           <div class="m-y-auto" :class="[theme.color.primary]">
             <h3 class="font-2xl mt-auto mb-0 font-helvetic font-bold">PUCMM</h3>
-            <small class="font-xs font-bold mt-0 mb-auto d-block font-helvetic font-bold">Pontificia Universidad Catolica</small>
+            <small class="font-xs font-bold mt-0 mb-auto d-block font-helvetic font-bold">Pontificia Universidad Católica</small>
             <small class="font-xs font-bold m-y-0 d-block font-helvetic font-bold">Madre y Maestra</small>
           </div>
           <!--------------------------------------------------------->
