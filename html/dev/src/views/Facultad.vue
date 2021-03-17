@@ -93,31 +93,31 @@ export default {
       selected_stand: "",
       closable: false,
       Ciencias_de_Ingenieria: [
-        "ingenieria ambiental",
-        "ingenieria civil",
-        "ingenieria en ciencias de la computacion",
-        "ingenieria industrial y de sistemas",
-        "ingenieria mecanica y electrica",
-        "ingenieria mecatronica",
-        "ingenieria telematica"
+        "ingeniería ambiental",
+        "ingeniería civil",
+        "ingeniería en ciencias de la computacion",
+        "ingeniería industrial y de sistemas",
+        "ingeniería mecánica y eléctrica",
+        "ingeniería mecatrónica",
+        "ingeniería telemática"
       ],
-      Ciencias_de_la_Salud: ["estomatologia", "medicina", "nutricion y dietetica", "terapia fisica"],
+      Ciencias_de_la_Salud: ["estomatología", "medicina", "nutrición y dietética", "terapia física"],
       Ciencias_económicas_y_Administrativas: [
-        "administracion hotelera",
-        "direccion empresarial",
-        "economia",
-        "gestion financiera y auditoria",
+        "administración hotelera",
+        "dirección empresarial",
+        "economía",
+        "gestión financiera y auditoría",
         "hospitalidad y turismo",
         "marketing"
       ],
       Ciencias_Sociales_Humanidades_y_Arte: [
         "arquitectura",
-        "comunicacion audio visual y artes cinematograficas",
-        "comunicacion corporativa",
+        "comunicación audiovisual y artes cinematográficas",
+        "comunicación corporativa",
         "derecho",
         "diseño e interiorismo",
-        "educacion",
-        "psicologia",
+        "educación",
+        "psicología",
         "trabajo social"
       ],
       Servicios_Estudiantiles: [
