@@ -4,11 +4,11 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/.htaccess"
   },
   {
-    "revision": "3ef3d3a955d70fe8ae4a",
+    "revision": "3b9bb0e40b5b5d7001ba",
     "url": "/platform/css/app.d2f410f0.css"
   },
   {
-    "revision": "3ef3d3a955d70fe8ae4a",
+    "revision": "3b9bb0e40b5b5d7001ba",
     "url": "/platform/css/app.d2f410f0.css.map"
   },
   {
@@ -320,16 +320,16 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/img/stand.038303ca.jpg"
   },
   {
-    "revision": "c1a3097fbb89b7400e4a5383ea4ebcb7",
+    "revision": "a31be14232deecca0b198ce29db58df4",
     "url": "/platform/index.html"
   },
   {
-    "revision": "3ef3d3a955d70fe8ae4a",
-    "url": "/platform/js/app.a0f55849.js"
+    "revision": "3b9bb0e40b5b5d7001ba",
+    "url": "/platform/js/app.366ab956.js"
   },
   {
-    "revision": "3ef3d3a955d70fe8ae4a",
-    "url": "/platform/js/app.a0f55849.js.map"
+    "revision": "3b9bb0e40b5b5d7001ba",
+    "url": "/platform/js/app.366ab956.js.map"
   },
   {
     "revision": "9e95df4301f97f9d3b6f",
@@ -412,12 +412,12 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/js/exterior.dab07881.js.map"
   },
   {
-    "revision": "c813af9641f5b73cffa4",
-    "url": "/platform/js/facultad.25b51025.js"
+    "revision": "8e4e642676b7c72750ca",
+    "url": "/platform/js/facultad.16d538b5.js"
   },
   {
-    "revision": "c813af9641f5b73cffa4",
-    "url": "/platform/js/facultad.25b51025.js.map"
+    "revision": "8e4e642676b7c72750ca",
+    "url": "/platform/js/facultad.16d538b5.js.map"
   },
   {
     "revision": "8bdd7ef767dee48ad102",

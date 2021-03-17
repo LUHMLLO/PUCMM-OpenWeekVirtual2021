@@ -24,6 +24,10 @@
                   </div>
                   <!----------------------------------------------------------------->
 
+                  <div class="vw:w-200 overflow-hidden vw:h-12 p-absolute top left vw:mt-36 vw:ml-0 d-flex justify-center">
+                    <h1 class="m-auto vw:font-xs uppercase color-baby-powder">{{ carrera.replace(/[- ]+/g, " ").toLowerCase() }}</h1>
+                  </div>
+
                   <div
                     class="cursor-pointer depth-1 vw:w-20 vw:h-20 p-absolute bottom left vw:mb-24 vw:ml-70 overflow-hidden border-white-8 border-solid border-w-1 round-3 depth-1"
                   >
