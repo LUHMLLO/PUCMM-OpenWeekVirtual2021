@@ -95,10 +95,9 @@ export default {
       Ciencias_de_Ingenieria: [
         "ingenieria ambiental",
         "ingenieria civil",
-        "ingenieria electrica",
         "ingenieria en ciencias de la computacion",
         "ingenieria industrial y de sistemas",
-        "ingenieria mecanica",
+        "ingenieria mecanica y electrica",
         "ingenieria mecatronica",
         "ingenieria telematica"
       ],

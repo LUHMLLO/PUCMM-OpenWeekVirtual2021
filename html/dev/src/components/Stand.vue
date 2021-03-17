@@ -32,12 +32,12 @@
           </div>
         </div>
 
-        <div class="vw:w-190 p-absolute bottom left vw:mb-80 vw:ml-450 d-flex justify-center">
-          <a href="https://www.facebook.com/pucmm/" class="uil-facebook font-xl icon color-baby-powder m-x-4 p-0" />
-          <a href="https://www.facebook.com/pucmm/" class="uil-instagram-alt font-xl icon color-baby-powder m-x-4 p-0" />
-          <a href="https://www.facebook.com/pucmm/" class="uil-twitter font-xl icon color-baby-powder m-x-4 p-0" />
-          <a href="https://www.facebook.com/pucmm/" class="uil-youtube font-xl icon color-baby-powder m-x-4 p-0" />
-          <a href="https://www.facebook.com/pucmm/" class="uil-linkedin font-xl icon color-baby-powder m-x-4 p-0" />
+        <div class="vw:w-190 p-absolute bottom left vw:mb-105 vw:ml-450 d-flex justify-center">
+          <a href="https://www.facebook.com/pucmm/" class="uil-facebook vw:font-xl icon color-baby-powder m-x-4 p-0" />
+          <a href="https://www.facebook.com/pucmm/" class="uil-instagram-alt vw:font-xl icon color-baby-powder m-x-4 p-0" />
+          <a href="https://www.facebook.com/pucmm/" class="uil-twitter vw:font-xl icon color-baby-powder m-x-4 p-0" />
+          <a href="https://www.facebook.com/pucmm/" class="uil-youtube vw:font-xl icon color-baby-powder m-x-4 p-0" />
+          <a href="https://www.facebook.com/pucmm/" class="uil-linkedin vw:font-xl icon color-baby-powder m-x-4 p-0" />
         </div>
 
         <div class="vw:w-126 vw:h-230 p-absolute bottom left vw:mb-40 vw:ml-35">
