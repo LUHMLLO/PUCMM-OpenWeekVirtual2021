@@ -186,7 +186,7 @@ export default {
       }
       if (this.lista_de_carreras_por_facultad[0] != "tep" && this.lista_de_carreras_por_facultad[0] != "investigación") {
         this.selected_stand = "";
-        this.closable = false;
+        this.closable = true;
       }
     }
   },
