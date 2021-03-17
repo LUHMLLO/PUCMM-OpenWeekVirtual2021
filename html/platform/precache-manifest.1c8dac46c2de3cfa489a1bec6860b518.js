@@ -4,11 +4,11 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/.htaccess"
   },
   {
-    "revision": "66f78804999c2e10f389",
+    "revision": "f979bd56d25b3558909f",
     "url": "/platform/css/app.d2f410f0.css"
   },
   {
-    "revision": "66f78804999c2e10f389",
+    "revision": "f979bd56d25b3558909f",
     "url": "/platform/css/app.d2f410f0.css.map"
   },
   {
@@ -320,16 +320,16 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/img/stand.038303ca.jpg"
   },
   {
-    "revision": "d60fd0bf531e49ece2beda3eac15e6b5",
+    "revision": "dbdbf47d372b2546a9c60bb4a314dd51",
     "url": "/platform/index.html"
   },
   {
-    "revision": "66f78804999c2e10f389",
-    "url": "/platform/js/app.f16fd17e.js"
+    "revision": "f979bd56d25b3558909f",
+    "url": "/platform/js/app.52b29b4b.js"
   },
   {
-    "revision": "66f78804999c2e10f389",
-    "url": "/platform/js/app.f16fd17e.js.map"
+    "revision": "f979bd56d25b3558909f",
+    "url": "/platform/js/app.52b29b4b.js.map"
   },
   {
     "revision": "9e95df4301f97f9d3b6f",
@@ -412,12 +412,12 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/js/exterior.15d46255.js.map"
   },
   {
-    "revision": "240ff0117f330260fc04",
-    "url": "/platform/js/facultad.5ae37cef.js"
+    "revision": "6243776bab5a5c255e94",
+    "url": "/platform/js/facultad.246005c1.js"
   },
   {
-    "revision": "240ff0117f330260fc04",
-    "url": "/platform/js/facultad.5ae37cef.js.map"
+    "revision": "6243776bab5a5c255e94",
+    "url": "/platform/js/facultad.246005c1.js.map"
   },
   {
     "revision": "8bdd7ef767dee48ad102",

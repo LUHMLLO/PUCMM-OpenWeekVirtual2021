@@ -70,7 +70,7 @@
 
         <Stand v-if="selected_stand" :Stand_Facultad="this.$route.params.facultad" :Stand_Carrera="selected_stand" />
 
-        <div class="vw:w-20 vw:h-20 d-flex justify-center p-absolute top left vw:mt-5 vw:ml-5" v-if="selected_stand">
+        <div class="vw:w-20 vw:h-20 d-flex justify-center p-absolute top left vw:mt-5 vw:ml-5" v-if="closable">
           <i class="cursor-pointer uil-multiply mt-0 mr-0 mb-0 ml-auto font-xl" @click="selected_stand = false" />
         </div>
       </div>
@@ -87,6 +87,7 @@ export default {
   data() {
     return {
       selected_stand: "",
+      closable: false,
       Ciencias_de_Ingenieria: [
         "ingenieria ambiental",
         "ingenieria civil",
@@ -173,6 +174,26 @@ export default {
     setStand: function(stand) {
       console.log(stand);
       this.selected_stand = stand.replace(/[, ]+/g, "-").toLowerCase();
+    },
+    autoExpand: function() {
+      if (this.lista_de_carreras_por_facultad[0] == "tep") {
+        this.selected_stand = "tep";
+        this.closable = false;
+      }
+      if (this.lista_de_carreras_por_facultad[0] == "investigación") {
+        this.selected_stand = "investigación";
+        this.closable = false;
+      }
+      if (this.lista_de_carreras_por_facultad[0] != "tep" && this.lista_de_carreras_por_facultad[0] != "investigación") {
+        this.selected_stand = "";
+        this.closable = false;
+      }
+    }
+  },
+
+  watch: {
+    "$route.params.facultad": function() {
+      this.autoExpand();
     }
   }
 };
