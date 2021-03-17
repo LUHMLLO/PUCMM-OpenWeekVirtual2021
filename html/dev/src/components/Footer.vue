@@ -21,7 +21,7 @@
           class="width-50 height-50 d-flex justify-center content-center round-6 m-x-8"
           :class="[theme.background.accent]"
         >
-          <i class="uil-instagram font-xl icon m-auto color-baby-powder"></i>
+          <i class="uil-instagram-alt font-xl icon m-auto color-baby-powder"></i>
         </a>
         <a
           href="https://www.youtube.com/user/PucmmTV"

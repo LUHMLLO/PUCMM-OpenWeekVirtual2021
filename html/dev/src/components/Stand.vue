@@ -32,6 +32,14 @@
           </div>
         </div>
 
+        <div class="vw:w-190 p-absolute bottom left vw:mb-80 vw:ml-450 d-flex justify-center">
+          <a href="https://www.facebook.com/pucmm/" class="uil-facebook font-xl icon color-baby-powder m-x-4 p-0" />
+          <a href="https://www.facebook.com/pucmm/" class="uil-instagram-alt font-xl icon color-baby-powder m-x-4 p-0" />
+          <a href="https://www.facebook.com/pucmm/" class="uil-twitter font-xl icon color-baby-powder m-x-4 p-0" />
+          <a href="https://www.facebook.com/pucmm/" class="uil-youtube font-xl icon color-baby-powder m-x-4 p-0" />
+          <a href="https://www.facebook.com/pucmm/" class="uil-linkedin font-xl icon color-baby-powder m-x-4 p-0" />
+        </div>
+
         <div class="vw:w-126 vw:h-230 p-absolute bottom left vw:mb-40 vw:ml-35">
           <div class="w-100 h-100 overflow-hidden border-white-8 border-solid border-w-2 round-4 depth-1">
             <img :src="require('@/assets/carreras/' + facultad + '/' + carrera + '/banner.jpg')" alt="banner" class="w-100 h-100" />
@@ -102,22 +110,6 @@ export default {
 </script>
 
 <style scoped>
-.saturate {
-  filter: saturate(3);
-}
-.grayscale {
-  filter: grayscale(100%);
-}
-.contrast {
-  filter: contrast(80%);
-}
-.brightness {
-  filter: brightness(0.25);
-}
-.huerotate {
-  filter: hue-rotate(340deg);
-}
-
 #ColorHueDiv {
   mask: url(#standcolorMask);
   -webkit-mask-image: url("../assets/stands/expocibao/color.svg");

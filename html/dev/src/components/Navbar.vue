@@ -8,12 +8,12 @@
           <!--------------------------------------------------------->
           <div class="width-80 m-y-auto ml-0 mr-16">
             <div class="image-wrapper">
-              <img src="@/assets/brand/icon.png" alt="logo" />
+              <img :src="require('@/assets/brand/icon.png')" alt="logo" />
             </div>
           </div>
           <!--------------------------------------------------------->
           <div class="m-y-auto" :class="[theme.color.primary]">
-            <h4 class="font-xl mt-auto mb-0 font-helvetic font-bold">PUCMM</h4>
+            <h3 class="font-2xl mt-auto mb-0 font-helvetic font-bold">PUCMM</h3>
             <small class="font-xs font-bold mt-0 mb-auto d-block font-helvetic font-bold">Pontificia Universidad Catolica</small>
             <small class="font-xs font-bold m-y-0 d-block font-helvetic font-bold">Madre y Maestra</small>
           </div>

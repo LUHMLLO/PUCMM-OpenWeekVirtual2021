@@ -23,11 +23,6 @@ const routes = [
     path: "/facultad/:facultad",
     name: "Facultad",
     component: () => import(/* webpackChunkName: "facultad" */ "@/views/Facultad.vue")
-  },
-  {
-    path: "/stand/:facultad/:carrera",
-    name: "Stand",
-    component: () => import(/* webpackChunkName: "stand" */ "@/views/Stand.vue")
   }
 ];
 

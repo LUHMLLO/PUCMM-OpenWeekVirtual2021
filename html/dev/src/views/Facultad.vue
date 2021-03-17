@@ -175,11 +175,11 @@ export default {
     }
   },
   methods: {
-    setStand: function (stand) {
+    setStand: function(stand) {
       console.log(stand);
       this.selected_stand = stand.replace(/[, ]+/g, "-").toLowerCase();
     },
-    autoExpand: function () {
+    autoExpand: function() {
       if (this.lista_de_carreras_por_facultad[0] == "tep") {
         this.selected_stand = "tep";
         this.closable = false;
@@ -194,12 +194,12 @@ export default {
   },
 
   watch: {
-    "$route.params.facultad": function () {
+    "$route.params.facultad": function() {
       this.autoExpand();
     }
   },
   beforeRouteEnter(to, from, next) {
-    next((vm) => {
+    next(vm => {
       vm.autoExpand();
     });
   }

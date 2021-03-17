@@ -1,11 +1,7 @@
 <template>
   <div id="home">
     <!----------------------------------------------------------------->
-    <header class="w-100 d-block height-350 overflow-hidden">
-      <div class="image-wrapper h-100">
-        <img src="@/assets/landing/OpenWeekBannerPrincipal.png" alt="banner" />
-      </div>
-    </header>
+    <Header />
     <!----------------------------------------------------------------->
     <section class="p-y-50">
       <div class="container d-flex flex-column pb-50">
@@ -46,6 +42,9 @@
 import santiagoSVG from "@/components/santiago-svg";
 import santodomingoSVG from "@/components/santodomingo-svg";
 export default {
+  components: {
+    Header: () => import("@/components/Header")
+  },
   data() {
     return {
       cities: [
