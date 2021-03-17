@@ -84,7 +84,7 @@ export default {
           color: "bg-red"
         },
         {
-          name: "Investigaciónes",
+          name: "Investigación",
           color: "bg-blue-grey-darken-2"
         },
         {
