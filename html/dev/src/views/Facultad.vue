@@ -37,7 +37,8 @@
                     class="cursor-pointer depth-1 vw:w-30 vw:h-50 p-absolute bottom left vw:mb-16 vw:ml-27 overflow-hidden border-white-8 border-solid border-w-1 round-3 depth-1"
                   >
                     <div class="image-wrapper h-100">
-                      <img :src="carrera.acf.banner_1" alt="carrera" />
+                      <img :src="require('@/assets/Carreras/arte-general.png')" alt="banner_1" v-if="!carrera.acf.banner_1" />
+                      <img :src="carrera.acf.banner_1" alt="banner_1" v-else />
                     </div>
                   </div>
                   <!----------------------------------------------------------------->
@@ -46,7 +47,8 @@
                     class="cursor-pointer depth-1 vw:w-30 vw:h-50 p-absolute bottom right vw:mb-16 vw:mr-6 overflow-hidden border-white-8 border-solid border-w-1 round-3 depth-1"
                   >
                     <div class="image-wrapper h-100">
-                      <img :src="carrera.acf.banner_2" alt="carrera" />
+                      <img :src="require('@/assets/Carreras/arte-general.png')" alt="banner_2" v-if="!carrera.acf.banner_2" />
+                      <img :src="carrera.acf.banner_2" alt="banner_2" v-else />
                     </div>
                   </div>
 
@@ -77,7 +79,7 @@ export default {
   data() {
     return {
       selected_stand: "",
-      closable: false,
+      closable: true,
       facultad_ID: "facultad id : if u see this, it means im not working",
       facultad_Slug: "facultad slug : if u see this, it means im not working",
       facultad_Name: "facultad name : if u see this, it means im not working",
@@ -145,6 +147,7 @@ export default {
     autoExpand: function () {
       switch (this.facultad_vueParam_To_wpSlug) {
         case "carreras-tecnicas":
+          console.log(this.carreras)
           this.selected_stand = this.carreras[0];
           this.closable = false;
           break;
@@ -162,9 +165,7 @@ export default {
       this.stands = [];
       this.carreras = [];
       await this.facultadBySlug();
-      this.autoExpand();
       this.carrerasByCategoryID();
-      
     },
     setStand: function (carrera) {
       console.log(carrera);
@@ -173,7 +174,7 @@ export default {
   },
 
   watch: {
-    "facultad_vueParam_To_wpSlug": function () {
+    facultad_vueParam_To_wpSlug: function () {
       this.fetchEverything();
     }
   }

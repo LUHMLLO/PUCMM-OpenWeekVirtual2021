@@ -27,7 +27,7 @@
         </div>
 
         <div class="vw:w-80 vw:h-80 p-absolute bottom left vw:mb-42 vw:ml-255">
-          <div class="w-100 h-100 overflow-hidden border-white-8 border-solid border-w-3 round-6">
+          <div class="w-100 h-100 overflow-hidden border-white-8 border-solid border-w-3 round-6 bg-white">
             <img :src="logo" alt="stand" class="w-100 h-100" />
           </div>
         </div>
@@ -42,14 +42,15 @@
 
         <div class="vw:w-126 vw:h-230 p-absolute bottom left vw:mb-40 vw:ml-35">
           <div class="w-100 h-100 overflow-hidden border-white-8 border-solid border-w-2 round-4 depth-1">
-            <img :src="banner_1" alt="banner-1" class="w-100 h-100" />
+            <img :src="require('@/assets/Carreras/arte-general.png')" alt="banner_1" class="w-100 h-100" v-if="!banner_1" />
+            <img :src="banner_1" alt="banner_1" class="w-100 h-100" v-else />
           </div>
         </div>
 
         <div class="vw:w-126 vw:h-230 p-absolute bottom right vw:mb-40 vw:mr-85">
           <div class="w-100 h-100 overflow-hidden border-white-8 border-solid border-w-2 round-4 depth-1">
-            <img :src="require('@/assets/Carreras/arte-general.png')" alt="banner" class="w-100 h-100" v-if="!banner_2"/>
-            <img :src="banner_2" alt="banner" class="w-100 h-100" v-else/>
+            <img :src="require('@/assets/Carreras/arte-general.png')" alt="banner_2" class="w-100 h-100" v-if="!banner_2" />
+            <img :src="banner_2" alt="banner_2" class="w-100 h-100" v-else />
           </div>
         </div>
       </div>
