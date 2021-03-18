@@ -9,12 +9,11 @@
             <div class="p-absolute bg-black w-100 h-100 inset opacity-50"></div>
           </div>
 
-          <div class="p-absolute inset m-auto d-flex justify-center" :class="rowWidth">
+          <div class="p-absolute inset m-auto d-flex justify-center">
             <div class="row w-100 justify-center m-auto color-baby-powder">
               <!----------------------------------------------------------------->
-              <div class="vw:w-220 vw:h-120" v-for="carrera in lista_de_carreras_por_facultad" :key="carrera.index">
+              <div class="vw:w-220 vw:h-120" v-for="carrera in carreras" :key="carrera.index">
                 <div
-                  :to="'/stand/' + $route.params.facultad + '/' + carrera.replace(/[, ]+/g, '-').toLowerCase()"
                   class="w-100 h-100 p-absolute inset"
                   @click="setStand(carrera)"
                 >
@@ -25,19 +24,14 @@
                   <!----------------------------------------------------------------->
 
                   <div class="vw:w-200 overflow-hidden vw:h-12 p-absolute top left vw:mt-36 vw:ml-0 d-flex justify-center">
-                    <h1 class="m-auto vw:font-xs uppercase color-baby-powder">{{ carrera.replace(/[- ]+/g, " ").toLowerCase() }}</h1>
+                    <h1 class="m-auto vw:font-xs uppercase color-baby-powder">{{ carrera.title.rendered }}</h1>
                   </div>
 
                   <div
                     class="cursor-pointer depth-1 vw:w-20 vw:h-20 p-absolute bottom left vw:mb-24 vw:ml-70 overflow-hidden border-white-8 border-solid border-w-1 round-3 depth-1"
                   >
                     <div class="image-wrapper h-100">
-                      <img
-                        :src="
-                          require('@/assets/carreras/' + $route.params.facultad + '/' + carrera.replace(/[, ]+/g, '-').toLowerCase() + '/logo.jpg')
-                        "
-                        alt="carrera"
-                      />
+                      <img :src="carrera.acf.logo" alt="carrera" />
                     </div>
                   </div>
                   <!----------------------------------------------------------------->
@@ -46,12 +40,7 @@
                     class="cursor-pointer depth-1 vw:w-30 vw:h-50 p-absolute bottom left vw:mb-16 vw:ml-27 overflow-hidden border-white-8 border-solid border-w-1 round-3 depth-1"
                   >
                     <div class="image-wrapper h-100">
-                      <img
-                        :src="
-                          require('@/assets/carreras/' + $route.params.facultad + '/' + carrera.replace(/[, ]+/g, '-').toLowerCase() + '/banner.jpg')
-                        "
-                        alt="carrera"
-                      />
+                      <img :src="carrera.acf.banner_1" alt="carrera" />
                     </div>
                   </div>
                   <!----------------------------------------------------------------->
@@ -60,7 +49,7 @@
                     class="cursor-pointer depth-1 vw:w-30 vw:h-50 p-absolute bottom right vw:mb-16 vw:mr-6 overflow-hidden border-white-8 border-solid border-w-1 round-3 depth-1"
                   >
                     <div class="image-wrapper h-100">
-                      <img :src="require('@/assets/carreras/banner-general.jpg')" alt="carrera" />
+                      <img :src="carrera.acf.banner_2" alt="carrera" />
                     </div>
                   </div>
 
@@ -85,122 +74,59 @@
 
 <script>
 export default {
-  components: {
-    Stand: () => import("@/components/Stand")
-  },
   data() {
     return {
       selected_stand: "",
       closable: false,
-      Ciencias_de_Ingenieria: [
-        "ingeniería ambiental",
-        "ingeniería civil",
-        "ingeniería en ciencias de la computacion",
-        "ingeniería industrial y de sistemas",
-        "ingeniería mecánica y eléctrica",
-        "ingeniería mecatrónica",
-        "ingeniería telemática"
-      ],
-      Ciencias_de_la_Salud: ["estomatología", "medicina", "nutrición y dietética", "terapia física"],
-      Ciencias_económicas_y_Administrativas: [
-        "administración hotelera",
-        "dirección empresarial",
-        "economía",
-        "gestión financiera y auditoría",
-        "hospitalidad y turismo",
-        "marketing"
-      ],
-      Ciencias_Sociales_Humanidades_y_Arte: [
-        "arquitectura",
-        "comunicación audiovisual y artes cinematográficas",
-        "comunicación corporativa",
-        "derecho",
-        "diseño e interiorismo",
-        "educación",
-        "psicología",
-        "trabajo social"
-      ],
-      Servicios_Estudiantiles: [
-        "ademi",
-        "admisiones",
-        "arte y cultura",
-        "fondesa",
-        "fundapec",
-        "Investigaciónes",
-        "movilidad estudiantil",
-        "orientacion",
-        "servicios para la inclusion"
-      ],
-      Carras_técnicas: ["tep"],
-      Investigación: ["investigación"]
+      facultad_ID: "facultad id : if u see this, it means im not working",
+      facultad_Slug: "facultad slug : if u see this, it means im not working",
+      facultad_Name: "facultad name : if u see this, it means im not working",
+      carreras: []
     };
   },
+  async mounted() {
+    await this.facultadBySlug();
+    this.carrerasByCategoryID();
+  },
   computed: {
-    lista_de_carreras_por_facultad() {
-      switch (this.$route.params.facultad) {
-        case "ciencias-e-ingenierías":
-          return this.Ciencias_de_Ingenieria;
-        case "ciencias-de-la-salud":
-          return this.Ciencias_de_la_Salud;
-        case "ciencias-económicas-y-administrativas":
-          return this.Ciencias_económicas_y_Administrativas;
-        case "ciencias-sociales-humanidades-y-artes":
-          return this.Ciencias_Sociales_Humanidades_y_Arte;
-        case "servicios-estudiantiles":
-          return this.Servicios_Estudiantiles;
-        case "carreras-técnicas":
-          return this.Carras_técnicas;
-        case "investigación":
-          return this.Investigación;
-        default:
-          return "";
-      }
+    facultad_vueParam_To_wpSlug() {
+      //
+      //se utiliza para encontrar la facultad
+      //las facultades estan declaradas como categorias en wordpress
+      //
+      return this.$route.params.facultad.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
     },
-    rowWidth() {
-      switch (this.$route.params.facultad) {
-        case "ciencias-e-ingenierías":
-          return "vw:w-700";
-        case "ciencias-de-la-salud":
-          return "vw:w-600";
-        case "ciencias-económicas-y-administrativas":
-          return "vw:w-700";
-        case "ciencias-sociales-humanidades-y-artes":
-          return "vw:w-700";
-        case "departamentos-de-servicios":
-          return "vw:w-700";
-        default:
-          return "";
-      }
+    facultadActiva() {
+      //en vue se usan las variables computadas para mantener reactividad en tiempo real
+      return this.facultadActual;
     }
   },
   methods: {
-    setStand: function(stand) {
-      console.log(stand);
-      this.selected_stand = stand.replace(/[, ]+/g, "-").toLowerCase();
+    facultadBySlug: async function () {
+      //
+      //se utiliza para obtener la facultad usando el slug que wordpress le asigna
+      //
+      await this.$axios
+        .get(`http://openweek2021.wh100.pucmm.edu.do/wp-json/wp/v2/categories?slug=${this.facultad_vueParam_To_wpSlug}`)
+        .then((facultad) => {
+          this.facultad_ID = facultad.data[0].id;
+          this.facultad_Slug = facultad.data[0].slug;
+          this.facultad_Name = facultad.data[0].name;
+        })
+        .catch(console.log);
     },
-    autoExpand: function() {
-      if (this.lista_de_carreras_por_facultad[0] == "tep") {
-        this.selected_stand = "tep";
-        this.closable = false;
-      } else if (this.lista_de_carreras_por_facultad[0] == "investigación") {
-        this.selected_stand = "investigación";
-        this.closable = false;
-      } else {
-        this.selected_stand = "";
-        this.closable = true;
-      }
+    carrerasByCategoryID: function () {
+      //
+      //se utiliza para obtener todas las carreras que tengan esta facultad/categoria
+      //
+      this.$axios
+        .get(`http://openweek2021.wh100.pucmm.edu.do/wp-json/wp/v2/stands?categories=${this.facultad_ID}`)
+        .then((carrera) => {
+          this.carreras.push(carrera.data[0]);
+          console.log(this.carreras)
+        })
+        .catch(console.log);
     }
-  },
-
-  watch: {
-    "$route.params.facultad": function() {
-      this.autoExpand();
-    }
-  },
-  beforeRouteEnter(to, from, next) {
-    next(vm => {
-      vm.autoExpand();
-    });
   }
 };
 </script>
