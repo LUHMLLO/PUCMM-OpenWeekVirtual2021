@@ -8,7 +8,7 @@
           <!--------------------------------------------------------->
           <div class="width-80 m-y-auto ml-0 mr-16">
             <div class="image-wrapper">
-              <img :src="require('@/assets/brand/icon.png')" alt="logo" />
+              <img :src="require('@/assets/Marca/pucmm_icon.png')" alt="logo" />
             </div>
           </div>
           <!--------------------------------------------------------->

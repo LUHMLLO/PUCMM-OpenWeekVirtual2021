@@ -4,11 +4,11 @@
     <div class="w-100 p-relative overflow-hidden">
       <div class="vw:w-1000 vw:h-420 overflow-hidden p-relative">
         <div class="image-background">
-          <img src="@/assets/stands/expocibao/stand.jpg" alt="bg" />
-          <img src="@/assets/stands/expocibao/furniture.png" alt="bg" class="" />
+          <img src="@/assets/Stand/stand.jpg" alt="bg" />
+          <img src="@/assets/Stand/furniture.png" alt="bg" class="" />
           <div id="ColorHueDiv" class="color-mask bg-amber-darken-1" />
-          <img src="@/assets/stands/expocibao/light.png" alt="bg" class="saturate opacity-20" />
-          <img src="@/assets/stands/expocibao/shadow.png" alt="bg" class="contrast opacity-20" />
+          <img src="@/assets/Stand/light.png" alt="bg" class="saturate opacity-20" />
+          <img src="@/assets/Stand/shadow.png" alt="bg" class="contrast opacity-20" />
         </div>
 
         <div class="vw:w-190 vw:h-110 p-absolute top left vw:mt-180 vw:ml-450 d-flex justify-center bg-black depth-1">
@@ -23,12 +23,12 @@
         </div>
 
         <div class="vw:w-600 vw:h-50 p-absolute top left vw:mt-59 vw:ml-50 d-flex justify-center">
-          <h1 class="m-auto vw:font-2xl uppercase color-baby-powder">{{ carrera.replace(/[- ]+/g, " ").toLowerCase() }}</h1>
+          <h1 class="m-auto vw:font-2xl uppercase color-baby-powder">{{ titulo }}</h1>
         </div>
 
         <div class="vw:w-80 vw:h-80 p-absolute bottom left vw:mb-42 vw:ml-255">
           <div class="w-100 h-100 overflow-hidden border-white-8 border-solid border-w-3 round-6">
-            <img :src="require('@/assets/carreras/' + facultad + '/' + carrera + '/logo.jpg')" alt="stan" class="w-100 h-100" />
+            <img :src="logo" alt="stand" class="w-100 h-100" />
           </div>
         </div>
 
@@ -42,13 +42,14 @@
 
         <div class="vw:w-126 vw:h-230 p-absolute bottom left vw:mb-40 vw:ml-35">
           <div class="w-100 h-100 overflow-hidden border-white-8 border-solid border-w-2 round-4 depth-1">
-            <img :src="require('@/assets/carreras/' + facultad + '/' + carrera + '/banner.jpg')" alt="banner" class="w-100 h-100" />
+            <img :src="banner_1" alt="banner-1" class="w-100 h-100" />
           </div>
         </div>
 
         <div class="vw:w-126 vw:h-230 p-absolute bottom right vw:mb-40 vw:mr-85">
           <div class="w-100 h-100 overflow-hidden border-white-8 border-solid border-w-2 round-4 depth-1">
-            <img src="@/assets/carreras/banner-general.jpg" alt="banner" class="w-100 h-100" />
+            <img :src="require('@/assets/Carreras/arte-general.png')" alt="banner" class="w-100 h-100" v-if="!banner_2"/>
+            <img :src="banner_2" alt="banner" class="w-100 h-100" v-else/>
           </div>
         </div>
       </div>
@@ -60,13 +61,8 @@
 <script>
 export default {
   props: {
-    Stand_Facultad: {
-      type: String,
-      default: ""
-    },
-    Stand_Carrera: {
-      type: String,
-      default: ""
+    stand: {
+      type: Object
     }
   },
   data() {
@@ -75,11 +71,17 @@ export default {
     };
   },
   computed: {
-    facultad() {
-      return this.Stand_Facultad;
+    titulo() {
+      return this.stand.title.rendered;
     },
-    carrera() {
-      return this.Stand_Carrera;
+    logo() {
+      return this.stand.acf.logo;
+    },
+    banner_1() {
+      return this.stand.acf.banner_1;
+    },
+    banner_2() {
+      return this.stand.acf.banner_2;
     }
   }
 };
@@ -112,8 +114,8 @@ export default {
 <style scoped>
 #ColorHueDiv {
   mask: url(#standcolorMask);
-  -webkit-mask-image: url("../assets/stands/expocibao/color.svg");
-  mask-image: url("../assets/stands/expocibao/color.svg");
+  -webkit-mask-image: url("../assets/Stand/color.svg");
+  mask-image: url("../assets/Stand/color.svg");
   position: absolute;
   top: 0;
   right: 0;

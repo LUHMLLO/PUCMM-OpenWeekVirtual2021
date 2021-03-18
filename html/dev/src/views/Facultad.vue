@@ -5,21 +5,18 @@
       <div class="vw:w-1000 vw:h-420 overflow-hidden p-relative">
         <div v-if="!selected_stand" class="w-100 h-100">
           <div class="image-background h-100">
-            <img :src="require('@/assets/rooms/facultad-1.jpg')" alt="bg" />
+            <img :src="require('@/assets/Salas/Exhibicion/ex1.jpg')" alt="bg" />
             <div class="p-absolute bg-black w-100 h-100 inset opacity-50"></div>
           </div>
 
-          <div class="p-absolute inset m-auto d-flex justify-center">
+          <div class="p-absolute inset m-auto d-flex justify-center" :class="rowWidth">
             <div class="row w-100 justify-center m-auto color-baby-powder">
               <!----------------------------------------------------------------->
               <div class="vw:w-220 vw:h-120" v-for="carrera in carreras" :key="carrera.index">
-                <div
-                  class="w-100 h-100 p-absolute inset"
-                  @click="setStand(carrera)"
-                >
+                <div class="w-100 h-100 p-absolute inset" @click="setStand(carrera)">
                   <!----------------------------------------------------------------->
                   <div class="image-wrapper p-absolute inset overflow-hidden cursor-pointer">
-                    <img :src="require('@/assets/stands/expocibao/modulo.png')" alt="modulo" style="transform: scale(1.9)" />
+                    <img :src="require('@/assets/Stand/modulo.png')" alt="modulo" style="transform: scale(1.9)" />
                   </div>
                   <!----------------------------------------------------------------->
 
@@ -61,7 +58,7 @@
           </div>
         </div>
 
-        <Stand v-if="selected_stand" :Stand_Facultad="this.$route.params.facultad" :Stand_Carrera="selected_stand" />
+        <Stand v-if="selected_stand" :stand="selected_stand" />
 
         <div class="vw:w-20 vw:h-20 d-flex justify-center p-absolute top left vw:mt-5 vw:ml-5" v-if="closable && selected_stand">
           <i class="cursor-pointer uil-multiply mt-0 mr-0 mb-0 ml-auto font-xl" @click="selected_stand = false" />
@@ -74,6 +71,9 @@
 
 <script>
 export default {
+  components: {
+    Stand: () => import("@/components/Stand")
+  },
   data() {
     return {
       selected_stand: "",
@@ -81,12 +81,12 @@ export default {
       facultad_ID: "facultad id : if u see this, it means im not working",
       facultad_Slug: "facultad slug : if u see this, it means im not working",
       facultad_Name: "facultad name : if u see this, it means im not working",
+      stands: [],
       carreras: []
     };
   },
   async mounted() {
-    await this.facultadBySlug();
-    this.carrerasByCategoryID();
+    await this.fetchEverything();
   },
   computed: {
     facultad_vueParam_To_wpSlug() {
@@ -94,11 +94,23 @@ export default {
       //se utiliza para encontrar la facultad
       //las facultades estan declaradas como categorias en wordpress
       //
-      return this.$route.params.facultad.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+      return this.$route.params.facultad.normalize("NFD").replace(/[\u0300-\u036f]/g, ""); //con esto estoy removiendo las tildes
     },
-    facultadActiva() {
-      //en vue se usan las variables computadas para mantener reactividad en tiempo real
-      return this.facultadActual;
+    rowWidth() {
+      switch (this.facultad_vueParam_To_wpSlug) {
+        case "ciencias-e-ingenierias":
+          return "vw:w-700";
+        case "ciencias-de-la-salud":
+          return "vw:w-600";
+        case "ciencias-economicas-y-administrativas":
+          return "vw:w-700";
+        case "ciencias-sociales-humanidades-y-artes":
+          return "vw:w-700";
+        case "departamentos-de-servicios":
+          return "vw:w-700";
+        default:
+          return "";
+      }
     }
   },
   methods: {
@@ -115,17 +127,54 @@ export default {
         })
         .catch(console.log);
     },
-    carrerasByCategoryID: function () {
+    carrerasByCategoryID: async function () {
       //
       //se utiliza para obtener todas las carreras que tengan esta facultad/categoria
       //
-      this.$axios
+      await this.$axios
         .get(`http://openweek2021.wh100.pucmm.edu.do/wp-json/wp/v2/stands?categories=${this.facultad_ID}`)
-        .then((carrera) => {
-          this.carreras.push(carrera.data[0]);
-          console.log(this.carreras)
+        .then((stands) => {
+          this.stands = stands.data;
         })
         .catch(console.log);
+
+      for (let carrera of this.stands) {
+        this.carreras.push(carrera);
+      }
+    },
+    autoExpand: function () {
+      switch (this.facultad_vueParam_To_wpSlug) {
+        case "carreras-tecnicas":
+          this.selected_stand = this.carreras[0];
+          this.closable = false;
+          break;
+        case "investigacion":
+          this.selected_stand = this.carreras[0];
+          this.closable = false;
+          break;
+        default:
+          this.selected_stand = "";
+          this.closable = true;
+          break;
+      }
+    },
+    fetchEverything: async function () {
+      this.stands = [];
+      this.carreras = [];
+      await this.facultadBySlug();
+      this.autoExpand();
+      this.carrerasByCategoryID();
+      
+    },
+    setStand: function (carrera) {
+      console.log(carrera);
+      this.selected_stand = carrera;
+    }
+  },
+
+  watch: {
+    "facultad_vueParam_To_wpSlug": function () {
+      this.fetchEverything();
     }
   }
 };

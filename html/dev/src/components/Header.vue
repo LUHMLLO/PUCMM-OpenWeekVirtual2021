@@ -1,10 +1,10 @@
 <template>
   <header id="slider" class="w-100 slider overflow-x-hidden">
     <div class="slide image-wrapper h-100">
-      <img src="@/assets/landing/banner1.png" alt="banner" />
+      <img src="http://openweek2021.wh100.pucmm.edu.do/wp-content/uploads/2021/03/banner-1.png" alt="banner" />
     </div>
     <div class="slide image-wrapper h-100">
-      <img src="@/assets/landing/banner2.png" alt="banner" />
+      <img src="http://openweek2021.wh100.pucmm.edu.do/wp-content/uploads/2021/03/banner-2.png" alt="banner" />
     </div>
   </header>
 </template>

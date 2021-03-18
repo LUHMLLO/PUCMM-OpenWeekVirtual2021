@@ -9,7 +9,7 @@
           v-if="item.route"
         >
           <router-link
-            :to="item.route + child.name.replace(/[, ]+/g, '-').toLowerCase()"
+            :to="item.route + child.name.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[, ]+/g, '-').toLowerCase()"
             class="font-bold uppercase flex-shrink-0 flex-grow-1 p-16 w-100 text-left"
             v-for="(child, index) in item.children"
             :key="index"

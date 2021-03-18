@@ -4,13 +4,13 @@
     <div class="w-100 p-relative overflow-hidden">
       <div class="vw:w-1000 vw:h-420 overflow-hidden p-relative">
         <div class="image-background h-100">
-          <img src="@/assets/rooms/auditorio.jpg" alt="bg" />
+          <img src="@/assets/Salas/Auditorios/santiago4.png" alt="bg" />
           <div class="p-absolute bg-black w-100 h-100 inset opacity-50"></div>
         </div>
 
         <div class="vw:w-50 vw:h-50 p-absolute vw:ml-65 vw:mb-110 bottom d-flex justify-center">
           <div class="image-wrapper">
-            <img src="../assets/brand/icon.png" alt="" />
+            <img src="@/assets/Marca/pucmm_icon.png" alt="" />
           </div>
         </div>
 
