@@ -48,7 +48,10 @@
                     class="cursor-pointer depth-1 vw:w-30 vw:h-50 p-absolute bottom left vw:mb-16 vw:ml-19 overflow-hidden border-white-8 border-solid border-w-1 round-3 depth-1"
                   >
                     <div class="image-wrapper h-100">
-                      <img src="http://openweek2021.wh100.pucmm.edu.do/wp-content/uploads/2021/03/arte-general-scaled.jpg" v-if="!carrera.acf.banner_1" />
+                      <img
+                        src="http://openweek2021.wh100.pucmm.edu.do/wp-content/uploads/2021/03/arte-general-scaled.jpg"
+                        v-if="!carrera.acf.banner_1"
+                      />
                       <img :src="carrera.acf.banner_1" alt="banner_1" v-else />
                     </div>
                   </div>
@@ -58,7 +61,11 @@
                     class="cursor-pointer depth-1 vw:w-30 vw:h-50 p-absolute bottom right vw:mb-16 vw:mr-2 overflow-hidden border-white-8 border-solid border-w-1 round-3 depth-1"
                   >
                     <div class="image-wrapper h-100">
-                      <img src="http://openweek2021.wh100.pucmm.edu.do/wp-content/uploads/2021/03/arte-general-scaled.jpg" alt="banner_2" v-if="!carrera.acf.banner_2" />
+                      <img
+                        src="http://openweek2021.wh100.pucmm.edu.do/wp-content/uploads/2021/03/arte-general-scaled.jpg"
+                        alt="banner_2"
+                        v-if="!carrera.acf.banner_2"
+                      />
                       <img :src="carrera.acf.banner_2" alt="banner_2" v-else />
                     </div>
                   </div>

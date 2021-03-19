@@ -26,7 +26,7 @@
       <div class="navbar-section">
         <!--------------------------------------------------------->
         <Menu :menu="menuItems" />
-        <i class="cursor-pointer uil-apps font-xl d-none md:d-block pr-16" :class="[theme.color.primary]" @click="toggleSidebar" />
+        <i class="cursor-pointer uil-apps font-xl d-none md:d-block pr-24" :class="[theme.color.primary]" @click="toggleSidebar" />
         <i class="cursor-pointer font-xl d-block" :class="[theme.color.primary, this.themeState ? 'uil-moon' : 'uil-sun']" @click="toggleTheme" />
         <!--------------------------------------------------------->
       </div>

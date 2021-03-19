@@ -7,7 +7,7 @@
           <keep-alive>
             <img src="@/assets/Salas/Auditorios/santiago4.png" alt="bg" />
           </keep-alive>
-          <div class="p-absolute bg-black w-100 h-100 inset opacity-50"></div>
+          <div class="p-absolute bg-black w-100 h-100 inset opacity-60"></div>
         </div>
 
         <div class="vw:w-50 vw:h-50 p-absolute vw:ml-65 vw:mb-110 bottom d-flex justify-center">
@@ -16,18 +16,20 @@
           </div>
         </div>
 
-        <div class="vw:w-500 vw:h-200 p-absolute inset m-auto d-flex justify-center bg-black depth-1">
-          <iframe
-            width="100%"
-            height="100%"
-            src="https://www.youtube-nocookie.com/embed/myz-UNx8Jlc?controls=1"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen
-          ></iframe>
+        <div class="vw:w-500 vw:h-281 p-absolute inset m-auto d-flex justify-center bg-black depth-1">
+          <VideoPlayer />
         </div>
       </div>
     </div>
     <!----------------------------------------------------------------->
   </div>
 </template>
+
+<script>
+import videoplayer from "@/components/VideoPlayer";
+export default {
+  components: {
+    VideoPlayer: videoplayer
+  }
+};
+</script>
