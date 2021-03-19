@@ -96,6 +96,8 @@ img {
 }
 * {
   user-select: none !important;
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0) !important;
+  -webkit-tap-highlight-color: transparent !important;
 }
 .landing-icon-color {
   fill: white !important;

@@ -4,12 +4,12 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/.htaccess"
   },
   {
-    "revision": "4c8cca2f68e2cc39fd09",
-    "url": "/platform/css/app.0b86af57.css"
+    "revision": "777985d20dfbc0da2a2c",
+    "url": "/platform/css/app.1ba08c06.css"
   },
   {
-    "revision": "4c8cca2f68e2cc39fd09",
-    "url": "/platform/css/app.0b86af57.css.map"
+    "revision": "777985d20dfbc0da2a2c",
+    "url": "/platform/css/app.1ba08c06.css.map"
   },
   {
     "revision": "f7406e6e3b9c8c772ae1",
@@ -100,16 +100,16 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/img/stand.5333f26d.jpg"
   },
   {
-    "revision": "4f7dd28a5f642bcd196de6ee13cd73ee",
+    "revision": "42502f0ff7c1103f3606f0cdc86c1b1c",
     "url": "/platform/index.html"
   },
   {
-    "revision": "4c8cca2f68e2cc39fd09",
-    "url": "/platform/js/app.ca95a9e1.js"
+    "revision": "777985d20dfbc0da2a2c",
+    "url": "/platform/js/app.2cebd065.js"
   },
   {
-    "revision": "4c8cca2f68e2cc39fd09",
-    "url": "/platform/js/app.ca95a9e1.js.map"
+    "revision": "777985d20dfbc0da2a2c",
+    "url": "/platform/js/app.2cebd065.js.map"
   },
   {
     "revision": "0580ee92e7d854361aac",
