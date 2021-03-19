@@ -26,7 +26,7 @@
                   <!----------------------------------------------------------------->
                   <div class="image-wrapper p-absolute inset overflow-hidden cursor-pointer">
                     <keep-alive>
-                      <img :src="require('@/assets/Stand/modulo.png')" alt="modulo" style="transform: scale(1.9)" />
+                      <img :src="require('@/assets/Stand/modulo.webp')" alt="modulo" style="transform: scale(1.9)" />
                     </keep-alive>
                   </div>
                   <!----------------------------------------------------------------->

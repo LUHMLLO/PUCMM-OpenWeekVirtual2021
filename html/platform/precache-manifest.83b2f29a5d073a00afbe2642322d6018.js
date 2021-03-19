@@ -4,11 +4,11 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/.htaccess"
   },
   {
-    "revision": "3eb6eb145807acde6e74",
+    "revision": "a36e5ce27bf245c4f804",
     "url": "/platform/css/app.1ba08c06.css"
   },
   {
-    "revision": "3eb6eb145807acde6e74",
+    "revision": "a36e5ce27bf245c4f804",
     "url": "/platform/css/app.1ba08c06.css.map"
   },
   {
@@ -72,8 +72,8 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/img/light.d9b3b2e3.png"
   },
   {
-    "revision": "0c591fca5157925ad1ebf3d6741de9bd",
-    "url": "/platform/img/modulo.0c591fca.png"
+    "revision": "402662dd86ba9439fcd3dea709455e0f",
+    "url": "/platform/img/modulo.402662dd.webp"
   },
   {
     "revision": "80094f0539afc21116b1b29fb8e72866",
@@ -96,16 +96,16 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/img/stand.5333f26d.jpg"
   },
   {
-    "revision": "26562c762d03baab3ce8094292527c61",
+    "revision": "7225ce37aca31d0ada98b0b6568f8a00",
     "url": "/platform/index.html"
   },
   {
-    "revision": "3eb6eb145807acde6e74",
-    "url": "/platform/js/app.120d8c98.js"
+    "revision": "a36e5ce27bf245c4f804",
+    "url": "/platform/js/app.15b20b95.js"
   },
   {
-    "revision": "3eb6eb145807acde6e74",
-    "url": "/platform/js/app.120d8c98.js.map"
+    "revision": "a36e5ce27bf245c4f804",
+    "url": "/platform/js/app.15b20b95.js.map"
   },
   {
     "revision": "0580ee92e7d854361aac",
@@ -188,12 +188,12 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/js/exterior.3ea4fdda.js.map"
   },
   {
-    "revision": "691f12f39f3e30acfab0",
-    "url": "/platform/js/facultad.67c8a119.js"
+    "revision": "1bc6fae99bfb0decfeb9",
+    "url": "/platform/js/facultad.5f785264.js"
   },
   {
-    "revision": "691f12f39f3e30acfab0",
-    "url": "/platform/js/facultad.67c8a119.js.map"
+    "revision": "1bc6fae99bfb0decfeb9",
+    "url": "/platform/js/facultad.5f785264.js.map"
   },
   {
     "revision": "424611c841e41d33ac64",
