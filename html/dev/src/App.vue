@@ -19,9 +19,10 @@
 
 <script>
 import sidebar from "@/components/Sidebar";
+import loading from "@/components/Loading";
 export default {
   components: {
-    Loading: () => import("@/components/Loading"),
+    Loading: loading,
     Navbar: () => import("@/components/Navbar"),
     Sidebar: sidebar,
     Footer: () => import("@/components/Footer"),
