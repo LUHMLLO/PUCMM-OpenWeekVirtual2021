@@ -5,7 +5,9 @@
       <div class="vw:w-1000 vw:h-420 overflow-hidden p-relative">
         <div v-if="!selected_stand" class="w-100 h-100">
           <div class="image-background h-100">
-            <img :src="require('@/assets/Salas/Exhibicion/ex1.jpg')" alt="bg" />
+            <keep-alive>
+              <img :src="require('@/assets/Salas/Exhibicion/ex1.jpg')" alt="bg" />
+            </keep-alive>
             <div class="p-absolute bg-black w-100 h-100 inset opacity-50"></div>
           </div>
 
