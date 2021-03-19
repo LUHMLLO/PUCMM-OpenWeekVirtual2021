@@ -4,11 +4,11 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/.htaccess"
   },
   {
-    "revision": "d0a63f57d408e082a242",
+    "revision": "aed48de0979ae6174fce",
     "url": "/platform/css/app.0b86af57.css"
   },
   {
-    "revision": "d0a63f57d408e082a242",
+    "revision": "aed48de0979ae6174fce",
     "url": "/platform/css/app.0b86af57.css.map"
   },
   {
@@ -34,6 +34,10 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
   {
     "revision": "759e0bc924e87eb20011416669d209f3",
     "url": "/platform/img/arte-general.759e0bc9.png"
+  },
+  {
+    "revision": "75285435f62e10fe8e569f9725b2bd6b",
+    "url": "/platform/img/banner 1.75285435.png"
   },
   {
     "revision": "bd4c66f0cb803edc109ab2e159f2470c",
@@ -96,16 +100,16 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/img/stand.5333f26d.jpg"
   },
   {
-    "revision": "f069745d0c3788c7dedd0213981d693a",
+    "revision": "2459c4b23bab7607e3d36b51d3230d31",
     "url": "/platform/index.html"
   },
   {
-    "revision": "d0a63f57d408e082a242",
-    "url": "/platform/js/app.4c104863.js"
+    "revision": "aed48de0979ae6174fce",
+    "url": "/platform/js/app.eac7f621.js"
   },
   {
-    "revision": "d0a63f57d408e082a242",
-    "url": "/platform/js/app.4c104863.js.map"
+    "revision": "aed48de0979ae6174fce",
+    "url": "/platform/js/app.eac7f621.js.map"
   },
   {
     "revision": "a83d70f3fae86e2c1e13",
@@ -188,12 +192,12 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/js/exterior.84a16922.js.map"
   },
   {
-    "revision": "5a1b15f77fd1ef5391d0",
-    "url": "/platform/js/facultad.ea2d5ba5.js"
+    "revision": "9847e742d648f288aa45",
+    "url": "/platform/js/facultad.235f3918.js"
   },
   {
-    "revision": "5a1b15f77fd1ef5391d0",
-    "url": "/platform/js/facultad.ea2d5ba5.js.map"
+    "revision": "9847e742d648f288aa45",
+    "url": "/platform/js/facultad.235f3918.js.map"
   },
   {
     "revision": "424611c841e41d33ac64",

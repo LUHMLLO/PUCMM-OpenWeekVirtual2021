@@ -9,8 +9,11 @@
             <div class="p-absolute bg-black w-100 h-100 inset opacity-50"></div>
           </div>
 
-          <div class="vw:w-1000 vw:h-16 p-absolute top left bg-red text-center d-flex justify-center content-center">
-            <h6 class="vw:font-sm uppercase m-auto">{{ setFacultadName }}</h6>
+          <div class="vw:w-1000 vw:h-16 p-absolute top left text-center d-flex justify-center content-center">
+            <div class="image-wrapper image-background h-100 image-blur-12 image-overlay-4">
+              <img src="../assets/Banners/banner 1.png" class="h-100 w-100" />
+            </div>
+            <h6 class="vw:font-sm uppercase m-auto color-white">{{ setFacultadName }}</h6>
           </div>
 
           <div class="p-absolute inset m-auto d-flex justify-center" :class="rowWidth">
