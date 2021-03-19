@@ -4,11 +4,11 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/.htaccess"
   },
   {
-    "revision": "aed48de0979ae6174fce",
+    "revision": "496b6fddca72a59f484f",
     "url": "/platform/css/app.0b86af57.css"
   },
   {
-    "revision": "aed48de0979ae6174fce",
+    "revision": "496b6fddca72a59f484f",
     "url": "/platform/css/app.0b86af57.css.map"
   },
   {
@@ -100,16 +100,16 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/img/stand.5333f26d.jpg"
   },
   {
-    "revision": "2459c4b23bab7607e3d36b51d3230d31",
+    "revision": "149b6720eb07b2428e3a1cb00ee15c06",
     "url": "/platform/index.html"
   },
   {
-    "revision": "aed48de0979ae6174fce",
-    "url": "/platform/js/app.eac7f621.js"
+    "revision": "496b6fddca72a59f484f",
+    "url": "/platform/js/app.640780b0.js"
   },
   {
-    "revision": "aed48de0979ae6174fce",
-    "url": "/platform/js/app.eac7f621.js.map"
+    "revision": "496b6fddca72a59f484f",
+    "url": "/platform/js/app.640780b0.js.map"
   },
   {
     "revision": "a83d70f3fae86e2c1e13",
@@ -144,12 +144,12 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/js/chunk-2d208ac4.a6a5931c.js.map"
   },
   {
-    "revision": "93ddd2730822a05aa352",
-    "url": "/platform/js/chunk-2d21d4e4.ad2d7caa.js"
+    "revision": "6231967d7eeda8184a31",
+    "url": "/platform/js/chunk-2d21d4e4.fa7d61da.js"
   },
   {
-    "revision": "93ddd2730822a05aa352",
-    "url": "/platform/js/chunk-2d21d4e4.ad2d7caa.js.map"
+    "revision": "6231967d7eeda8184a31",
+    "url": "/platform/js/chunk-2d21d4e4.fa7d61da.js.map"
   },
   {
     "revision": "1845d58ebe46683ef70e",
@@ -184,12 +184,12 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/js/chunk-vendors.d91ed4a7.js.map"
   },
   {
-    "revision": "c2d4dfad7b97c74f82a0",
-    "url": "/platform/js/exterior.84a16922.js"
+    "revision": "7e89c6134d240394b69c",
+    "url": "/platform/js/exterior.3ea4fdda.js"
   },
   {
-    "revision": "c2d4dfad7b97c74f82a0",
-    "url": "/platform/js/exterior.84a16922.js.map"
+    "revision": "7e89c6134d240394b69c",
+    "url": "/platform/js/exterior.3ea4fdda.js.map"
   },
   {
     "revision": "9847e742d648f288aa45",
