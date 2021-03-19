@@ -19,7 +19,7 @@ export default {
   props: {
     VideoUrl: {
       type: String,
-      default: "https://www.youtube.com/watch?v=dhsWXZYJoQo"
+      default: "https://www.youtube.com/watch?v=UA20rUfn7Pw"
     }
   },
   computed: {

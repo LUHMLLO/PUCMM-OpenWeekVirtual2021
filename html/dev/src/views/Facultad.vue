@@ -78,7 +78,7 @@
           </div>
         </div>
 
-        <Stand v-if="selected_stand" :stand="selected_stand" />
+        <component :is="chooseStandModel" v-if="selected_stand" :stand="selected_stand" />
 
         <div class="vw:w-20 vw:h-20 d-flex justify-center p-absolute top right vw:mt-25 vw:mr-25" v-if="closable && selected_stand">
           <i class="cursor-pointer uil-multiply mt-0 mr-0 mb-0 ml-auto font-xl color-white" @click="selected_stand = false" />
@@ -90,10 +90,9 @@
 </template>
 
 <script>
+import Stand1 from "@/components/Stand1";
+import Stand2 from "@/components/Stand2";
 export default {
-  components: {
-    Stand: () => import("@/components/Stand")
-  },
   data() {
     return {
       selected_stand: "",
@@ -157,6 +156,16 @@ export default {
         default:
           return "";
       }
+    },
+    chooseStandModel: function () {
+      switch (this.facultad_vueParam_To_wpSlug) {
+        case "carreras-tecnicas":
+          //console.log(Stand1);
+          return Stand2;
+        default:
+          //console.log(Stand1);
+          return Stand1;
+      }
     }
   },
   methods: {
@@ -185,38 +194,27 @@ export default {
         .catch(console.log);
 
       for (let carrera of this.stands) {
-        this.carreras.push(carrera);
-      }
-    },
-    autoExpand: function () {
-      switch (this.facultad_vueParam_To_wpSlug) {
-        case "carreras-tecnicas":
-          console.log(this.carreras);
-          this.selected_stand = this.carreras[0];
+        if (this.facultad_vueParam_To_wpSlug == "carreras-tecnicas") {
+          this.setStand(carrera);
           this.closable = false;
-          break;
-        case "investigacion":
-          this.selected_stand = this.carreras[0];
-          this.closable = false;
-          break;
-        default:
-          this.selected_stand = "";
+        } else {
+          this.carreras.push(carrera);
           this.closable = true;
-          break;
+        }
       }
     },
     fetchEverything: async function () {
+      this.selected_stand = "";
       this.stands = [];
       this.carreras = [];
       await this.facultadBySlug();
       this.carrerasByCategoryID();
     },
     setStand: function (carrera) {
-      console.log(carrera);
+      //console.log(carrera);
       this.selected_stand = carrera;
     }
   },
-
   watch: {
     facultad_vueParam_To_wpSlug: function () {
       this.fetchEverything();

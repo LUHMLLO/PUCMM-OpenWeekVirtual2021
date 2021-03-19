@@ -1,0 +1,272 @@
+<template>
+  <div id="stand">
+    <!----------------------------------------------------------------->
+    <div class="w-100 p-relative overflow-hidden">
+      <div class="vw:w-1000 vw:h-420 overflow-hidden p-relative">
+        <div class="image-background">
+          <img src="@/assets/Stand/stand.jpg" alt="bg" />
+          <img src="@/assets/Stand/furniture.png" alt="bg" class="" />
+          <div id="ColorHueDiv" class="color-mask bg-amber-darken-1" />
+          <img src="@/assets/Stand/light.png" alt="bg" class="saturate opacity-20" />
+          <img src="@/assets/Stand/shadow.png" alt="bg" class="contrast opacity-20" />
+        </div>
+
+        <div class="vw:w-192 vw:h-108 p-absolute top left vw:mt-180 vw:ml-450 d-flex justify-center bg-black depth-1">
+          <VideoPlayer />
+        </div>
+
+        <div class="vw:w-600 vw:h-50 p-absolute top left vw:mt-59 vw:ml-50 d-flex justify-center">
+          <h1 class="m-auto vw:font-2xl uppercase color-baby-powder">{{ titulo }}</h1>
+        </div>
+
+        <div class="vw:w-80 vw:h-80 p-absolute bottom left vw:mb-42 vw:ml-255">
+          <div class="w-100 h-100 overflow-hidden border-white-8 border-solid border-w-3 round-6 bg-white">
+            <img :src="logo" alt="stand" class="w-100 h-100" />
+          </div>
+        </div>
+
+        <div class="vw:w-190 vw:h-20 p-absolute bottom left vw:mb-105 vw:ml-450 d-flex justify-center overflow-hidden">
+          <a :href="'mailto:' + this.mail_1" class="vw:w-20 vw:h-20 d-inline-flex justify-center m-x-4" v-if="this.mail_1">
+            <div class="image-wrapper">
+              <img src="@/assets/Extras/icon_mail.png" alt="social" />
+            </div>
+          </a>
+          <a :href="'mailto:' + this.mail_2" class="vw:w-20 vw:h-20 d-inline-flex justify-center m-x-4" v-if="this.mail_2">
+            <div class="image-wrapper">
+              <img src="@/assets/Extras/icon_mail.png" alt="social" />
+            </div>
+          </a>
+          <a :href="this.facebook_1" target="_blank" class="vw:w-20 vw:h-20 d-inline-flex justify-center m-x-4" v-if="this.facebook_1">
+            <div class="image-wrapper">
+              <img src="@/assets/Extras/icon_facebook.png" alt="social" />
+            </div>
+          </a>
+          <a :href="this.facebook_2" target="_blank" class="vw:w-20 vw:h-20 d-inline-flex justify-center m-x-4" v-if="this.facebook_2">
+            <div class="image-wrapper">
+              <img src="@/assets/Extras/icon_facebook.png" alt="social" />
+            </div>
+          </a>
+          <a :href="this.instagram_1" target="_blank" class="vw:w-20 vw:h-20 d-inline-flex justify-center m-x-4" v-if="this.instagram_1">
+            <div class="image-wrapper">
+              <img src="@/assets/Extras/icon_instagram.png" alt="social" />
+            </div>
+          </a>
+          <a :href="this.instagram_2" target="_blank" class="vw:w-20 vw:h-20 d-inline-flex justify-center m-x-4" v-if="this.instagram_2">
+            <div class="image-wrapper">
+              <img src="@/assets/Extras/icon_instagram.png" alt="social" />
+            </div>
+          </a>
+          <a :href="this.twitter_1" target="_blank" class="vw:w-20 vw:h-20 d-inline-flex justify-center m-x-4" v-if="this.twitter_1">
+            <div class="image-wrapper">
+              <img src="@/assets/Extras/icon_twitter.png" alt="social" />
+            </div>
+          </a>
+          <a :href="this.twitter_2" target="_blank" class="vw:w-20 vw:h-20 d-inline-flex justify-center m-x-4" v-if="this.twitter_2">
+            <div class="image-wrapper">
+              <img src="@/assets/Extras/icon_twitter.png" alt="social" />
+            </div>
+          </a>
+          <a :href="this.youtube_1" target="_blank" class="vw:w-20 vw:h-20 d-inline-flex justify-center m-x-4" v-if="this.youtube_1">
+            <div class="image-wrapper">
+              <img src="@/assets/Extras/icon_youtube.png" alt="social" />
+            </div>
+          </a>
+          <a :href="this.youtube_2" target="_blank" class="vw:w-20 vw:h-20 d-inline-flex justify-center m-x-4" v-if="this.youtube_2">
+            <div class="image-wrapper">
+              <img src="@/assets/Extras/icon_youtube.png" alt="social" />
+            </div>
+          </a>
+        </div>
+
+        <div class="vw:w-126 vw:h-230 p-absolute bottom left vw:mb-40 vw:ml-35">
+          <div class="w-100 h-100 overflow-hidden border-white-8 border-solid border-w-2 round-4 depth-1">
+            <img
+              src="http://openweek2021.wh100.pucmm.edu.do/wp-content/uploads/2021/03/arte-general-scaled.jpg"
+              alt="banner_1"
+              class="w-100 h-100"
+              v-if="!banner_1"
+            />
+            <img :src="banner_1" alt="banner_1" class="w-100 h-100" v-else />
+          </div>
+        </div>
+
+        <div class="vw:w-126 vw:h-230 p-absolute bottom right vw:mb-40 vw:mr-85">
+          <div class="w-100 h-100 overflow-hidden border-white-8 border-solid border-w-2 round-4 depth-1">
+            <img
+              src="http://openweek2021.wh100.pucmm.edu.do/wp-content/uploads/2021/03/arte-general-scaled.jpg"
+              alt="banner_2"
+              class="w-100 h-100"
+              v-if="!banner_2"
+            />
+            <img :src="banner_2" alt="banner_2" class="w-100 h-100" v-else />
+          </div>
+        </div>
+
+        <div class="vw:w-110 vw:h-80 p-absolute bottom left vw:mb-165 vw:ml-275" v-if="isPDFS">
+          <div
+            class="vw:p-50 w-100 h-100 overflow-hidden border-white-8 border-solid border-w-2 round-4 depth-1 bg-grey-darken-4 d-flex justify-center cursor-pointer"
+            @click="toggle_PDF_Modal"
+          >
+            <div class="row overflow-hidden w-80 h-80 m-auto">
+              <div class="col-3 p-0" v-for="pdf in pdfs" :key="pdf.index">
+                <div class="image-wrapper round-4 depth-1 overflow-hidden">
+                  <img src="../assets/Extras/icon_pdf.png" alt="" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!----------------------------------------------------------------->
+    <div class="p-absolute inset w-100 h-100 d-flex justify-center z-index-10" v-if="showPdfModal">
+      <div class="cursor-pointer w-100 h-100 bg-black-fade-6 p-absolute inset" @click="toggle_PDF_Modal" />
+      <div class="vw:w-400 vw:h-300 depth-6-grey-darken-4 vw:pt-16 vw:pr-16 vw:pb-16 vw:pl-16 m-auto" :class="theme.background.secondary">
+        <h1 class="vw:font-4xl">PDF´S</h1>
+        <div class="row vw:h-185 overflow-hidden overflow-y-scroll scroll-contain scrollbar-none">
+          <div class="col-4" v-for="pdf in pdfs" :key="pdf.index">
+            <object :data="pdf" type="application/pdf" class="w-100 h-100" style="object-fit: cover">
+              <embed :src="pdf" type="application/pdf" class="w-100 h-100" style="object-fit: cover" />
+            </object>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!----------------------------------------------------------------->
+  </div>
+</template>
+
+<script>
+import videoplayer from "@/components/VideoPlayer";
+export default {
+  name: "Stand1",
+  props: {
+    stand: {
+      type: Object
+    }
+  },
+  components: {
+    VideoPlayer: videoplayer
+  },
+  data() {
+    return {
+      toggle: false,
+      showPdfModal: false
+    };
+  },
+  computed: {
+    titulo() {
+      return this.stand.title.rendered;
+    },
+    logo() {
+      return this.stand.acf.logo;
+    },
+    video() {
+      return this.stand.acf.video;
+    },
+    banner_1() {
+      return this.stand.acf.banner_1;
+    },
+    banner_2() {
+      return this.stand.acf.banner_2;
+    },
+    mail_1() {
+      return this.stand.acf.correo_1;
+    },
+    facebook_1() {
+      return this.stand.acf.facebook_1;
+    },
+    instagram_1() {
+      return this.stand.acf.instagram_1;
+    },
+    twitter_1() {
+      return this.stand.acf.twitter_1;
+    },
+    youtube_1() {
+      return this.stand.acf.youtube_1;
+    },
+    mail_2() {
+      return this.stand.acf.correo_2;
+    },
+    facebook_2() {
+      return this.stand.acf.facebook_2;
+    },
+    instagram_2() {
+      return this.stand.acf.instagram_2;
+    },
+    twitter_2() {
+      return this.stand.acf.twitter_2;
+    },
+    youtube_2() {
+      return this.stand.acf.youtube_2;
+    },
+    pdfs() {
+      let pdf_array = [];
+      if (this.stand.acf.pdf_1) {
+        pdf_array.push(this.stand.acf.pdf_1);
+      }
+      if (this.stand.acf.pdf_2) {
+        pdf_array.push(this.stand.acf.pdf_2);
+      }
+      if (this.stand.acf.pdf_3) {
+        pdf_array.push(this.stand.acf.pdf_3);
+      }
+      if (this.stand.acf.pdf_4) {
+        pdf_array.push(this.stand.acf.pdf_4);
+      }
+      if (this.stand.acf.pdf_5) {
+        pdf_array.push(this.stand.acf.pdf_5);
+      }
+      if (this.stand.acf.pdf_6) {
+        pdf_array.push(this.stand.acf.pdf_6);
+      }
+      if (this.stand.acf.pdf_7) {
+        pdf_array.push(this.stand.acf.pdf_7);
+      }
+      if (this.stand.acf.pdf_8) {
+        pdf_array.push(this.stand.acf.pdf_8);
+      }
+      if (this.stand.acf.pdf_9) {
+        pdf_array.push(this.stand.acf.pdf_9);
+      }
+      if (this.stand.acf.pdf_10) {
+        pdf_array.push(this.stand.acf.pdf_10);
+      }
+      return pdf_array;
+    },
+    isPDFS() {
+      let pdfslenght = Object.keys(this.pdfs).length;
+      if (pdfslenght > 0) {
+        return true;
+      } else {
+        return false;
+      }
+    }
+  },
+  methods: {
+    toggle_PDF_Modal: function () {
+      this.showPdfModal = !this.showPdfModal;
+    },
+    expand_PDF: function () {}
+  }
+};
+</script>
+
+<style scoped>
+#ColorHueDiv {
+  mask: url(#standcolorMask);
+  -webkit-mask-image: url("../assets/Stand/color.svg");
+  mask-image: url("../assets/Stand/color.svg");
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  width: 100% !important;
+  height: 134% !important;
+  margin: auto !important;
+  overflow: hidden;
+  object-fit: cover !important;
+  filter: blur(6rem);
+}
+</style>
