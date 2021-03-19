@@ -44,7 +44,7 @@ export default {
     Menu: () => import("@/components/NMenu")
   },
   methods: {
-    goBack: function() {
+    goBack: function () {
       return this.$router.go(-1);
     }
   }

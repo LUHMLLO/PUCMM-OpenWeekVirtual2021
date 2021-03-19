@@ -18,11 +18,12 @@
 </template>
 
 <script>
+import sidebar from "@/components/Sidebar";
 export default {
   components: {
     Loading: () => import("@/components/Loading"),
     Navbar: () => import("@/components/Navbar"),
-    Sidebar: () => import("@/components/Sidebar"),
+    Sidebar: sidebar,
     Footer: () => import("@/components/Footer"),
     MovilAlert: () => import("@/components/MovilAlert")
   },

@@ -10,7 +10,7 @@
           </div>
 
           <div class="vw:w-1000 vw:h-16 p-absolute top left bg-red text-center d-flex justify-center content-center">
-            <h6 class="vw:font-sm uppercase m-auto">{{ this.$route.params.facultad.replace(/[- ]+/g, " ") }}</h6>
+            <h6 class="vw:font-sm uppercase m-auto">{{ setFacultadName }}</h6>
           </div>
 
           <div class="p-absolute inset m-auto d-flex justify-center" :class="rowWidth">
@@ -31,7 +31,7 @@
                   </div>
 
                   <div
-                    class="cursor-pointer depth-1 vw:w-20 vw:h-20 p-absolute bottom left vw:mb-24 vw:ml-62 overflow-hidden border-white-8 border-solid border-w-1 round-3 depth-1"
+                    class="cursor-pointer depth-1 vw:w-20 vw:h-20 p-absolute bottom left vw:mb-24 vw:ml-62 overflow-hidden border-white-8 border-solid border-w-1 round-3 depth-1 bg-white"
                   >
                     <div class="image-wrapper h-100">
                       <img :src="carrera.acf.logo" alt="carrera" />
@@ -68,8 +68,8 @@
 
         <Stand v-if="selected_stand" :stand="selected_stand" />
 
-        <div class="vw:w-20 vw:h-20 d-flex justify-center p-absolute top left vw:mt-5 vw:ml-5" v-if="closable && selected_stand">
-          <i class="cursor-pointer uil-multiply mt-0 mr-0 mb-0 ml-auto font-xl" @click="selected_stand = false" />
+        <div class="vw:w-20 vw:h-20 d-flex justify-center p-absolute top right vw:mt-25 vw:mr-25" v-if="closable && selected_stand">
+          <i class="cursor-pointer uil-multiply mt-0 mr-0 mb-0 ml-auto font-xl color-white" @click="selected_stand = false" />
         </div>
       </div>
     </div>
@@ -106,32 +106,42 @@ export default {
     },
     rowWidth() {
       switch (this.facultad_vueParam_To_wpSlug) {
-        case "ciencias-e-ingenierias":
-          return "vw:w-700";
         case "ciencias-de-la-salud":
           return "vw:w-500";
-        case "ciencias-economicas-y-administrativas":
-          return "vw:w-700";
-        case "ciencias-sociales-humanidades-y-artes":
-          return "vw:w-700";
-        case "departamentos-de-servicios":
-          return "vw:w-700";
         default:
-          return "";
+          return "vw:w-700";
       }
     },
     rowStart() {
       switch (this.facultad_vueParam_To_wpSlug) {
         case "ciencias-e-ingenierias":
-          return "vw:mb-0";
+          return "vw:mb-10";
         case "ciencias-de-la-salud":
           return "vw:mb-70";
         case "ciencias-economicas-y-administrativas":
           return "vw:mb-70";
         case "ciencias-sociales-humanidades-y-artes":
-          return "vw:mb-0";
-        case "departamentos-de-servicios":
-          return "vw:mb-50";
+          return "vw:mb-10";
+        default:
+          return "";
+      }
+    },
+    setFacultadName() {
+      switch (this.facultad_vueParam_To_wpSlug) {
+        case "ciencias-e-ingenierias":
+          return "ciencias e ingenierías";
+        case "ciencias-de-la-salud":
+          return "ciencias de la salud";
+        case "ciencias-economicas-y-administrativas":
+          return "ciencias económicas y administrativas";
+        case "ciencias-sociales-humanidades-y-artes":
+          return "ciencias sociales, humanidades y artes";
+        case "servicios-estudiantiles":
+          return "servicios estudiantiles";
+        case "investigacion":
+          return "investigación";
+        case "carreras-tecnicas":
+          return "carreras técnicas";
         default:
           return "";
       }
