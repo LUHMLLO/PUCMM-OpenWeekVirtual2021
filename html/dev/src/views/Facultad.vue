@@ -9,14 +9,20 @@
             <div class="p-absolute bg-black w-100 h-100 inset opacity-50"></div>
           </div>
 
+          <div class="vw:w-1000 vw:h-16 p-absolute top left bg-red text-center d-flex justify-center content-center">
+            <h6 class="vw:font-sm uppercase m-auto">{{ this.$route.params.facultad.replace(/[- ]+/g, " ") }}</h6>
+          </div>
+
           <div class="p-absolute inset m-auto d-flex justify-center" :class="rowWidth">
-            <div class="row w-100 justify-center m-auto color-baby-powder">
+            <div class="row w-100 justify-center m-auto color-baby-powder" :class="rowStart">
               <!----------------------------------------------------------------->
-              <div class="vw:w-220 vw:h-120" v-for="carrera in carreras" :key="carrera.index">
+              <div class="vw:w-200 vw:h-120" v-for="carrera in carreras" :key="carrera.index">
                 <div class="w-100 h-100 p-absolute inset" @click="setStand(carrera)">
                   <!----------------------------------------------------------------->
                   <div class="image-wrapper p-absolute inset overflow-hidden cursor-pointer">
-                    <img :src="require('@/assets/Stand/modulo.png')" alt="modulo" style="transform: scale(1.9)" />
+                    <keep-alive>
+                      <img :src="require('@/assets/Stand/modulo.png')" alt="modulo" style="transform: scale(1.9)" />
+                    </keep-alive>
                   </div>
                   <!----------------------------------------------------------------->
 
@@ -25,7 +31,7 @@
                   </div>
 
                   <div
-                    class="cursor-pointer depth-1 vw:w-20 vw:h-20 p-absolute bottom left vw:mb-24 vw:ml-70 overflow-hidden border-white-8 border-solid border-w-1 round-3 depth-1"
+                    class="cursor-pointer depth-1 vw:w-20 vw:h-20 p-absolute bottom left vw:mb-24 vw:ml-62 overflow-hidden border-white-8 border-solid border-w-1 round-3 depth-1"
                   >
                     <div class="image-wrapper h-100">
                       <img :src="carrera.acf.logo" alt="carrera" />
@@ -34,7 +40,7 @@
                   <!----------------------------------------------------------------->
 
                   <div
-                    class="cursor-pointer depth-1 vw:w-30 vw:h-50 p-absolute bottom left vw:mb-16 vw:ml-27 overflow-hidden border-white-8 border-solid border-w-1 round-3 depth-1"
+                    class="cursor-pointer depth-1 vw:w-30 vw:h-50 p-absolute bottom left vw:mb-16 vw:ml-19 overflow-hidden border-white-8 border-solid border-w-1 round-3 depth-1"
                   >
                     <div class="image-wrapper h-100">
                       <img :src="require('@/assets/Carreras/arte-general.png')" alt="banner_1" v-if="!carrera.acf.banner_1" />
@@ -44,7 +50,7 @@
                   <!----------------------------------------------------------------->
 
                   <div
-                    class="cursor-pointer depth-1 vw:w-30 vw:h-50 p-absolute bottom right vw:mb-16 vw:mr-6 overflow-hidden border-white-8 border-solid border-w-1 round-3 depth-1"
+                    class="cursor-pointer depth-1 vw:w-30 vw:h-50 p-absolute bottom right vw:mb-16 vw:mr-2 overflow-hidden border-white-8 border-solid border-w-1 round-3 depth-1"
                   >
                     <div class="image-wrapper h-100">
                       <img :src="require('@/assets/Carreras/arte-general.png')" alt="banner_2" v-if="!carrera.acf.banner_2" />
@@ -103,13 +109,29 @@ export default {
         case "ciencias-e-ingenierias":
           return "vw:w-700";
         case "ciencias-de-la-salud":
-          return "vw:w-600";
+          return "vw:w-500";
         case "ciencias-economicas-y-administrativas":
           return "vw:w-700";
         case "ciencias-sociales-humanidades-y-artes":
           return "vw:w-700";
         case "departamentos-de-servicios":
           return "vw:w-700";
+        default:
+          return "";
+      }
+    },
+    rowStart() {
+      switch (this.facultad_vueParam_To_wpSlug) {
+        case "ciencias-e-ingenierias":
+          return "vw:mb-0";
+        case "ciencias-de-la-salud":
+          return "vw:mb-70";
+        case "ciencias-economicas-y-administrativas":
+          return "vw:mb-70";
+        case "ciencias-sociales-humanidades-y-artes":
+          return "vw:mb-0";
+        case "departamentos-de-servicios":
+          return "vw:mb-50";
         default:
           return "";
       }
@@ -147,7 +169,7 @@ export default {
     autoExpand: function () {
       switch (this.facultad_vueParam_To_wpSlug) {
         case "carreras-tecnicas":
-          console.log(this.carreras)
+          console.log(this.carreras);
           this.selected_stand = this.carreras[0];
           this.closable = false;
           break;
