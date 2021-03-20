@@ -107,15 +107,25 @@
     <!----------------------------------------------------------------->
     <div class="p-absolute inset w-100 h-100 d-flex justify-center z-index-10" v-if="showPdfModal">
       <div class="cursor-pointer w-100 h-100 bg-black-fade-6 p-absolute inset" @click="toggle_PDF_Modal" />
-      <div class="vw:w-400 vw:h-300 depth-6-grey-darken-4 vw:pt-16 vw:pr-16 vw:pb-16 vw:pl-16 m-auto" :class="theme.background.secondary">
-        <h1 class="vw:font-4xl">PDF´S</h1>
-        <div class="row vw:h-185 overflow-hidden overflow-y-scroll scroll-contain scrollbar-none">
+      <div class="vw:w-500 vw:h-340 depth-6-grey-darken-4 m-auto" :class="theme.background.primary">
+        <div class="row offset-x-16 h-100 overflow-hidden overflow-y-scroll scroll-contain scrollbar-none" :class="[theme.background.secondary]">
           <div class="col-4" v-for="pdf in pdfs" :key="pdf.index">
-            <object :data="pdf" type="application/pdf" class="w-100 h-100" style="object-fit: cover">
-              <embed :src="pdf" type="application/pdf" class="w-100 h-100" style="object-fit: cover" />
-            </object>
+            <div class="cursor-pointer" @click="expand_PDF(pdf)">
+              <object :data="pdf" type="application/pdf" class="w-100 h-100 overflow-hidden" style="object-fit: cover; pointer-events: none">
+                <embed :src="pdf" type="application/pdf" class="w-100 h-100 overflow-hidden" style="object-fit: cover; pointer-events: none" />
+              </object>
+            </div>
           </div>
         </div>
+      </div>
+    </div>
+    <!----------------------------------------------------------------->
+    <div class="p-absolute inset w-100 h-100 d-flex justify-center z-index-10" v-if="expandedPDF">
+      <div class="cursor-pointer w-100 h-100 bg-black-fade-6 p-absolute inset" @click="toggle_expandedPDF_Modal" />
+      <div class="vw:w-500 vw:h-340 depth-6-grey-darken-4 m-auto" :class="theme.background.primary">
+        <object :data="expandedPDF" type="application/pdf" class="w-100 h-100" style="object-fit: cover">
+          <embed :src="expandedPDF" type="application/pdf" class="w-100 h-100" style="object-fit: cover" />
+        </object>
       </div>
     </div>
     <!----------------------------------------------------------------->
@@ -137,7 +147,9 @@ export default {
   data() {
     return {
       toggle: false,
-      showPdfModal: false
+      showPdfModal: false,
+      showExpandedPdfModal: false,
+      expandedPDF: false
     };
   },
   computed: {
@@ -272,7 +284,15 @@ export default {
     toggle_PDF_Modal: function () {
       this.showPdfModal = !this.showPdfModal;
     },
-    expand_PDF: function () {}
+    toggle_expandedPDF_Modal: function () {
+      this.expandedPDF = "";
+      this.showExpandedPdfModal = false;
+    },
+    expand_PDF: function (pdf) {
+      this.showPdfModal = !this.showPdfModal;
+      this.expandedPDF = pdf;
+      this.showExpandedPdfModal = !this.showExpandedPdfModal;
+    }
   }
 };
 </script>
