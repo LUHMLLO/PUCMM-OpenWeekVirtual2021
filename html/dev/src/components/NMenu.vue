@@ -2,11 +2,20 @@
   <div class="d-flex justify-end content-center items-center overscroll-y-contain">
     <ul :class="[menuStyles]">
       <li class="p-16 dropdown-wrapper mb-0 m-y-auto" v-for="(item, index) in menu" :key="index">
-        <button :class="[theme.color.primary]" class="font-md font-bold uppercase toggle p-0 border-none bg-transparent">{{ item.name }}</button>
+        <router-link
+          :to="'/' + $route.meta.city + item.route"
+          class="font-md font-bold uppercase toggle p-0 border-none bg-transparent"
+          v-if="!item.children"
+        >
+          {{ item.name }}
+        </router-link>
+        <button :class="[theme.color.primary]" class="font-md font-bold uppercase toggle p-0 border-none bg-transparent" v-if="item.children">
+          {{ item.name }}
+        </button>
         <div
           :class="[theme.color.primary, theme.background.secondary]"
           class="dropdown tangible offset-l-16 mt-16 flex-column p-16 whitespace-nowrap depth-1-grey-darken-4"
-          v-if="item.route"
+          v-if="item.children"
         >
           <router-link
             :to="

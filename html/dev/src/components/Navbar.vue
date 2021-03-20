@@ -25,8 +25,8 @@
       </div>
       <div class="navbar-section">
         <!--------------------------------------------------------->
-        <Menu :menu="menuItems" />
-        <i class="cursor-pointer uil-apps font-xl d-none md:d-block pr-24" :class="[theme.color.primary]" @click="toggleSidebar" />
+        <Menu :menu="menuItems" v-if="hideAtHome" />
+        <i class="cursor-pointer uil-apps font-xl d-none md:d-block pr-24" :class="[theme.color.primary]" @click="toggleSidebar" v-if="hideAtHome" />
         <i class="cursor-pointer font-xl d-block" :class="[theme.color.primary, this.themeState ? 'uil-moon' : 'uil-sun']" @click="toggleTheme" />
         <!--------------------------------------------------------->
       </div>
@@ -45,12 +45,18 @@ export default {
   components: {
     Menu: () => import("@/components/NMenu")
   },
+  computed: {
+    hideAtHome() {
+      if (this.$route.meta.city == "both") {
+        return false;
+      } else {
+        return true;
+      }
+    }
+  },
   methods: {
     goBack: function () {
       return this.$router.go(-1);
-    },
-    changeCity: function () {
-      //console.log(this.$route.meta.city)
     }
   }
 };

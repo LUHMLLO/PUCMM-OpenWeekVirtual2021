@@ -28,7 +28,7 @@
               <img src="http://openweek2021.wh100.pucmm.edu.do/wp-content/uploads/2021/03/banner-1.png" class="w-100 h-100" />
             </div>
             <router-link
-              :to="'/' + $route.params.city + '/auditorio/' + $route.params.city"
+              :to="'/' + $route.params.city + '/auditorio/'"
               class="vw:h-50 m-0 vw:font-lg vw:w-110 d-flex uppercase text-center content-center justify-center items-center font-bold"
             >
               Auditorio

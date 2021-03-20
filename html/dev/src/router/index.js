@@ -21,7 +21,7 @@ const routes = [
     }
   },
   {
-    path: "/santiago/auditorio/:city",
+    path: "/santiago/auditorio/",
     component: () => import(/* webpackChunkName: "auditorio" */ "@/views/Auditorio.vue"),
     meta: {
       name: "Auditorio",
@@ -37,6 +37,14 @@ const routes = [
     }
   },
   {
+    path: "/santiago/tourvirtual/",
+    component: () => import(/* webpackChunkName: "auditorio" */ "@/views/Auditorio.vue"),
+    meta: {
+      name: "Tourvirtual",
+      city: "santiago"
+    }
+  },
+  {
     path: "/santodomingo/exterior/:city",
     component: () => import(/* webpackChunkName: "exterior" */ "@/views/Exterior.vue"),
     meta: {
@@ -45,7 +53,7 @@ const routes = [
     }
   },
   {
-    path: "/santodomingo/auditorio/:city",
+    path: "/santodomingo/auditorio/",
     component: () => import(/* webpackChunkName: "auditorio" */ "@/views/Auditorio.vue"),
     meta: {
       name: "Auditorio",
@@ -57,6 +65,14 @@ const routes = [
     component: () => import(/* webpackChunkName: "facultad" */ "@/views/Facultad.vue"),
     meta: {
       name: "Facultad",
+      city: "santodomingo"
+    }
+  },
+  {
+    path: "/santodomingo/tourvirtual/",
+    component: () => import(/* webpackChunkName: "auditorio" */ "@/views/Auditorio.vue"),
+    meta: {
+      name: "Tourvirtual",
       city: "santodomingo"
     }
   },
