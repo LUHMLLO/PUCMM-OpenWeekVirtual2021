@@ -11,8 +11,8 @@
           <img src="@/assets/Stand/shadow.png" alt="bg" class="contrast opacity-20" />
         </div>
 
-        <div class="vw:w-192 vw:h-108 p-absolute top left vw:mt-180 vw:ml-450 d-flex justify-center bg-black depth-1">
-          <VideoPlayer :VideoSrc="video_1" v-if="video_1"/>
+        <div class="vw:w-192 vw:h-108 p-absolute top left vw:mt-180 vw:ml-450 d-flex justify-center bg-black depth-1" v-if="video">
+          <VideoPlayer :VideoSrc="video" />
         </div>
 
         <div class="vw:w-600 vw:h-50 p-absolute top left vw:mt-59 vw:ml-50 d-flex justify-center">
@@ -87,21 +87,21 @@
             />
             <img :src="banner_1" alt="banner_1" class="w-100 h-100" v-else />
           </div>
-          <div class="w-100 vw:h-40 overflow-hidden border-white-8 border-solid border-w-2 round-4 depth-1 m-auto" v-for="button in 3" :key="button.index">
-            <img
-              src="http://openweek2021.wh100.pucmm.edu.do/wp-content/uploads/2021/03/TEP-31-scaled.jpg"
-              alt="button"
-              class="w-100 h-100"
-            />
+          <div
+            class="w-100 vw:h-40 overflow-hidden border-white-8 border-solid border-w-2 round-4 depth-1 m-auto"
+            v-for="button in 3"
+            :key="button.index"
+          >
+            <img src="http://openweek2021.wh100.pucmm.edu.do/wp-content/uploads/2021/03/TEP-31-scaled.jpg" alt="button" class="w-100 h-100" />
           </div>
         </div>
         <div class="vw:w-130 vw:h-250 p-absolute bottom right vw:mb-34 vw:mr-85 d-flex flex-column flex-between">
-          <div class="w-100 vw:h-40 overflow-hidden border-white-8 border-solid border-w-2 round-4 depth-1 m-auto" v-for="button in 3" :key="button.index">
-            <img
-              src="http://openweek2021.wh100.pucmm.edu.do/wp-content/uploads/2021/03/TEP-31-scaled.jpg"
-              alt="button"
-              class="w-100 h-100"
-            />
+          <div
+            class="w-100 vw:h-40 overflow-hidden border-white-8 border-solid border-w-2 round-4 depth-1 m-auto"
+            v-for="button in 3"
+            :key="button.index"
+          >
+            <img src="http://openweek2021.wh100.pucmm.edu.do/wp-content/uploads/2021/03/TEP-31-scaled.jpg" alt="button" class="w-100 h-100" />
           </div>
           <div class="w-100 vw:h-100 overflow-hidden border-white-8 border-solid border-w-2 round-4 depth-1 m-auto">
             <img
@@ -172,8 +172,17 @@ export default {
     logo() {
       return this.stand.acf.logo;
     },
-    video_1() {
-      return this.stand.acf.video_1;
+    video() {
+      let video = false;
+      switch (this.$route.meta.city) {
+        case "santiago":
+          video = this.stand.acf.video_1;
+          break;
+        case "santodomingo":
+          video = this.stand.acf.video_2;
+          break;
+      }
+      return video;
     },
     banner_1() {
       return this.stand.acf.banner_1;
