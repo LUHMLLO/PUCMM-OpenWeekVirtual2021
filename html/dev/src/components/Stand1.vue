@@ -12,7 +12,7 @@
         </div>
 
         <div class="vw:w-192 vw:h-108 p-absolute top left vw:mt-180 vw:ml-450 d-flex justify-center bg-black depth-1">
-          <VideoPlayer />
+          <VideoPlayer :VideoSrc="video_1" v-if="video_1"/>
         </div>
 
         <div class="vw:w-600 vw:h-50 p-absolute top left vw:mt-59 vw:ml-50 d-flex justify-center">
@@ -161,8 +161,8 @@ export default {
     logo() {
       return this.stand.acf.logo;
     },
-    video() {
-      return this.stand.acf.video;
+    video_1() {
+      return this.stand.acf.video_1;
     },
     banner_1() {
       return this.stand.acf.banner_1;

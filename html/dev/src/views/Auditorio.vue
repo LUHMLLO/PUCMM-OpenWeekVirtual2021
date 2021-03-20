@@ -17,7 +17,7 @@
         </div>
 
         <div class="vw:w-500 vw:h-281 p-absolute inset m-auto d-flex justify-center bg-black depth-1">
-          <VideoPlayer />
+          <VideoPlayer :VideoSrc="getVideo.video" v-if="getVideo" />
         </div>
       </div>
     </div>
@@ -30,6 +30,49 @@ import videoplayer from "@/components/VideoPlayer";
 export default {
   components: {
     VideoPlayer: videoplayer
+  },
+  data() {
+    return {
+      videourl: ""
+    };
+  },
+  mounted() {
+    this.fetchEverything();
+  },
+  computed: {
+    getCity() {
+      return this.$route.meta.city;
+    },
+    getVideo() {
+      return this.videourl;
+    }
+  },
+  methods: {
+    getVideoByCity: async function () {
+      await this.$axios
+        .get(`http://openweek2021.wh100.pucmm.edu.do/wp-json/wp/v2/auditorios`)
+        .then((auditorio) => {
+          switch (this.$route.meta.city) {
+            case "santiago":
+              this.videourl = auditorio.data[1].acf;
+              break;
+            case "santodomingo":
+              this.videourl = auditorio.data[0].acf;
+              break;
+          }
+          //console.log(this.videourl);
+        })
+        .catch(console.log);
+    },
+    fetchEverything: async function () {
+      this.videourl = "";
+      await this.getVideoByCity();
+    }
+  },
+  beforeRouteEnter(to, from, next) {
+    next((vm) => {
+      vm.fetchEverything();
+    });
   }
 };
 </script>

@@ -46,8 +46,7 @@ export default {
         },
         {
           name: "Tour Virtual",
-          route: "/tourvirtual",
-          children: [{ name: "Campus de Santiago" }, { name: "Campus de Santo Domingo" }]
+          route: "/tourvirtual"
         },
         {
           name: "Módulos Informativos",
@@ -64,8 +63,7 @@ export default {
         },
         {
           name: "Auditorio",
-          route: "/auditorio/",
-          children: [{ name: "Campus de Santiago" }, { name: "Campus de Santo Domingo" }]
+          route: "/auditorio/"
         }
       ]
     };

@@ -17,14 +17,13 @@
 <script>
 export default {
   props: {
-    VideoUrl: {
-      type: String,
-      default: "https://www.youtube.com/watch?v=UA20rUfn7Pw"
+    VideoSrc: {
+      type: String
     }
   },
   computed: {
     getVideoID() {
-      return this.youtube_parser(this.VideoUrl);
+      return this.youtube_parser(this.VideoSrc);
     }
   },
   methods: {

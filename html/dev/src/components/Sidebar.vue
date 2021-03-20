@@ -29,6 +29,8 @@
           <div class="d-block p-8" @click="toggleSidebar" v-for="(child, index) in item.children" :key="index">
             <router-link
               :to="
+                '/' +
+                $route.meta.city +
                 item.route +
                 child.name
                   .normalize('NFD')

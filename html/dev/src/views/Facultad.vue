@@ -36,7 +36,7 @@
                   </div>
 
                   <div
-                    class="cursor-pointer depth-1 vw:w-20 vw:h-20 p-absolute bottom left vw:mb-24 vw:ml-62 overflow-hidden border-white-8 border-solid border-w-1 round-3 depth-1 bg-white"
+                    class="cursor-pointer depth-1 vw:w-20 vw:h-20 p-absolute bottom left vw:mb-26 vw:ml-61 overflow-hidden border-white-8 border-solid border-w-1 round-3 depth-1 bg-white"
                   >
                     <div class="image-wrapper h-100">
                       <img :src="carrera.acf.logo" alt="carrera" />
@@ -105,6 +105,7 @@ export default {
     };
   },
   async mounted() {
+    //console.log(this.$route.meta.city)
     await this.fetchEverything();
   },
   computed: {
