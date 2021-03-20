@@ -26,52 +26,27 @@
         </div>
 
         <div class="vw:w-190 vw:h-20 p-absolute bottom left vw:mb-105 vw:ml-450 d-flex justify-center overflow-hidden">
-          <a :href="'mailto:' + this.mail_1" class="vw:w-20 vw:h-20 d-inline-flex justify-center m-x-4" v-if="this.mail_1">
+          <a :href="'mailto:' + this.mail" class="vw:w-20 vw:h-20 d-inline-flex justify-center m-x-4" v-if="this.mail">
             <div class="image-wrapper">
               <img src="@/assets/Extras/icon_mail.png" alt="social" />
             </div>
           </a>
-          <a :href="'mailto:' + this.mail_2" class="vw:w-20 vw:h-20 d-inline-flex justify-center m-x-4" v-if="this.mail_2">
-            <div class="image-wrapper">
-              <img src="@/assets/Extras/icon_mail.png" alt="social" />
-            </div>
-          </a>
-          <a :href="this.facebook_1" target="_blank" class="vw:w-20 vw:h-20 d-inline-flex justify-center m-x-4" v-if="this.facebook_1">
+          <a :href="this.facebook" target="_blank" class="vw:w-20 vw:h-20 d-inline-flex justify-center m-x-4" v-if="this.facebook">
             <div class="image-wrapper">
               <img src="@/assets/Extras/icon_facebook.png" alt="social" />
             </div>
           </a>
-          <a :href="this.facebook_2" target="_blank" class="vw:w-20 vw:h-20 d-inline-flex justify-center m-x-4" v-if="this.facebook_2">
-            <div class="image-wrapper">
-              <img src="@/assets/Extras/icon_facebook.png" alt="social" />
-            </div>
-          </a>
-          <a :href="this.instagram_1" target="_blank" class="vw:w-20 vw:h-20 d-inline-flex justify-center m-x-4" v-if="this.instagram_1">
+          <a :href="this.instagram" target="_blank" class="vw:w-20 vw:h-20 d-inline-flex justify-center m-x-4" v-if="this.instagram">
             <div class="image-wrapper">
               <img src="@/assets/Extras/icon_instagram.png" alt="social" />
             </div>
           </a>
-          <a :href="this.instagram_2" target="_blank" class="vw:w-20 vw:h-20 d-inline-flex justify-center m-x-4" v-if="this.instagram_2">
-            <div class="image-wrapper">
-              <img src="@/assets/Extras/icon_instagram.png" alt="social" />
-            </div>
-          </a>
-          <a :href="this.twitter_1" target="_blank" class="vw:w-20 vw:h-20 d-inline-flex justify-center m-x-4" v-if="this.twitter_1">
+          <a :href="this.twitter" target="_blank" class="vw:w-20 vw:h-20 d-inline-flex justify-center m-x-4" v-if="this.twitter">
             <div class="image-wrapper">
               <img src="@/assets/Extras/icon_twitter.png" alt="social" />
             </div>
           </a>
-          <a :href="this.twitter_2" target="_blank" class="vw:w-20 vw:h-20 d-inline-flex justify-center m-x-4" v-if="this.twitter_2">
-            <div class="image-wrapper">
-              <img src="@/assets/Extras/icon_twitter.png" alt="social" />
-            </div>
-          </a>
-          <a :href="this.youtube_1" target="_blank" class="vw:w-20 vw:h-20 d-inline-flex justify-center m-x-4" v-if="this.youtube_1">
-            <div class="image-wrapper">
-              <img src="@/assets/Extras/icon_youtube.png" alt="social" />
-            </div>
-          </a>
-          <a :href="this.youtube_2" target="_blank" class="vw:w-20 vw:h-20 d-inline-flex justify-center m-x-4" v-if="this.youtube_2">
+          <a :href="this.youtube" target="_blank" class="vw:w-20 vw:h-20 d-inline-flex justify-center m-x-4" v-if="this.youtube">
             <div class="image-wrapper">
               <img src="@/assets/Extras/icon_youtube.png" alt="social" />
             </div>
@@ -172,6 +147,12 @@ export default {
     logo() {
       return this.stand.acf.logo;
     },
+    banner_1() {
+      return this.stand.acf.banner_1;
+    },
+    banner_2() {
+      return this.stand.acf.banner_2;
+    },
     video() {
       let video = false;
       switch (this.$route.meta.city) {
@@ -184,41 +165,65 @@ export default {
       }
       return video;
     },
-    banner_1() {
-      return this.stand.acf.banner_1;
+    mail() {
+      let mail = false;
+      switch (this.$route.meta.city) {
+        case "santiago":
+          mail = this.stand.acf.correo_1;
+          break;
+        case "santodomingo":
+          mail = this.stand.acf.correo_2;
+          break;
+      }
+      return mail;
     },
-    banner_2() {
-      return this.stand.acf.banner_2;
+    facebook() {
+      let facebook = false;
+      switch (this.$route.meta.city) {
+        case "santiago":
+          facebook = this.stand.acf.facebook_1;
+          break;
+        case "santodomingo":
+          facebook = this.stand.acf.facebook_2;
+          break;
+      }
+      return facebook;
     },
-    mail_1() {
-      return this.stand.acf.correo_1;
+    instagram() {
+      let instagram = false;
+      switch (this.$route.meta.city) {
+        case "santiago":
+          instagram = this.stand.acf.instagram_1;
+          break;
+        case "santodomingo":
+          instagram = this.stand.acf.instagram_2;
+          break;
+      }
+      return instagram;
     },
-    facebook_1() {
-      return this.stand.acf.facebook_1;
+    twitter() {
+      let twitter = false;
+      switch (this.$route.meta.city) {
+        case "santiago":
+          twitter = this.stand.acf.twitter_1;
+          break;
+        case "santodomingo":
+          twitter = this.stand.acf.twitter_2;
+          break;
+      }
+      return twitter;
     },
-    instagram_1() {
-      return this.stand.acf.instagram_1;
-    },
-    twitter_1() {
-      return this.stand.acf.twitter_1;
-    },
-    youtube_1() {
-      return this.stand.acf.youtube_1;
-    },
-    mail_2() {
-      return this.stand.acf.correo_2;
-    },
-    facebook_2() {
-      return this.stand.acf.facebook_2;
-    },
-    instagram_2() {
-      return this.stand.acf.instagram_2;
-    },
-    twitter_2() {
-      return this.stand.acf.twitter_2;
-    },
-    youtube_2() {
-      return this.stand.acf.youtube_2;
+    youtube() {
+      let youtube = false;
+      switch (this.$route.meta.city) {
+        case "santiago":
+          youtube = this.stand.acf.youtube_1;
+          break;
+        case "santodomingo":
+          youtube = this.stand.acf.youtube_2;
+          break;
+      }
+      return youtube;
     },
     pdfs() {
       let pdf_array = [];
