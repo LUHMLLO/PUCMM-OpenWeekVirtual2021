@@ -45,7 +45,7 @@ const routes = [
     }
   },
   {
-    path: "/santodomingo/exterior/:city",
+    path: "/santodomingo/exterior/",
     component: () => import(/* webpackChunkName: "exterior" */ "@/views/Exterior.vue"),
     meta: {
       name: "Exterior",
