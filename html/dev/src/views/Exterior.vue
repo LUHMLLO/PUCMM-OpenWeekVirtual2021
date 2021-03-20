@@ -20,7 +20,7 @@
           <div
             class="color-baby-powder depth-1 p-absolute top inset m-auto vw:h-172 vw:w-110 vw:mt-3 d-flex flex-column content-center justify-center items-center"
           >
-            <div class="w-100 h-100 p-absolute inset image-overlay-3 image-blur-12 bg-blue-darken-7">
+            <div class="w-100 h-100 p-absolute inset image-overlay-3 image-blur-12 bg-blue-darken-4">
               <img src="http://openweek2021.wh100.pucmm.edu.do/wp-content/uploads/2021/03/banner-1.png" class="w-100 h-100" />
             </div>
             <router-link
