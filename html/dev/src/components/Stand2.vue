@@ -54,11 +54,7 @@
         </div>
         <!----------------------------------------------------------------->
         <div class="vw:w-116 vw:h-260 p-absolute bottom left vw:mb-30 vw:ml-40 d-flex flex-column flex-between">
-          <a
-            :href="banner_1_url"
-            target="_blank"
-            class="w-100 vw:h-80 overflow-hidden border-white-8 border-solid border-w-2 round-4 depth-1 m-auto"
-          >
+          <a :href="banner_1_url" target="_blank" class="w-100 vw:h-80 overflow-hidden border-white-8 border-solid border-w-2 round-4 depth-1 m-auto">
             <img
               src="http://openweek2021.wh100.pucmm.edu.do/wp-content/uploads/2021/03/arte-general-scaled.jpg"
               alt="banner_1"
@@ -67,22 +63,25 @@
             />
             <img :src="banner_1" alt="banner_1" class="w-100 h-100" v-else />
           </a>
-          <div
+          <a
+            :href="button.url"
+            target="_blank"
             class="w-100 vw:h-30 overflow-hidden border-white-8 border-solid border-w-2 round-4 depth-1 m-auto"
             v-for="button in banners_botones_1_5"
             :key="button.index"
           >
-            <img :src="button" alt="button" class="w-100 h-100" />
-          </div>
+            <img :src="button.img" alt="button" class="w-100 h-100" />
+          </a>
         </div>
         <div class="vw:w-116 vw:h-260 p-absolute bottom right vw:mb-30 vw:mr-90 d-flex flex-column flex-between">
-          <div
+          <a
+            :href="button.url"
             class="w-100 vw:h-30 overflow-hidden border-white-8 border-solid border-w-2 round-4 depth-1 m-auto"
             v-for="button in banners_botones_6_10"
             :key="button.index"
           >
-            <img :src="button" alt="button" class="w-100 h-100" />
-          </div>
+            <img :src="button.img" alt="button" class="w-100 h-100" />
+          </a>
           <a
             :href="banner_2_url"
             target="_blank"
@@ -308,38 +307,68 @@ export default {
     banners_botones_1_5() {
       let banners_botones = [];
       if (this.stand.acf.boton_banner_1) {
-        banners_botones.push(this.stand.acf.boton_banner_1);
+        banners_botones.push({
+          img: this.stand.acf.boton_banner_1,
+          url: this.stand.acf.boton_banner_1_enlace
+        });
       }
       if (this.stand.acf.boton_banner_2) {
-        banners_botones.push(this.stand.acf.boton_banner_2);
+        banners_botones.push({
+          img: this.stand.acf.boton_banner_2,
+          url: this.stand.acf.boton_banner_2_enlace
+        });
       }
       if (this.stand.acf.boton_banner_3) {
-        banners_botones.push(this.stand.acf.boton_banner_3);
+        banners_botones.push({
+          img: this.stand.acf.boton_banner_3,
+          url: this.stand.acf.boton_banner_3_enlace
+        });
       }
       if (this.stand.acf.boton_banner_4) {
-        banners_botones.push(this.stand.acf.boton_banner_4);
+        banners_botones.push({
+          img: this.stand.acf.boton_banner_4,
+          url: this.stand.acf.boton_banner_4_enlace
+        });
       }
       if (this.stand.acf.boton_banner_5) {
-        banners_botones.push(this.stand.acf.boton_banner_5);
+        banners_botones.push({
+          img: this.stand.acf.boton_banner_5,
+          url: this.stand.acf.boton_banner_5_enlace
+        });
       }
       return banners_botones;
     },
     banners_botones_6_10() {
       let banners_botones = [];
       if (this.stand.acf.boton_banner_6) {
-        banners_botones.push(this.stand.acf.boton_banner_6);
+        banners_botones.push({
+          img: this.stand.acf.boton_banner_6,
+          url: this.stand.acf.boton_banner_6_enlace
+        });
       }
       if (this.stand.acf.boton_banner_7) {
-        banners_botones.push(this.stand.acf.boton_banner_7);
+        banners_botones.push({
+          img: this.stand.acf.boton_banner_7,
+          url: this.stand.acf.boton_banner_7_enlace
+        });
       }
       if (this.stand.acf.boton_banner_8) {
-        banners_botones.push(this.stand.acf.boton_banner_8);
+        banners_botones.push({
+          img: this.stand.acf.boton_banner_8,
+          url: this.stand.acf.boton_banner_8_enlace
+        });
       }
       if (this.stand.acf.boton_banner_9) {
-        banners_botones.push(this.stand.acf.boton_banner_9);
+        banners_botones.push({
+          img: this.stand.acf.boton_banner_9,
+          url: this.stand.acf.boton_banner_9_enlace
+        });
       }
       if (this.stand.acf.boton_banner_10) {
-        banners_botones.push(this.stand.acf.boton_banner_10);
+        banners_botones.push({
+          img: this.stand.acf.boton_banner_10,
+          url: this.stand.acf.boton_banner_10_enlace
+        });
       }
       return banners_botones;
     }
