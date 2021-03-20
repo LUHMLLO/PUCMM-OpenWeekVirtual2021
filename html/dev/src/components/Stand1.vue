@@ -11,8 +11,8 @@
           <img src="@/assets/Stand/shadow.png" alt="bg" class="contrast opacity-20" />
         </div>
 
-        <div class="vw:w-192 vw:h-108 p-absolute top left vw:mt-180 vw:ml-450 d-flex justify-center bg-black depth-1" v-if="video">
-          <VideoPlayer :VideoSrc="video" />
+        <div class="vw:w-192 vw:h-108 p-absolute top left vw:mt-180 vw:ml-450 d-flex justify-center bg-black depth-1" v-if="video_1">
+          <VideoPlayer :VideoSrc="video_1" />
         </div>
 
         <div class="vw:w-600 vw:h-50 p-absolute top left vw:mt-59 vw:ml-50 d-flex justify-center">
@@ -173,14 +173,26 @@ export default {
     banner_2_url() {
       return this.stand.acf.enlace_banner_2;
     },
-    video() {
+    video_1() {
       let video = false;
       switch (this.$route.meta.city) {
         case "santiago":
-          video = this.stand.acf.video_1;
+          video = this.stand.acf.video_1_1;
           break;
         case "santodomingo":
-          video = this.stand.acf.video_2;
+          video = this.stand.acf.video_1_1;
+          break;
+      }
+      return video;
+    },
+    video_2() {
+      let video = false;
+      switch (this.$route.meta.city) {
+        case "santiago":
+          video = this.stand.acf.video_1_2;
+          break;
+        case "santodomingo":
+          video = this.stand.acf.video_2_2;
           break;
       }
       return video;
