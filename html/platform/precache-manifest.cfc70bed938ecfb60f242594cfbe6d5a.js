@@ -4,11 +4,11 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/.htaccess"
   },
   {
-    "revision": "2107ee5010892875a528",
+    "revision": "76f0ea674ed6b9880655",
     "url": "/platform/css/app.1ba08c06.css"
   },
   {
-    "revision": "2107ee5010892875a528",
+    "revision": "76f0ea674ed6b9880655",
     "url": "/platform/css/app.1ba08c06.css.map"
   },
   {
@@ -96,16 +96,16 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/img/stand.5333f26d.jpg"
   },
   {
-    "revision": "770c90905a3688e1196bf0e58e509e3c",
+    "revision": "03388729a86d8b795e725ea7b5fc75a7",
     "url": "/platform/index.html"
   },
   {
-    "revision": "2107ee5010892875a528",
-    "url": "/platform/js/app.07729a72.js"
+    "revision": "76f0ea674ed6b9880655",
+    "url": "/platform/js/app.9436a871.js"
   },
   {
-    "revision": "2107ee5010892875a528",
-    "url": "/platform/js/app.07729a72.js.map"
+    "revision": "76f0ea674ed6b9880655",
+    "url": "/platform/js/app.9436a871.js.map"
   },
   {
     "revision": "fe867f641380508e06e7",

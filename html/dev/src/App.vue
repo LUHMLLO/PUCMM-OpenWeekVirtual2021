@@ -40,6 +40,10 @@ export default {
     return {
       menuItems: [
         {
+          name: "Lobby",
+          route: "/exterior"
+        },
+        {
           name: "Programa",
           route: "/programa",
           children: [{ name: "General" }, { name: "Lunes" }, { name: "Martes" }, { name: "Miércoles" }, { name: "Jueves" }, { name: "Viernes" }]
