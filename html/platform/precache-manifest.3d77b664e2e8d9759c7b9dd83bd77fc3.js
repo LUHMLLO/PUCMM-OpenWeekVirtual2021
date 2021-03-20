@@ -4,11 +4,11 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/.htaccess"
   },
   {
-    "revision": "76f0ea674ed6b9880655",
+    "revision": "319ac6ba2b90d47f83b1",
     "url": "/platform/css/app.1ba08c06.css"
   },
   {
-    "revision": "76f0ea674ed6b9880655",
+    "revision": "319ac6ba2b90d47f83b1",
     "url": "/platform/css/app.1ba08c06.css.map"
   },
   {
@@ -20,11 +20,11 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/css/facultad.09031519.css.map"
   },
   {
-    "revision": "39b68977d704dce9f784",
+    "revision": "e54cc5d608c438ec2648",
     "url": "/platform/css/home.393da3c5.css"
   },
   {
-    "revision": "39b68977d704dce9f784",
+    "revision": "e54cc5d608c438ec2648",
     "url": "/platform/css/home.393da3c5.css.map"
   },
   {
@@ -96,16 +96,16 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/img/stand.5333f26d.jpg"
   },
   {
-    "revision": "03388729a86d8b795e725ea7b5fc75a7",
+    "revision": "9685a010f4488e072fa87cf16cbbde51",
     "url": "/platform/index.html"
   },
   {
-    "revision": "76f0ea674ed6b9880655",
-    "url": "/platform/js/app.9436a871.js"
+    "revision": "319ac6ba2b90d47f83b1",
+    "url": "/platform/js/app.9daf2f31.js"
   },
   {
-    "revision": "76f0ea674ed6b9880655",
-    "url": "/platform/js/app.9436a871.js.map"
+    "revision": "319ac6ba2b90d47f83b1",
+    "url": "/platform/js/app.9daf2f31.js.map"
   },
   {
     "revision": "fe867f641380508e06e7",
@@ -180,12 +180,12 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/js/facultad.7b622d8b.js.map"
   },
   {
-    "revision": "39b68977d704dce9f784",
-    "url": "/platform/js/home.486a4b04.js"
+    "revision": "e54cc5d608c438ec2648",
+    "url": "/platform/js/home.4d43098a.js"
   },
   {
-    "revision": "39b68977d704dce9f784",
-    "url": "/platform/js/home.486a4b04.js.map"
+    "revision": "e54cc5d608c438ec2648",
+    "url": "/platform/js/home.4d43098a.js.map"
   },
   {
     "revision": "e3f1f84d23cf0497eeb1b96f70368b5e",

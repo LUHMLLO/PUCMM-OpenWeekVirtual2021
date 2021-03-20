@@ -13,7 +13,7 @@ const routes = [
     }
   },
   {
-    path: "/santiago/exterior/:city",
+    path: "/santiago/exterior/",
     component: () => import(/* webpackChunkName: "exterior" */ "@/views/Exterior.vue"),
     meta: {
       name: "Exterior",
