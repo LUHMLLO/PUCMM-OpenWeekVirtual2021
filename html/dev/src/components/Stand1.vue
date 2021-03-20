@@ -101,6 +101,9 @@
             @click="toggle_PDF_Modal"
           >
             <div class="row overflow-hidden w-80 h-80 m-auto">
+              <div class="col-12 p-0">
+                <h5 class="vw:font-base mt-0 vw:mb-4 color-white-powder">Brochures</h5>
+              </div>
               <div class="col-3 p-0" v-for="pdf in pdfs" :key="pdf.index">
                 <div class="image-wrapper round-4 depth-1 overflow-hidden">
                   <img src="../assets/Extras/icon_pdf.png" alt="" />
