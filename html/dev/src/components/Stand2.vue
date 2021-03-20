@@ -110,10 +110,22 @@
       <div class="vw:w-500 vw:h-340 depth-6-grey-darken-4 m-auto" :class="theme.background.primary">
         <div class="row offset-x-16 h-100 overflow-hidden overflow-y-scroll scroll-contain scrollbar-none" :class="[theme.background.secondary]">
           <div class="col-4" v-for="pdf in pdfs" :key="pdf.index">
-            <div class="cursor-pointer" @click="expand_PDF(pdf)">
-              <object :data="pdf" type="application/pdf" class="w-100 h-100 overflow-hidden" style="object-fit: cover; pointer-events: none">
-                <embed :src="pdf" type="application/pdf" class="w-100 h-100 overflow-hidden" style="object-fit: cover; pointer-events: none" />
-              </object>
+            <div class="cursor-pointer w-100 h-100 overflow-hidden" @click="expand_PDF(pdf)">
+              <div class="cursor-pointer w-100 h-100 overflow-hidden" style="object-fit: cover; pointer-events: none !important">
+                <object
+                  :data="pdf"
+                  type="application/pdf"
+                  class="w-100 h-100 overflow-hidden"
+                  style="object-fit: cover; pointer-events: none !important"
+                >
+                  <embed
+                    :src="pdf"
+                    type="application/pdf"
+                    class="w-100 h-100 overflow-hidden"
+                    style="object-fit: cover; pointer-events: none !important"
+                  />
+                </object>
+              </div>
             </div>
           </div>
         </div>
