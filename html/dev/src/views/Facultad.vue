@@ -204,12 +204,23 @@ export default {
         }
       }
     },
+    removeMarkedStands: function () {
+      for (let carrera of this.carreras) {
+        console.log(carrera);
+        if (carrera.acf.campus) {
+          if (carrera.acf.campus != "" && carrera.acf.campus.toLowerCase() != this.$route.meta.city) {
+            this.carreras.splice(carrera);
+          }
+        }
+      }
+    },
     fetchEverything: async function () {
       this.selected_stand = "";
       this.stands = [];
       this.carreras = [];
       await this.facultadBySlug();
-      this.carrerasByCategoryID();
+      await this.carrerasByCategoryID();
+      this.removeMarkedStands();
     },
     setStand: function (carrera) {
       //console.log(carrera);
