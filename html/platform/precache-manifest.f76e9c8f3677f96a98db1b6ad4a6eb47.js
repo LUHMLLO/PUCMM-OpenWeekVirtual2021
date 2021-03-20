@@ -4,20 +4,20 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/.htaccess"
   },
   {
-    "revision": "3f1cc1ad401d37cabf08",
+    "revision": "97796bea15f653827a77",
     "url": "/platform/css/app.1ba08c06.css"
   },
   {
-    "revision": "3f1cc1ad401d37cabf08",
+    "revision": "97796bea15f653827a77",
     "url": "/platform/css/app.1ba08c06.css.map"
   },
   {
-    "revision": "23d6d5e10d6c8f1e3196",
-    "url": "/platform/css/facultad.68c8d038.css"
+    "revision": "f91bf60cb43c8b534e4b",
+    "url": "/platform/css/facultad.e0f7e216.css"
   },
   {
-    "revision": "23d6d5e10d6c8f1e3196",
-    "url": "/platform/css/facultad.68c8d038.css.map"
+    "revision": "f91bf60cb43c8b534e4b",
+    "url": "/platform/css/facultad.e0f7e216.css.map"
   },
   {
     "revision": "e54cc5d608c438ec2648",
@@ -56,10 +56,6 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/img/icon_instagram.48368116.png"
   },
   {
-    "revision": "b77190863ac6c0ee5b91e19100ddabe5",
-    "url": "/platform/img/icon_mail.b7719086.png"
-  },
-  {
     "revision": "68e87c231db681b217e2cacaf2ac04e2",
     "url": "/platform/img/icon_twitter.68e87c23.png"
   },
@@ -96,16 +92,16 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/img/stand.5333f26d.jpg"
   },
   {
-    "revision": "67f375cf2cc0944a9e7bd4f9edf71e47",
+    "revision": "4753dba857bfa5f054ce63066776250c",
     "url": "/platform/index.html"
   },
   {
-    "revision": "3f1cc1ad401d37cabf08",
-    "url": "/platform/js/app.1f4eb71a.js"
+    "revision": "97796bea15f653827a77",
+    "url": "/platform/js/app.7a2caa7d.js"
   },
   {
-    "revision": "3f1cc1ad401d37cabf08",
-    "url": "/platform/js/app.1f4eb71a.js.map"
+    "revision": "97796bea15f653827a77",
+    "url": "/platform/js/app.7a2caa7d.js.map"
   },
   {
     "revision": "fe867f641380508e06e7",
@@ -172,12 +168,12 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/js/exterior.a9bd1247.js.map"
   },
   {
-    "revision": "23d6d5e10d6c8f1e3196",
-    "url": "/platform/js/facultad.e1d7bc35.js"
+    "revision": "f91bf60cb43c8b534e4b",
+    "url": "/platform/js/facultad.84dd5d75.js"
   },
   {
-    "revision": "23d6d5e10d6c8f1e3196",
-    "url": "/platform/js/facultad.e1d7bc35.js.map"
+    "revision": "f91bf60cb43c8b534e4b",
+    "url": "/platform/js/facultad.84dd5d75.js.map"
   },
   {
     "revision": "e54cc5d608c438ec2648",

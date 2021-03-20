@@ -11,9 +11,27 @@
           <img src="@/assets/Stand/shadow.png" alt="bg" class="contrast opacity-20" />
         </div>
 
-        <div class="vw:w-192 vw:h-108 p-absolute top left vw:mt-180 vw:ml-450 d-flex justify-center bg-black depth-1" v-if="video_1">
-          <VideoPlayer :VideoSrc="video_1" />
+        <!----------------------------------------------------------------->
+        <div class="vw:w-192 vw:h-108 p-absolute top left vw:mt-180 vw:ml-450 d-flex justify-center bg-black depth-1" v-if="video_1 || video_2">
+          <div class="inset p-absolute w-100 h-100 cursor-pointer z-index-10" @click="toggleVideoPlayerModal" />
+          <VideoPlayer :VideoSrc="video_1" v-if="video_1" style="pointer-events: none !important" />
+          <VideoPlayer :VideoSrc="video_2" v-if="video_2" style="pointer-events: none !important" />
         </div>
+        <!----------------------------------------------------------------->
+        <div class="p-absolute inset w-100 h-100 d-flex justify-center z-index-10" v-if="videoPlayerModal">
+          <div class="cursor-pointer w-100 h-100 bg-black-fade-8 p-absolute inset" @click="toggleVideoPlayerModal" />
+          <div class="vw:w-800 vw:h-240 depth-6-grey-darken-4 m-auto" :class="theme.background.primary">
+            <div class="row justify-center content-center">
+              <div class="col-6 vw:h-240 m-auto" v-if="video_1">
+                <VideoPlayer :VideoSrc="video_1" />
+              </div>
+              <div class="col-6 vw:h-240 m-auto" v-if="video_2">
+                <VideoPlayer :VideoSrc="video_2" />
+              </div>
+            </div>
+          </div>
+        </div>
+        <!----------------------------------------------------------------->
 
         <div class="vw:w-600 vw:h-50 p-absolute top left vw:mt-59 vw:ml-50 d-flex justify-center">
           <h1 class="m-auto vw:font-2xl uppercase color-baby-powder">{{ titulo }}</h1>
@@ -151,7 +169,8 @@ export default {
       toggle: false,
       showPdfModal: false,
       showExpandedPdfModal: false,
-      expandedPDF: false
+      expandedPDF: false,
+      videoPlayerModal: false
     };
   },
   computed: {
@@ -307,6 +326,9 @@ export default {
     toggle_expandedPDF_Modal: function () {
       this.expandedPDF = "";
       this.showExpandedPdfModal = false;
+    },
+    toggleVideoPlayerModal: function () {
+      this.videoPlayerModal = !this.videoPlayerModal;
     },
     expand_PDF: function (pdf) {
       this.showPdfModal = !this.showPdfModal;
