@@ -24,8 +24,11 @@
       </div>
 
       <li class="w-100 m-y-auto text-left" v-for="(item, index) in menuItems" :key="index">
-        <h6 class="font-md font-bold uppercase mb-16" :class="[theme.color.primary]">{{ item.name }}</h6>
-        <div class="d-flex flex-column p-y-8">
+        <router-link :to="'/' + $route.meta.city + item.route" class="font-md font-bold uppercase mb-16" v-if="!item.children">
+          {{ item.name }}
+        </router-link>
+        <h6 class="font-md font-bold uppercase mb-16" :class="[theme.color.primary]" v-if="item.children">{{ item.name }}</h6>
+        <div class="d-flex flex-column p-y-8" v-if="item.children">
           <div class="d-block p-8" @click="toggleSidebar" v-for="(child, index) in item.children" :key="index">
             <router-link
               :to="

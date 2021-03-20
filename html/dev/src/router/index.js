@@ -38,7 +38,7 @@ const routes = [
   },
   {
     path: "/santiago/tourvirtual/",
-    component: () => import(/* webpackChunkName: "auditorio" */ "@/views/Auditorio.vue"),
+    component: () => import(/* webpackChunkName: "auditorio" */ "@/views/Tourvirtual.vue"),
     meta: {
       name: "Tourvirtual",
       city: "santiago"
@@ -70,7 +70,7 @@ const routes = [
   },
   {
     path: "/santodomingo/tourvirtual/",
-    component: () => import(/* webpackChunkName: "auditorio" */ "@/views/Auditorio.vue"),
+    component: () => import(/* webpackChunkName: "auditorio" */ "@/views/Tourvirtual.vue"),
     meta: {
       name: "Tourvirtual",
       city: "santodomingo"
