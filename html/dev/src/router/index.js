@@ -6,24 +6,60 @@ Vue.use(VueRouter);
 const routes = [
   {
     path: "/",
-    name: "Home",
-    component: () => import(/* webpackChunkName: "home" */ "@/views/Home.vue")
+    component: () => import(/* webpackChunkName: "home" */ "@/views/Home.vue"),
+    meta: {
+      name: "Home",
+      city: "both"
+    }
   },
   {
-    path: "/exterior/:city",
-    name: "Exterior",
-    component: () => import(/* webpackChunkName: "exterior" */ "@/views/Exterior.vue")
+    path: "/santiago/exterior/:city",
+    component: () => import(/* webpackChunkName: "exterior" */ "@/views/Exterior.vue"),
+    meta: {
+      name: "Exterior",
+      city: "santiago"
+    }
   },
   {
-    path: "/auditorio/:city",
-    name: "Auditorio",
-    component: () => import(/* webpackChunkName: "auditorio" */ "@/views/Auditorio.vue")
+    path: "/santiago/auditorio/:city",
+    component: () => import(/* webpackChunkName: "auditorio" */ "@/views/Auditorio.vue"),
+    meta: {
+      name: "Auditorio",
+      city: "santiago"
+    }
   },
   {
-    path: "/facultad/:facultad",
-    name: "Facultad",
-    component: () => import(/* webpackChunkName: "facultad" */ "@/views/Facultad.vue")
-  }
+    path: "/santiago/facultad/:facultad",
+    component: () => import(/* webpackChunkName: "facultad" */ "@/views/Facultad.vue"),
+    meta: {
+      name: "Facultad",
+      city: "santiago"
+    }
+  },
+  {
+    path: "/santodomingo/exterior/:city",
+    component: () => import(/* webpackChunkName: "exterior" */ "@/views/Exterior.vue"),
+    meta: {
+      name: "Exterior",
+      city: "santodomingo"
+    }
+  },
+  {
+    path: "/santodomingo/auditorio/:city",
+    component: () => import(/* webpackChunkName: "auditorio" */ "@/views/Auditorio.vue"),
+    meta: {
+      name: "Auditorio",
+      city: "santodomingo"
+    }
+  },
+  {
+    path: "/santodomingo/facultad/:facultad",
+    component: () => import(/* webpackChunkName: "facultad" */ "@/views/Facultad.vue"),
+    meta: {
+      name: "Facultad",
+      city: "santodomingo"
+    }
+  },
 ];
 
 const router = new VueRouter({

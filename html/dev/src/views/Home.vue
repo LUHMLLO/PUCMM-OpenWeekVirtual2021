@@ -10,7 +10,7 @@
           <!----------------------------------------------------------------->
           <div class="width-320 p-16" v-for="(city, index) in cities" :key="index">
             <!----------------------------------------------------------------->
-            <router-link :to="'/exterior/' + city.name.replace(/[, ]+/g, '').toLowerCase()" class="d-flex w-100 h-100 flex-grow-1">
+            <router-link :to="'/'+city.name.replace(/[, ]+/g, '').toLowerCase()+'/exterior/' + city.name.replace(/[, ]+/g, '').toLowerCase()" class="d-flex w-100 h-100 flex-grow-1">
               <!----------------------------------------------------------------->
               <div class="width-64 heihgt-64 m-auto ml-0 overflow-hidden round-7 z-index-8 depth-1-grey-darken-4" :class="[theme.background.accent]">
                 <div class="image-wrapper h-100 w-100">

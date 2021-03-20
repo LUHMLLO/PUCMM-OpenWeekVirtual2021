@@ -28,7 +28,7 @@
               <img src="http://openweek2021.wh100.pucmm.edu.do/wp-content/uploads/2021/03/banner-1.png" class="w-100 h-100" />
             </div>
             <router-link
-              :to="'/auditorio/' + $route.params.city"
+              :to="'/'+$route.params.city+'/auditorio/' + $route.params.city"
               class="vw:h-50 m-0 vw:font-lg vw:w-110 d-flex uppercase text-center content-center justify-center items-center font-bold"
             >
               Auditorio
@@ -36,14 +36,14 @@
           </div>
         </div>
 
-        <div to="/facultad" class="p-absolute vw:w-120 vw:h-250 bottom right vw:mr-100 overflow-hidden">
+        <div class="p-absolute vw:w-120 vw:h-250 bottom right vw:mr-100 overflow-hidden">
           <div class="w-100 h-100 p-absolute inset">
             <img src="@/assets/Extras/monolito.png" class="w-100 h-100" />
           </div>
           <div class="color-baby-powder depth-1 p-absolute top inset m-auto vw:h-197 vw:w-110 vw:mt-3 d-flex flex-column justify-center">
             <router-link
               :to="
-                '/facultad/' +
+                '/'+$route.params.city+'/facultad/' +
                 facultad.name
                   .normalize('NFD')
                   .replace(/[\u0300-\u036f]/g, '')
