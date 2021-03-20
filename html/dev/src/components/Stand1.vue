@@ -98,22 +98,24 @@
       <div class="cursor-pointer w-100 h-100 bg-black-fade-6 p-absolute inset" @click="toggle_PDF_Modal" />
       <div class="vw:w-500 vw:h-340 depth-6-grey-darken-4 m-auto" :class="theme.background.primary">
         <div class="row offset-x-16 h-100 overflow-hidden overflow-y-scroll scroll-contain scrollbar-none" :class="[theme.background.secondary]">
-          <div class="vw:w-173 vw:h-370 m-x-auto" v-for="pdf in pdfs" :key="pdf.index">
+          <div class="vw:w-173 vw:h-300 m-x-auto" v-for="pdf in pdfs" :key="pdf.index">
             <div class="cursor-pointer w-90 h-90 scrollbar-none overflow-hidden m-auto d-flex justify-center" @click="expand_PDF(pdf)">
               <div class="cursor-pointer p-absolute d-block bg-black-fade-1 inset w-100 h-100 z-index-10 m-auto"></div>
-              <object
-                :data="pdf"
-                type="application/pdf"
-                class="w-100 h-100 overflow-hidden p-absolute inset z-index-2 scrollbar-none m-auto"
-                style="object-fit: cover; pointer-events: none !important"
-              >
-                <embed
-                  :src="pdf"
+              <keep-alive>
+                <object
+                  :data="pdf"
                   type="application/pdf"
-                  class="w-100 h-100 overflow-hidden p-absolute inset scrollbar-none m-auto"
+                  class="w-100 h-100 overflow-hidden p-absolute inset z-index-2 scrollbar-none m-auto"
                   style="object-fit: cover; pointer-events: none !important"
-                />
-              </object>
+                >
+                  <embed
+                    :src="pdf"
+                    type="application/pdf"
+                    class="w-100 h-100 overflow-hidden p-absolute inset scrollbar-none m-auto"
+                    style="object-fit: cover; pointer-events: none !important"
+                  />
+                </object>
+              </keep-alive>
             </div>
           </div>
         </div>
