@@ -4,11 +4,11 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/.htaccess"
   },
   {
-    "revision": "ab5896818c55edea1c1e",
+    "revision": "9110711cd1237acbe868",
     "url": "/platform/css/app.1ba08c06.css"
   },
   {
-    "revision": "ab5896818c55edea1c1e",
+    "revision": "9110711cd1237acbe868",
     "url": "/platform/css/app.1ba08c06.css.map"
   },
   {
@@ -92,16 +92,16 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/img/stand.5333f26d.jpg"
   },
   {
-    "revision": "6d02cf2aab3f0fc84acfb60f060ea2cd",
+    "revision": "fc0e87472e37ff5ad38d66734af67547",
     "url": "/platform/index.html"
   },
   {
-    "revision": "ab5896818c55edea1c1e",
-    "url": "/platform/js/app.5b716741.js"
+    "revision": "9110711cd1237acbe868",
+    "url": "/platform/js/app.7963b6e9.js"
   },
   {
-    "revision": "ab5896818c55edea1c1e",
-    "url": "/platform/js/app.5b716741.js.map"
+    "revision": "9110711cd1237acbe868",
+    "url": "/platform/js/app.7963b6e9.js.map"
   },
   {
     "revision": "fe867f641380508e06e7",
@@ -160,12 +160,12 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/js/chunk-vendors.d91ed4a7.js.map"
   },
   {
-    "revision": "19180334885ef4a45e45",
-    "url": "/platform/js/exterior.1c7bad26.js"
+    "revision": "d070f2bcd19776b6e29d",
+    "url": "/platform/js/exterior.e634d41b.js"
   },
   {
-    "revision": "19180334885ef4a45e45",
-    "url": "/platform/js/exterior.1c7bad26.js.map"
+    "revision": "d070f2bcd19776b6e29d",
+    "url": "/platform/js/exterior.e634d41b.js.map"
   },
   {
     "revision": "f91bf60cb43c8b534e4b",
