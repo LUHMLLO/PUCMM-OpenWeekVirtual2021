@@ -198,6 +198,9 @@ export default {
         if (this.facultad_vueParam_To_wpSlug == "carreras-tecnicas") {
           this.setStand(carrera);
           this.closable = false;
+        } else if (this.facultad_vueParam_To_wpSlug == "investigacion") {
+          this.setStand(carrera);
+          this.closable = false;
         } else {
           this.carreras.push(carrera);
           this.closable = true;
