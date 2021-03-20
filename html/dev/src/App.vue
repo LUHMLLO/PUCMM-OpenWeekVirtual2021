@@ -7,8 +7,8 @@
     <Loading v-if="isPageLoading" />
     <div>
       <div class="xs:d-none">
-        <Navbar :menuItems="computedMenuItems" />
-        <Sidebar :menuItems="computedMenuItems" />
+        <Navbar :menuItems="computedMenuItems" v-if="computedMenuItems" />
+        <Sidebar :menuItems="computedMenuItems" v-if="computedMenuItems" />
         <router-view />
         <Footer />
       </div>
@@ -39,15 +39,6 @@ export default {
   data() {
     return {
       menuItems: [
-        {
-          name: "Lobby",
-          route: "/exterior"
-        },
-        {
-          name: "Programa",
-          route: "/programa",
-          children: [{ name: "General" }, { name: "Lunes" }, { name: "Martes" }, { name: "Miércoles" }, { name: "Jueves" }, { name: "Viernes" }]
-        },
         {
           name: "Tour Virtual",
           route: "/tourvirtual"

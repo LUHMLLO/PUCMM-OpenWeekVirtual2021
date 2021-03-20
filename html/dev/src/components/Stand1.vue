@@ -54,7 +54,7 @@
         </div>
 
         <div class="vw:w-126 vw:h-230 p-absolute bottom left vw:mb-40 vw:ml-35">
-          <div class="w-100 h-100 overflow-hidden border-white-8 border-solid border-w-2 round-4 depth-1">
+          <a :href="banner_1_url" target="_blank" class="d-flex w-100 h-100 overflow-hidden border-white-8 border-solid border-w-2 round-4 depth-1">
             <img
               src="http://openweek2021.wh100.pucmm.edu.do/wp-content/uploads/2021/03/arte-general-scaled.jpg"
               alt="banner_1"
@@ -62,11 +62,11 @@
               v-if="!banner_1"
             />
             <img :src="banner_1" alt="banner_1" class="w-100 h-100" v-else />
-          </div>
+          </a>
         </div>
 
         <div class="vw:w-126 vw:h-230 p-absolute bottom right vw:mb-40 vw:mr-85">
-          <div class="w-100 h-100 overflow-hidden border-white-8 border-solid border-w-2 round-4 depth-1">
+          <a :href="banner_2_url" target="_blank" class="d-flex w-100 h-100 overflow-hidden border-white-8 border-solid border-w-2 round-4 depth-1">
             <img
               src="http://openweek2021.wh100.pucmm.edu.do/wp-content/uploads/2021/03/arte-general-scaled.jpg"
               alt="banner_2"
@@ -74,7 +74,7 @@
               v-if="!banner_2"
             />
             <img :src="banner_2" alt="banner_2" class="w-100 h-100" v-else />
-          </div>
+          </a>
         </div>
 
         <div class="vw:w-110 vw:h-80 p-absolute bottom left vw:mb-165 vw:ml-275" v-if="isPDFS">
@@ -162,8 +162,14 @@ export default {
     banner_1() {
       return this.stand.acf.banner_1;
     },
+    banner_1_url() {
+      return this.stand.acf.enlace_banner_1;
+    },
     banner_2() {
       return this.stand.acf.banner_2;
+    },
+    banner_2_url() {
+      return this.stand.acf.enlace_banner_2;
     },
     video() {
       let video = false;
