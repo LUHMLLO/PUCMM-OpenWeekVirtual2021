@@ -55,10 +55,6 @@ export default {
             { name: "Investigación" },
             { name: "Servicios Estudiantiles" }
           ]
-        },
-        {
-          name: "Auditorio",
-          route: "/auditorio/"
         }
       ]
     };

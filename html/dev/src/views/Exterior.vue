@@ -20,12 +20,15 @@
           <div
             class="color-baby-powder depth-1 p-absolute top inset m-auto vw:h-172 vw:w-110 vw:mt-3 d-flex flex-column content-center justify-center items-center"
           >
-            <div class="inset w-100 h-100 p-absolute" :class="[theme.background.accent]"></div>
+            <div class="w-100 h-100 p-absolute inset image-overlay-7 image-blur-12 bg-blue-darken-4">
+              <img src="http://openweek2021.wh100.pucmm.edu.do/wp-content/uploads/2021/03/banner-1.png" class="w-100 h-100" />
+            </div>
+            <div class="inset w-100 h-100 p-absolute opacity-50" :class="[theme.background.accent]"></div>
             <router-link
-              :to="'/' + $route.meta.city + '/auditorio/'"
+              :to="'/' + $route.meta.city + '/tourvirtual'"
               class="vw:h-50 m-0 vw:font-lg vw:w-110 d-flex uppercase text-center content-center justify-center items-center font-bold"
             >
-              Auditorio
+              Tour Virtual
             </router-link>
           </div>
         </div>

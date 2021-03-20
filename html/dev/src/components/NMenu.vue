@@ -53,6 +53,9 @@
           </router-link>
         </div>
       </li>
+      <li class="p-16 dropdown-wrapper mb-0 m-y-auto">
+        <a class="font-md font-bold uppercase toggle p-0 border-none bg-transparent" href="https://www.youtube.com/watch?v=W8uD1gqkkO8" target="_blank">Auditorio</a>
+      </li>
     </ul>
   </div>
 </template>
@@ -79,7 +82,7 @@ export default {
     }
   },
   methods: {
-    getProgramas: async function() {
+    getProgramas: async function () {
       await this.$axios
         .get("http://openweek2021.wh100.pucmm.edu.do/wp-json/wp/v2/programas")
         .then((programas) => {
