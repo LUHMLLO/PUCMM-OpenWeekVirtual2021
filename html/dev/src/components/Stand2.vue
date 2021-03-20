@@ -52,8 +52,13 @@
             </div>
           </a>
         </div>
-        <a :href="banner_1_url" target="_blank" class="vw:w-130 vw:h-250 p-absolute bottom left vw:mb-35 vw:ml-35 d-flex flex-column flex-between">
-          <div class="w-100 vw:h-100 overflow-hidden border-white-8 border-solid border-w-2 round-4 depth-1 m-auto">
+        <!----------------------------------------------------------------->
+        <div class="vw:w-116 vw:h-260 p-absolute bottom left vw:mb-30 vw:ml-40 d-flex flex-column flex-between">
+          <a
+            :href="banner_1_url"
+            target="_blank"
+            class="w-100 vw:h-80 overflow-hidden border-white-8 border-solid border-w-2 round-4 depth-1 m-auto"
+          >
             <img
               src="http://openweek2021.wh100.pucmm.edu.do/wp-content/uploads/2021/03/arte-general-scaled.jpg"
               alt="banner_1"
@@ -61,24 +66,28 @@
               v-if="!banner_1"
             />
             <img :src="banner_1" alt="banner_1" class="w-100 h-100" v-else />
-          </div>
+          </a>
           <div
-            class="w-100 vw:h-40 overflow-hidden border-white-8 border-solid border-w-2 round-4 depth-1 m-auto"
-            v-for="button in 3"
+            class="w-100 vw:h-30 overflow-hidden border-white-8 border-solid border-w-2 round-4 depth-1 m-auto"
+            v-for="button in banners_botones_1_5"
             :key="button.index"
           >
-            <img src="http://openweek2021.wh100.pucmm.edu.do/wp-content/uploads/2021/03/TEP-31-scaled.jpg" alt="button" class="w-100 h-100" />
+            <img :src="button" alt="button" class="w-100 h-100" />
           </div>
-        </a>
-        <div class="vw:w-130 vw:h-250 p-absolute bottom right vw:mb-34 vw:mr-85 d-flex flex-column flex-between">
+        </div>
+        <div class="vw:w-116 vw:h-260 p-absolute bottom right vw:mb-30 vw:mr-90 d-flex flex-column flex-between">
           <div
-            class="w-100 vw:h-40 overflow-hidden border-white-8 border-solid border-w-2 round-4 depth-1 m-auto"
-            v-for="button in 3"
+            class="w-100 vw:h-30 overflow-hidden border-white-8 border-solid border-w-2 round-4 depth-1 m-auto"
+            v-for="button in banners_botones_6_10"
             :key="button.index"
           >
-            <img src="http://openweek2021.wh100.pucmm.edu.do/wp-content/uploads/2021/03/TEP-31-scaled.jpg" alt="button" class="w-100 h-100" />
+            <img :src="button" alt="button" class="w-100 h-100" />
           </div>
-          <a :href="banner_2_url" target="_blank" class="w-100 vw:h-100 overflow-hidden border-white-8 border-solid border-w-2 round-4 depth-1 m-auto">
+          <a
+            :href="banner_2_url"
+            target="_blank"
+            class="w-100 vw:h-100 overflow-hidden border-white-8 border-solid border-w-2 round-4 depth-1 m-auto"
+          >
             <img
               src="http://openweek2021.wh100.pucmm.edu.do/wp-content/uploads/2021/03/arte-general-scaled.jpg"
               alt="banner_2"
@@ -295,6 +304,44 @@ export default {
       } else {
         return false;
       }
+    },
+    banners_botones_1_5() {
+      let banners_botones = [];
+      if (this.stand.acf.boton_banner_1) {
+        banners_botones.push(this.stand.acf.boton_banner_1);
+      }
+      if (this.stand.acf.boton_banner_2) {
+        banners_botones.push(this.stand.acf.boton_banner_2);
+      }
+      if (this.stand.acf.boton_banner_3) {
+        banners_botones.push(this.stand.acf.boton_banner_3);
+      }
+      if (this.stand.acf.boton_banner_4) {
+        banners_botones.push(this.stand.acf.boton_banner_4);
+      }
+      if (this.stand.acf.boton_banner_5) {
+        banners_botones.push(this.stand.acf.boton_banner_5);
+      }
+      return banners_botones;
+    },
+    banners_botones_6_10() {
+      let banners_botones = [];
+      if (this.stand.acf.boton_banner_6) {
+        banners_botones.push(this.stand.acf.boton_banner_6);
+      }
+      if (this.stand.acf.boton_banner_7) {
+        banners_botones.push(this.stand.acf.boton_banner_7);
+      }
+      if (this.stand.acf.boton_banner_8) {
+        banners_botones.push(this.stand.acf.boton_banner_8);
+      }
+      if (this.stand.acf.boton_banner_9) {
+        banners_botones.push(this.stand.acf.boton_banner_9);
+      }
+      if (this.stand.acf.boton_banner_10) {
+        banners_botones.push(this.stand.acf.boton_banner_10);
+      }
+      return banners_botones;
     }
   },
   methods: {
