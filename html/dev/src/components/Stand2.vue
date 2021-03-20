@@ -111,9 +111,9 @@
         <div class="row offset-x-16 h-100 overflow-hidden overflow-y-scroll scroll-contain scrollbar-none" :class="[theme.background.secondary]">
           <div class="col-4 vw:h-400" v-for="pdf in pdfs" :key="pdf.index">
             <div class="cursor-pointer w-100 h-100" @click="expand_PDF(pdf)">
-              <div class="cursor-pointer p-absolute d-block bg-black-fade-1 inset w-100 h-100"></div>
-              <object :data="pdf" type="application/pdf" class="w-100 h-100 overflow-hidden" style="object-fit: cover; pointer-events: none">
-                <embed :src="pdf" type="application/pdf" class="w-100 h-100 overflow-hidden" style="object-fit: cover; pointer-events: none" />
+              <div class="cursor-pointer p-absolute d-block bg-black-fade-3 inset w-100 h-100"></div>
+              <object :data="pdf" type="application/pdf" class="w-100 h-100 overflow-hidden" style="object-fit: cover; pointer-events: none !important;">
+                <embed :src="pdf" type="application/pdf" class="w-100 h-100 overflow-hidden" style="object-fit: cover; pointer-events: none !important;" />
               </object>
             </div>
           </div>
