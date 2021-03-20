@@ -206,7 +206,7 @@ export default {
     },
     removeMarkedStands: function () {
       for (let carrera of this.carreras) {
-        console.log(carrera);
+        //console.log(carrera);
         if (carrera.acf.campus) {
           if (carrera.acf.campus != "" && carrera.acf.campus.toLowerCase() != this.$route.meta.city) {
             this.carreras.splice(carrera);
