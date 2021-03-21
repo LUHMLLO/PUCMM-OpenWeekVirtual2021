@@ -47,11 +47,13 @@
               <div class="vw:w-200 vw:h-120" v-for="carrera in carreras" :key="carrera.index">
                 <div class="w-100 h-100 p-absolute inset" @click="setStand(carrera)">
                   <!----------------------------------------------------------------->
-                  <div class="image-wrapper p-absolute inset overflow-hidden cursor-pointer">
-                    <keep-alive>
-                      <img :src="require('@/assets/Stand/modulo.png')" alt="modulo" style="transform: scale(1.9)" />
-                    </keep-alive>
-                  </div>
+                  <keep-alive>
+                    <div class="image-wrapper p-absolute inset overflow-hidden cursor-pointer">
+                      <keep-alive>
+                        <img :src="require('@/assets/Stand/modulo.png')" alt="modulo" style="transform: scale(1.9)" />
+                      </keep-alive>
+                    </div>
+                  </keep-alive>
                   <!----------------------------------------------------------------->
 
                   <div class="vw:w-200 overflow-hidden vw:h-12 p-absolute top left vw:mt-36 vw:ml-0 d-flex justify-center">
