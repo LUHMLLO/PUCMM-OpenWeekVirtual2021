@@ -76,6 +76,14 @@ const routes = [
       city: "santodomingo"
     }
   },
+  {
+    path: "*",
+    component: () => import(/* webpackChunkName: "home" */ "@/views/Home.vue"),
+    meta: {
+      name: "404",
+      city: "both"
+    }
+  },
 ];
 
 const router = new VueRouter({

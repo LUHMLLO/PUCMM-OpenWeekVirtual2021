@@ -5,9 +5,20 @@ import router from "./router";
 import store from "./store";
 import "./store/export";
 import "./theme";
-import axios from "axios";
 
+import axios from "axios";
 Vue.prototype.$axios = axios;
+
+import VueGtag from "vue-gtag";
+Vue.use(VueGtag, {
+  config: {
+    id: "AW-815694055",
+    params: {
+      send_page_view: false,
+      anonymize_ip: true
+    }
+  }
+});
 
 Vue.config.productionTip = false;
 
@@ -26,8 +37,8 @@ router.beforeEach((to, from, next) => {
 
 router.afterEach(() => {
   store.dispatch("set_theme");
-  app.$nextTick(function() {
-    setTimeout(function() {
+  app.$nextTick(function () {
+    setTimeout(function () {
       app.loading = false;
     }, 700);
   });

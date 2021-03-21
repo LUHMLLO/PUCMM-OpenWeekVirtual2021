@@ -28,6 +28,9 @@ export default {
     Footer: () => import("@/components/Footer"),
     MovilAlert: () => import("@/components/MovilAlert")
   },
+  mounted() {
+    this.$gtag.event("login", { method: "Google" });
+  },
   computed: {
     isPageLoading() {
       return this.$root.loading;
@@ -35,9 +38,6 @@ export default {
     computedMenuItems() {
       return this.menuItems;
     }
-  },
-  data() {
-    return {};
   }
 };
 </script>
