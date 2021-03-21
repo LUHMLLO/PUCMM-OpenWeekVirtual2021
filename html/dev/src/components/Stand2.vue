@@ -423,6 +423,7 @@ export default {
       this.videoPlayerModal = !this.videoPlayerModal;
     },
     expand_PDF: function (pdf) {
+      this.expandedPDF = "";
       this.showPdfModal = !this.showPdfModal;
       this.expandedPDF = pdf;
       this.showExpandedPdfModal = !this.showExpandedPdfModal;
