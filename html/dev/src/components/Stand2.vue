@@ -143,7 +143,7 @@
             <div class="cursor-pointer w-90 h-90 scrollbar-none overflow-hidden m-auto d-flex justify-center" @click="expand_PDF(pdf)">
               <div class="cursor-pointer p-absolute d-block bg-black-fade-1 inset w-100 h-100 z-index-10 m-auto"></div>
               <keep-alive>
-                <iframe :src="'https://docs.google.com/viewer?embedded=true&url=' + pdf" class="w-100 h-100" frameborder="0" scrolling="no"></iframe>
+                <iframe :src="pdf" class="w-100 h-100" frameborder="0" scrolling="no"></iframe>
               </keep-alive>
             </div>
           </div>
