@@ -4,20 +4,20 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/.htaccess"
   },
   {
-    "revision": "0da38953172aa6025fe6",
+    "revision": "b50d6eee25b198640f5d",
     "url": "/platform/css/app.1ba08c06.css"
   },
   {
-    "revision": "0da38953172aa6025fe6",
+    "revision": "b50d6eee25b198640f5d",
     "url": "/platform/css/app.1ba08c06.css.map"
   },
   {
-    "revision": "64d0bb5e504ba2a4cd81",
-    "url": "/platform/css/facultad.f414d879.css"
+    "revision": "94e6edc68581fdd2b793",
+    "url": "/platform/css/facultad.ecd861f3.css"
   },
   {
-    "revision": "64d0bb5e504ba2a4cd81",
-    "url": "/platform/css/facultad.f414d879.css.map"
+    "revision": "94e6edc68581fdd2b793",
+    "url": "/platform/css/facultad.ecd861f3.css.map"
   },
   {
     "revision": "e54cc5d608c438ec2648",
@@ -108,16 +108,16 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/img/stand.5333f26d.jpg"
   },
   {
-    "revision": "c269e3e90813df7a97c764e886ed491e",
+    "revision": "2d8d43f594723e126df7231cf2cfdb40",
     "url": "/platform/index.html"
   },
   {
-    "revision": "0da38953172aa6025fe6",
-    "url": "/platform/js/app.b5c3025d.js"
+    "revision": "b50d6eee25b198640f5d",
+    "url": "/platform/js/app.57efac81.js"
   },
   {
-    "revision": "0da38953172aa6025fe6",
-    "url": "/platform/js/app.b5c3025d.js.map"
+    "revision": "b50d6eee25b198640f5d",
+    "url": "/platform/js/app.57efac81.js.map"
   },
   {
     "revision": "fe867f641380508e06e7",
@@ -184,12 +184,12 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/js/exterior.e08be5b6.js.map"
   },
   {
-    "revision": "64d0bb5e504ba2a4cd81",
-    "url": "/platform/js/facultad.5dbf5736.js"
+    "revision": "94e6edc68581fdd2b793",
+    "url": "/platform/js/facultad.3cd16ba6.js"
   },
   {
-    "revision": "64d0bb5e504ba2a4cd81",
-    "url": "/platform/js/facultad.5dbf5736.js.map"
+    "revision": "94e6edc68581fdd2b793",
+    "url": "/platform/js/facultad.3cd16ba6.js.map"
   },
   {
     "revision": "e54cc5d608c438ec2648",
