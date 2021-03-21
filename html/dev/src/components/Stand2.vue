@@ -154,7 +154,7 @@
     <div class="p-absolute inset w-100 h-100 d-flex justify-center z-index-10" v-if="expandedPDF">
       <div class="cursor-pointer w-100 h-100 bg-black-fade-6 p-absolute inset" @click="close_expandedPDF_Modal" />
       <div class="vw:w-800 vw:h-380 depth-6-grey-darken-4 m-auto" :class="theme.background.primary">
-        <iframe :src="'https://docs.google.com/viewer?embedded=true&url=' + this.expandedPDF" class="w-100 h-100" frameborder="0"></iframe>
+        <iframe :src="this.expandedPDF" class="w-100 h-100" frameborder="0"></iframe>
       </div>
     </div>
     <!----------------------------------------------------------------->
