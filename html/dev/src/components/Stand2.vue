@@ -18,6 +18,7 @@
         </div>
         <!----------------------------------------------------------------->
         <div class="p-absolute inset w-100 h-100 d-flex justify-center z-index-10" v-if="videoPlayerModal">
+          <div class="inset p-absolute w-100 h-100 cursor-pointer z-index-10" @click="toggleVideoPlayerModal" />
           <div class="vw:w-800 vw:h-240 depth-6-grey-darken-4 m-auto" :class="theme.background.primary">
             <div class="row justify-center content-center">
               <div class="col-6 vw:h-240 m-auto" v-for="video in videoListFromStand" :key="video.index">
