@@ -21,6 +21,8 @@ workbox.core.setCacheNameDetails({prefix: "openweek2021"});
 
 workbox.core.skipWaiting();
 
+workbox.core.clientsClaim();
+
 /**
  * The workboxSW.precacheAndRoute() method efficiently caches and responds to
  * requests for URLs in the manifest.

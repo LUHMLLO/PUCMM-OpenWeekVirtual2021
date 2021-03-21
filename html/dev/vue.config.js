@@ -3,7 +3,8 @@ module.exports = {
   pwa: {
     workboxOptions: {
       exclude: [/_redirects/, /_headers/, /netlify.toml/, /render.yaml/],
-      skipWaiting: true
+      skipWaiting: true,
+      clientsClaim: true,
     },
     manifestOptions: {
       icons: [
