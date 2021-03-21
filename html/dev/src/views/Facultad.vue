@@ -18,9 +18,26 @@
             <h6 class="vw:font-sm uppercase m-auto color-white">{{ setFacultadName }}</h6>
           </div>
 
-          <div class="vw:w-150 vw:h-150 p-absolute bottom left vw:mb-0 vw:ml-50 overflow-hidden debug">
+          <div class="vw:w-80 vw:h-80 p-absolute top left vw:mt-25 vw:ml-230 overflow-hidden">
             <div class="image-wrapper h-100">
-              <img src="../assets/Extras/People1.png" alt="" />
+              <img src="../assets/Extras/Personitas/Personitas-04.png" alt="" />
+            </div>
+          </div>
+          <div class="vw:w-80 vw:h-80 p-absolute top right vw:mt-25 vw:mr-230 overflow-hidden">
+            <div class="image-wrapper h-100">
+              <img src="../assets/Extras/Personitas/Personitas-03.png" alt="" />
+            </div>
+          </div>
+
+          <div class="vw:w-120 vw:h-120 p-absolute bottom left vw:mb-0 vw:ml-50 overflow-hidden">
+            <div class="image-wrapper h-100">
+              <img src="../assets/Extras/Personitas/Personitas-02.png" alt="" />
+            </div>
+          </div>
+
+          <div class="vw:w-120 vw:h-120 p-absolute bottom right vw:mb-0 vw:mr-50 overflow-hidden">
+            <div class="image-wrapper h-100">
+              <img src="../assets/Extras/Personitas/Personitas-05.png" alt="" />
             </div>
           </div>
 
