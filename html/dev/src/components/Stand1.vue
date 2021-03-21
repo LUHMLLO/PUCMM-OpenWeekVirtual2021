@@ -44,6 +44,11 @@
         </div>
 
         <div class="vw:w-190 vw:h-20 p-absolute bottom left vw:mb-105 vw:ml-450 d-flex justify-center overflow-hidden">
+          <a :href="'mailto:' + this.programa" class="vw:w-20 vw:h-20 d-inline-flex justify-center m-x-4" v-if="this.programa">
+            <div class="image-wrapper">
+              <img src="@/assets/Extras/icon_pdf.png" alt="social" />
+            </div>
+          </a>
           <a :href="'mailto:' + this.mail" class="vw:w-20 vw:h-20 d-inline-flex justify-center m-x-4" v-if="this.mail">
             <div class="image-wrapper">
               <img src="@/assets/Extras/icon_mail.png" alt="social" />
@@ -218,6 +223,18 @@ export default {
           break;
       }
       return video;
+    },
+    programa() {
+      let pdf = false;
+      switch (this.$route.meta.city) {
+        case "santiago":
+          pdf = this.stand.acf.programa_1;
+          break;
+        case "santodomingo":
+          pdf = this.stand.acf.programa_2;
+          break;
+      }
+      return pdf;
     },
     mail() {
       let mail = false;

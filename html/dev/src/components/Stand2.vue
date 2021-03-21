@@ -44,6 +44,11 @@
         </div>
 
         <div class="vw:w-190 vw:h-20 p-absolute bottom left vw:mb-105 vw:ml-450 d-flex justify-center overflow-hidden">
+          <a :href="'mailto:' + this.programa" class="vw:w-20 vw:h-20 d-inline-flex justify-center m-x-4" v-if="this.programa">
+            <div class="image-wrapper">
+              <img src="@/assets/Extras/icon_pdf.png" alt="social" />
+            </div>
+          </a>
           <a :href="'mailto:' + this.mail" class="vw:w-20 vw:h-20 d-inline-flex justify-center m-x-4" v-if="this.mail">
             <div class="image-wrapper">
               <img src="@/assets/Extras/icon_mail.png" alt="social" />
@@ -239,6 +244,18 @@ export default {
       }
       return video;
     },
+    programa() {
+      let pdf = false;
+      switch (this.$route.meta.city) {
+        case "santiago":
+          pdf = this.stand.acf.programa_1;
+          break;
+        case "santodomingo":
+          pdf = this.stand.acf.programa_2;
+          break;
+      }
+      return pdf;
+    },
     mail() {
       let mail = false;
       switch (this.$route.meta.city) {
@@ -346,31 +363,31 @@ export default {
       if (this.stand.acf.boton_banner_1) {
         banners_botones.push({
           img: this.stand.acf.boton_banner_1,
-          url: this.stand.acf.boton_banner_1_enlace
+          url: this.stand.acf.boton_banner_enlace_1
         });
       }
       if (this.stand.acf.boton_banner_2) {
         banners_botones.push({
           img: this.stand.acf.boton_banner_2,
-          url: this.stand.acf.boton_banner_2_enlace
+          url: this.stand.acf.boton_banner_enlace_2
         });
       }
       if (this.stand.acf.boton_banner_3) {
         banners_botones.push({
           img: this.stand.acf.boton_banner_3,
-          url: this.stand.acf.boton_banner_3_enlace
+          url: this.stand.acf.boton_banner_enlace_3
         });
       }
       if (this.stand.acf.boton_banner_4) {
         banners_botones.push({
           img: this.stand.acf.boton_banner_4,
-          url: this.stand.acf.boton_banner_4_enlace
+          url: this.stand.acf.boton_banner_enlace_4
         });
       }
       if (this.stand.acf.boton_banner_5) {
         banners_botones.push({
           img: this.stand.acf.boton_banner_5,
-          url: this.stand.acf.boton_banner_5_enlace
+          url: this.stand.acf.boton_banner_enlace_5
         });
       }
       return banners_botones;
@@ -386,25 +403,25 @@ export default {
       if (this.stand.acf.boton_banner_7) {
         banners_botones.push({
           img: this.stand.acf.boton_banner_7,
-          url: this.stand.acf.boton_banner_7_enlace
+          url: this.stand.acf.boton_banner_enlace_7
         });
       }
       if (this.stand.acf.boton_banner_8) {
         banners_botones.push({
           img: this.stand.acf.boton_banner_8,
-          url: this.stand.acf.boton_banner_8_enlace
+          url: this.stand.acf.boton_banner_enlace_8
         });
       }
       if (this.stand.acf.boton_banner_9) {
         banners_botones.push({
           img: this.stand.acf.boton_banner_9,
-          url: this.stand.acf.boton_banner_9_enlace
+          url: this.stand.acf.boton_banner_enlace_9
         });
       }
       if (this.stand.acf.boton_banner_10) {
         banners_botones.push({
           img: this.stand.acf.boton_banner_10,
-          url: this.stand.acf.boton_banner_10_enlace
+          url: this.stand.acf.boton_banner_enlace_10
         });
       }
       return banners_botones;
