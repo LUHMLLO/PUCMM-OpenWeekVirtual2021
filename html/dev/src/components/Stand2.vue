@@ -40,7 +40,7 @@
         </div>
 
         <div class="vw:w-190 vw:h-20 p-absolute bottom left vw:mb-105 vw:ml-450 d-flex justify-center overflow-hidden">
-          <a :href="'https://docs.google.com/viewerng/viewer?url='+this.programa" class="vw:w-20 vw:h-20 d-inline-flex justify-center m-x-4" v-if="this.programa">
+          <a @click="expand_PDF(programa)" class="vw:w-20 vw:h-20 d-inline-flex justify-center m-x-4" v-if="this.programa">
             <div class="image-wrapper">
               <img src="@/assets/Extras/icon_pdf.png" alt="social" />
             </div>
@@ -143,19 +143,7 @@
             <div class="cursor-pointer w-90 h-90 scrollbar-none overflow-hidden m-auto d-flex justify-center" @click="expand_PDF(pdf)">
               <div class="cursor-pointer p-absolute d-block bg-black-fade-1 inset w-100 h-100 z-index-10 m-auto"></div>
               <keep-alive>
-                <object
-                  :data="pdf"
-                  type="application/pdf"
-                  class="w-100 h-100 overflow-hidden p-absolute inset z-index-2 scrollbar-none m-auto"
-                  style="object-fit: cover; pointer-events: none !important"
-                >
-                  <embed
-                    :src="pdf"
-                    type="application/pdf"
-                    class="w-100 h-100 overflow-hidden p-absolute inset scrollbar-none m-auto"
-                    style="object-fit: cover; pointer-events: none !important"
-                  />
-                </object>
+                <iframe :src="'http://docs.google.com/gview?url=' + pdf + '&embedded=true'" class="w-100 h-100" frameborder="0"></iframe>
               </keep-alive>
             </div>
           </div>
@@ -166,9 +154,7 @@
     <div class="p-absolute inset w-100 h-100 d-flex justify-center z-index-10" v-if="expandedPDF">
       <div class="cursor-pointer w-100 h-100 bg-black-fade-6 p-absolute inset" @click="toggle_expandedPDF_Modal" />
       <div class="vw:w-500 vw:h-340 depth-6-grey-darken-4 m-auto" :class="theme.background.primary">
-        <object :data="expandedPDF" type="application/pdf" class="w-100 h-100" style="object-fit: cover">
-          <embed :src="expandedPDF" type="application/pdf" class="w-100 h-100" style="object-fit: cover" />
-        </object>
+        <iframe :src="'http://docs.google.com/gview?url=' + this.expandedPDF + '&embedded=true'" class="w-100 h-100" frameborder="0"></iframe>
       </div>
     </div>
     <!----------------------------------------------------------------->
