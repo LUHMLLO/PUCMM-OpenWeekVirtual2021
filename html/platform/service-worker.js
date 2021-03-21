@@ -14,7 +14,7 @@
 importScripts("https://storage.googleapis.com/workbox-cdn/releases/4.3.1/workbox-sw.js");
 
 importScripts(
-  "/platform/precache-manifest.9a0ff1e918ef3c8b583b60f350f71d1e.js"
+  "/platform/precache-manifest.2753245e060c3a13d484f6221cb6bac2.js"
 );
 
 workbox.core.setCacheNameDetails({prefix: "openweek2021"});
