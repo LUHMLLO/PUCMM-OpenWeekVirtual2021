@@ -25,7 +25,7 @@
       </div>
       <div class="navbar-section">
         <!--------------------------------------------------------->
-        <Menu v-if="hideAtHome" class="md:d-none"/>
+        <Menu v-if="hideAtHome" class="md:d-none" />
         <i class="cursor-pointer uil-apps font-xl d-none md:d-block pr-24" :class="[theme.color.primary]" @click="toggleSidebar" v-if="hideAtHome" />
         <i class="cursor-pointer font-xl d-block" :class="[theme.color.primary, this.themeState ? 'uil-moon' : 'uil-sun']" @click="toggleTheme" />
         <!--------------------------------------------------------->

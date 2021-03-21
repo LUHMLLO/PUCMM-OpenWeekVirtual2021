@@ -11,6 +11,11 @@ Vue.mixin({
     toggleSidebar() {
       this.$store.dispatch("toggleSidebar");
     },
+    closeSidebar() {
+      if (this.sidebarState == true) {
+        this.$store.dispatch("toggleSidebar");
+      }
+    },
     toggleTheme() {
       this.$store.dispatch("toggle_Theme");
     }

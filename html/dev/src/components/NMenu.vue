@@ -2,7 +2,10 @@
   <div class="d-flex justify-end content-center items-center overscroll-y-contain">
     <ul :class="[menuStyles]">
       <li class="p-16 dropdown-wrapper mb-0 m-y-auto">
-        <button :class="[theme.color.primary]" class="font-md md:font-sm font-bold uppercase dynamic-toggle p-0 border-none bg-transparent">
+        <button
+          :class="[theme.color.primary]"
+          class="font-base md:font-md sm:font-sm font-bold uppercase dynamic-toggle p-0 border-none bg-transparent"
+        >
           Programa
         </button>
         <div
@@ -12,7 +15,7 @@
           <a
             :href="programa.url"
             target="_blank"
-            class="font-bold md:font-sm uppercase flex-shrink-0 flex-grow-1 p-16 md:p-y-10 w-100 text-left"
+            class="font-bold md:font-md sm:font-sm uppercase flex-shrink-0 flex-grow-1 p-16 md:p-y-10 w-100 text-left"
             v-for="programa in computed_programas"
             :key="programa.id"
           >
@@ -22,7 +25,7 @@
       </li>
       <li class="p-16 dropdown-wrapper mb-0 m-y-auto">
         <a
-          class="font-md md:font-sm font-bold uppercase toggle p-0 border-none bg-transparent"
+          class="font-base md:font-md sm:font-sm font-bold uppercase toggle p-0 border-none bg-transparent"
           href="https://www.youtube.com/watch?v=W8uD1gqkkO8"
           target="_blank"
         >
@@ -32,14 +35,14 @@
       <li class="p-16 dropdown-wrapper mb-0 m-y-auto" v-for="(item, index) in menuItems" :key="index">
         <router-link
           :to="'/' + $route.meta.city + item.route"
-          class="font-md md:font-sm font-bold uppercase toggle p-0 border-none bg-transparent"
+          class="font-base md:font-md sm:font-sm font-bold uppercase toggle p-0 border-none bg-transparent"
           v-if="!item.children"
         >
           {{ item.name }}
         </router-link>
         <button
           :class="[theme.color.primary]"
-          class="font-md font-bold md:font-sm uppercase dynamic-toggle p-0 border-none bg-transparent"
+          class="font-base font-bold md:font-md sm:font-sm uppercase dynamic-toggle p-0 border-none bg-transparent"
           v-if="item.children"
         >
           {{ item.name }}
@@ -60,11 +63,11 @@
                 .replace(/[, ]+/g, '-')
                 .toLowerCase()
             "
-            class="font-bold md:font-sm uppercase flex-shrink-0 flex-grow-1 p-16 md:p-y-12 w-100 text-left md:d-inline-block md:width-200"
+            class="font-bold md:font-md sm:font-sm uppercase flex-shrink-0 flex-grow-1 p-16 md:p-y-12 w-100 text-left md:d-inline-block md:width-200"
             v-for="(child, index) in item.children"
             :key="index"
           >
-            {{ child.name }}
+            <span @click="closeSidebar">{{ child.name }}</span>
           </router-link>
         </div>
       </li>
