@@ -12,21 +12,17 @@
         </div>
 
         <!----------------------------------------------------------------->
-        <div class="vw:w-192 vw:h-108 p-absolute top left vw:mt-180 vw:ml-450 d-flex justify-center bg-black depth-1" v-if="video_1 || video_2">
+        <div class="vw:w-192 vw:h-108 p-absolute top left vw:mt-180 vw:ml-450 d-flex justify-center bg-black depth-1" v-if="videoListFromStand">
           <div class="inset p-absolute w-100 h-100 cursor-pointer z-index-10" @click="toggleVideoPlayerModal" />
-          <VideoPlayer :VideoSrc="video_1" v-if="video_1" style="pointer-events: none !important" />
-          <VideoPlayer :VideoSrc="video_2" v-if="video_2" style="pointer-events: none !important" />
+          <VideoPlayer :VideoSrc="video.url" style="pointer-events: none !important" v-for="video in videoListFromStand" :key="video.index" />
         </div>
         <!----------------------------------------------------------------->
         <div class="p-absolute inset w-100 h-100 d-flex justify-center z-index-10" v-if="videoPlayerModal">
           <div class="cursor-pointer w-100 h-100 bg-black-fade-8 p-absolute inset" @click="toggleVideoPlayerModal" />
           <div class="vw:w-800 vw:h-240 depth-6-grey-darken-4 m-auto" :class="theme.background.primary">
             <div class="row justify-center content-center">
-              <div class="col-6 vw:h-240 m-auto" v-if="video_1">
-                <VideoPlayer :VideoSrc="video_1" />
-              </div>
-              <div class="col-6 vw:h-240 m-auto" v-if="video_2">
-                <VideoPlayer :VideoSrc="video_2" />
+              <div class="col-6 vw:h-240 m-auto" v-for="video in videoListFromStand" :key="video.index">
+                <VideoPlayer :VideoSrc="video.url" style="pointer-events: none !important" />
               </div>
             </div>
           </div>
@@ -200,29 +196,27 @@ export default {
     banner_2_url() {
       return this.stand.acf.enlace_banner_2;
     },
-    video_1() {
-      let video = false;
+    videoListFromStand() {
+      let videoList = [];
       switch (this.$route.meta.city) {
         case "santiago":
-          video = this.stand.acf.video_1_1;
+          if (this.stand.acf.video_1_1 != "" && this.stand.acf.video_1_1 != false) {
+            videoList.push({ url: this.stand.acf.video_1_1 });
+          }
+          if (this.stand.acf.video_1_2 != "" && this.stand.acf.video_1_2 != false) {
+            videoList.push({ url: this.stand.acf.video_1_2 });
+          }
           break;
         case "santodomingo":
-          video = this.stand.acf.video_1_1;
+          if (this.stand.acf.video_2_1 != "" && this.stand.acf.video_2_1 != false) {
+            videoList.push({ url: this.stand.acf.video_2_1 });
+          }
+          if (this.stand.acf.video_2_2 != "" && this.stand.acf.video_2_2 != false) {
+            videoList.push({ url: this.stand.acf.video_2_2 });
+          }
           break;
       }
-      return video;
-    },
-    video_2() {
-      let video = false;
-      switch (this.$route.meta.city) {
-        case "santiago":
-          video = this.stand.acf.video_1_2;
-          break;
-        case "santodomingo":
-          video = this.stand.acf.video_2_2;
-          break;
-      }
-      return video;
+      return videoList;
     },
     programa() {
       let pdf = false;
