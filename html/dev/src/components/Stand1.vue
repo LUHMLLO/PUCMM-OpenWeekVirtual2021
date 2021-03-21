@@ -126,7 +126,7 @@
               <iframe :src="pdf" class="w-100 h-100 sm:d-none" frameborder="0" scrolling="no"></iframe>
               <iframe
                 :src="'https://docs.google.com/viewer?embedded=true&url=' + pdf"
-                class="w-100 h-100 d-none sm:d-block"
+                class="w-100 h-100 d-none md:d-block"
                 frameborder="0"
                 scrolling="no"
               ></iframe>
@@ -142,7 +142,7 @@
         <iframe :src="this.expandedPDF" class="w-100 h-100 sm:d-none" frameborder="0"></iframe>
         <iframe
           :src="'https://docs.google.com/viewer?embedded=true&url=' + this.expandedPDF"
-          class="w-100 h-100 d-none sm:d-block"
+          class="w-100 h-100 d-none md:d-block"
           frameborder="0"
         ></iframe>
       </div>
