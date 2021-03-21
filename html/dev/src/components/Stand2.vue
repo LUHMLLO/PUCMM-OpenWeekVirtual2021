@@ -119,8 +119,8 @@
             class="vw:p-50 w-100 h-100 overflow-hidden border-white-8 border-solid border-w-2 round-4 depth-1 bg-grey-darken-4 d-flex justify-center cursor-pointer"
             @click="toggle_PDF_Modal"
           >
-            <div class="row overflow-hidden w-80 h-80 m-auto">
-              <div class="col-12 p-0">
+            <div class="row overflow-hidden w-80 h-80 m-auto color-white-powder">
+              <div class="col-12 p-0 color-white-powder">
                 <h5 class="vw:font-base mt-0 vw:mb-4 color-white-powder">Brochures</h5>
               </div>
               <div class="col-3 p-0" v-for="pdf in pdfs" :key="pdf.index">

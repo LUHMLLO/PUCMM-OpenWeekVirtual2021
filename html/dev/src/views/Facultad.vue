@@ -18,6 +18,12 @@
             <h6 class="vw:font-sm uppercase m-auto color-white">{{ setFacultadName }}</h6>
           </div>
 
+          <div class="vw:w-150 vw:h-150 p-absolute bottom left vw:mb-0 vw:ml-50 overflow-hidden debug">
+            <div class="image-wrapper h-100">
+              <img src="../assets/Extras/People1.png" alt="">
+            </div>
+          </div>
+
           <div class="p-absolute inset m-auto d-flex justify-center" :class="rowWidth">
             <div class="row w-100 justify-center m-auto color-baby-powder" :class="rowStart">
               <!----------------------------------------------------------------->
