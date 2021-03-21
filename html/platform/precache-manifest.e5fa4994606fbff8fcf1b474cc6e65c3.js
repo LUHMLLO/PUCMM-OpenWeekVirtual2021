@@ -4,20 +4,20 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/.htaccess"
   },
   {
-    "revision": "5ad00f571d27ec029897",
+    "revision": "a4b49356fdf4d21399ac",
     "url": "/platform/css/app.1ba08c06.css"
   },
   {
-    "revision": "5ad00f571d27ec029897",
+    "revision": "a4b49356fdf4d21399ac",
     "url": "/platform/css/app.1ba08c06.css.map"
   },
   {
-    "revision": "6d0125807d4dc28efdec",
-    "url": "/platform/css/facultad.e751c338.css"
+    "revision": "454c024f5d0c26da47f3",
+    "url": "/platform/css/facultad.f8bb4264.css"
   },
   {
-    "revision": "6d0125807d4dc28efdec",
-    "url": "/platform/css/facultad.e751c338.css.map"
+    "revision": "454c024f5d0c26da47f3",
+    "url": "/platform/css/facultad.f8bb4264.css.map"
   },
   {
     "revision": "e5c0ae4599249635574d",
@@ -64,6 +64,10 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/img/furniture.364f4659.png"
   },
   {
+    "revision": "8e046156e116d67f8837c18324cfc9a4",
+    "url": "/platform/img/icon_calendar.8e046156.png"
+  },
+  {
     "revision": "ec8971e1a0e0b60455f783b7fa083002",
     "url": "/platform/img/icon_facebook.ec8971e1.png"
   },
@@ -108,16 +112,16 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/img/stand.5333f26d.jpg"
   },
   {
-    "revision": "eeb5dbb33add885d7738ad9dca9703ee",
+    "revision": "ece33b683db3fa8b4b819cfe69c2a0e2",
     "url": "/platform/index.html"
   },
   {
-    "revision": "5ad00f571d27ec029897",
-    "url": "/platform/js/app.8dd68c15.js"
+    "revision": "a4b49356fdf4d21399ac",
+    "url": "/platform/js/app.875640be.js"
   },
   {
-    "revision": "5ad00f571d27ec029897",
-    "url": "/platform/js/app.8dd68c15.js.map"
+    "revision": "a4b49356fdf4d21399ac",
+    "url": "/platform/js/app.875640be.js.map"
   },
   {
     "revision": "effbbdc26aa7d686b05d",
@@ -184,12 +188,12 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/js/exterior.c9f4907d.js.map"
   },
   {
-    "revision": "6d0125807d4dc28efdec",
-    "url": "/platform/js/facultad.0afb89af.js"
+    "revision": "454c024f5d0c26da47f3",
+    "url": "/platform/js/facultad.87788d91.js"
   },
   {
-    "revision": "6d0125807d4dc28efdec",
-    "url": "/platform/js/facultad.0afb89af.js.map"
+    "revision": "454c024f5d0c26da47f3",
+    "url": "/platform/js/facultad.87788d91.js.map"
   },
   {
     "revision": "e5c0ae4599249635574d",

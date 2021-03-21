@@ -42,7 +42,7 @@
         <div class="vw:w-190 vw:h-20 p-absolute bottom left vw:mb-105 vw:ml-450 d-flex justify-center overflow-hidden">
           <a @click="expand_PDF(programa)" class="vw:w-20 vw:h-20 d-inline-flex justify-center m-x-4" v-if="this.programa">
             <div class="image-wrapper">
-              <img src="@/assets/Extras/icon_pdf.png" alt="social" />
+              <img src="@/assets/Extras/icon_calendar.png" alt="social" />
             </div>
           </a>
           <a :href="'mailto:' + this.mail" class="vw:w-20 vw:h-20 d-inline-flex justify-center m-x-4" v-if="this.mail">
