@@ -4,11 +4,11 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/.htaccess"
   },
   {
-    "revision": "ce966a63d7055cb107a4",
+    "revision": "c556d086967493866842",
     "url": "/platform/css/app.1ba08c06.css"
   },
   {
-    "revision": "ce966a63d7055cb107a4",
+    "revision": "c556d086967493866842",
     "url": "/platform/css/app.1ba08c06.css.map"
   },
   {
@@ -108,16 +108,16 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/img/stand.5333f26d.jpg"
   },
   {
-    "revision": "ca8daf86228fd412772bb3df132ea792",
+    "revision": "6172fd6cd4c237ed5883da93ab9a1627",
     "url": "/platform/index.html"
   },
   {
-    "revision": "ce966a63d7055cb107a4",
-    "url": "/platform/js/app.c13a2dd9.js"
+    "revision": "c556d086967493866842",
+    "url": "/platform/js/app.5c60e185.js"
   },
   {
-    "revision": "ce966a63d7055cb107a4",
-    "url": "/platform/js/app.c13a2dd9.js.map"
+    "revision": "c556d086967493866842",
+    "url": "/platform/js/app.5c60e185.js.map"
   },
   {
     "revision": "fe867f641380508e06e7",
@@ -136,12 +136,12 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/js/chunk-2d0a3c21.16cb8c25.js.map"
   },
   {
-    "revision": "465c8c1bd745b27a31e0",
-    "url": "/platform/js/chunk-2d21d4e4.831965d5.js"
+    "revision": "29a24fde28aab1c48898",
+    "url": "/platform/js/chunk-2d21d4e4.579c8558.js"
   },
   {
-    "revision": "465c8c1bd745b27a31e0",
-    "url": "/platform/js/chunk-2d21d4e4.831965d5.js.map"
+    "revision": "29a24fde28aab1c48898",
+    "url": "/platform/js/chunk-2d21d4e4.579c8558.js.map"
   },
   {
     "revision": "84798a9f2da36baeea58",
@@ -160,12 +160,12 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/platform/js/chunk-2d237ca6.a35efd75.js.map"
   },
   {
-    "revision": "485aed861a98dd3a931f",
-    "url": "/platform/js/chunk-619e59de.adcc1107.js"
+    "revision": "b5bff43740828b621da4",
+    "url": "/platform/js/chunk-619e59de.dae2b905.js"
   },
   {
-    "revision": "485aed861a98dd3a931f",
-    "url": "/platform/js/chunk-619e59de.adcc1107.js.map"
+    "revision": "b5bff43740828b621da4",
+    "url": "/platform/js/chunk-619e59de.dae2b905.js.map"
   },
   {
     "revision": "84a4b129038a80baf577",

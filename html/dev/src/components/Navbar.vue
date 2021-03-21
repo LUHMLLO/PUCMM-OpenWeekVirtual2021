@@ -25,7 +25,7 @@
       </div>
       <div class="navbar-section">
         <!--------------------------------------------------------->
-        <Menu :menu="menuItems" v-if="hideAtHome" />
+        <Menu v-if="hideAtHome" class="md:d-none"/>
         <i class="cursor-pointer uil-apps font-xl d-none md:d-block pr-24" :class="[theme.color.primary]" @click="toggleSidebar" v-if="hideAtHome" />
         <i class="cursor-pointer font-xl d-block" :class="[theme.color.primary, this.themeState ? 'uil-moon' : 'uil-sun']" @click="toggleTheme" />
         <!--------------------------------------------------------->
@@ -37,11 +37,6 @@
 
 <script>
 export default {
-  props: {
-    menuItems: {
-      type: Array
-    }
-  },
   components: {
     Menu: () => import("@/components/NMenu")
   },
@@ -52,11 +47,6 @@ export default {
       } else {
         return true;
       }
-    }
-  },
-  methods: {
-    goBack: function () {
-      return this.$router.go(-1);
     }
   }
 };

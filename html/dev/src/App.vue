@@ -7,8 +7,8 @@
     <Loading v-if="isPageLoading" />
     <div>
       <div class="xs:d-none">
-        <Navbar :menuItems="computedMenuItems" v-if="computedMenuItems" />
-        <Sidebar :menuItems="computedMenuItems" v-if="computedMenuItems" />
+        <Navbar />
+        <Sidebar />
         <router-view />
         <Footer />
       </div>
@@ -38,25 +38,6 @@ export default {
   },
   data() {
     return {
-      menuItems: [
-        {
-          name: "Tour Virtual",
-          route: "/tourvirtual"
-        },
-        {
-          name: "Módulos Informativos",
-          route: "/facultad/",
-          children: [
-            { name: "Ciencias económicas y Administrativas" },
-            { name: "Ciencias Sociales, Humanidades y Artes" },
-            { name: "Ciencias e ingenierías" },
-            { name: "Ciencias de la Salud" },
-            { name: "Carreras técnicas" },
-            { name: "Investigación" },
-            { name: "Servicios Estudiantiles" }
-          ]
-        }
-      ]
     };
   }
 };
