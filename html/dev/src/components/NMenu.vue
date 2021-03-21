@@ -2,6 +2,15 @@
   <div class="d-flex justify-end content-center items-center overscroll-y-contain">
     <ul :class="[menuStyles]">
       <li class="p-16 dropdown-wrapper mb-0 m-y-auto">
+        <a
+          class="font-base md:font-md sm:font-sm font-bold uppercase toggle p-0 border-none bg-transparent"
+          href="https://www.youtube.com/watch?v=W8uD1gqkkO8"
+          target="_blank"
+        >
+          Bienvenida
+        </a>
+      </li>
+      <li class="p-16 dropdown-wrapper mb-0 m-y-auto">
         <button
           :class="[theme.color.primary]"
           class="font-base md:font-md sm:font-sm font-bold uppercase dynamic-toggle p-0 border-none bg-transparent"
@@ -22,15 +31,6 @@
             {{ programa.nombre }}
           </a>
         </div>
-      </li>
-      <li class="p-16 dropdown-wrapper mb-0 m-y-auto">
-        <a
-          class="font-base md:font-md sm:font-sm font-bold uppercase toggle p-0 border-none bg-transparent"
-          href="https://www.youtube.com/watch?v=W8uD1gqkkO8"
-          target="_blank"
-        >
-          Bienvenida
-        </a>
       </li>
       <li class="p-16 dropdown-wrapper mb-0 m-y-auto" v-for="(item, index) in menuItems" :key="index">
         <router-link
