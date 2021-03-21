@@ -123,7 +123,7 @@
           <div class="vw:w-173 vw:h-300 m-x-auto" v-for="pdf in pdfs" :key="pdf.index">
             <div class="cursor-pointer w-90 h-90 scrollbar-none overflow-hidden m-auto d-flex justify-center" @click="expand_PDF(pdf)">
               <div class="cursor-pointer p-absolute d-block bg-black-fade-1 inset w-100 h-100 z-index-10 m-auto"></div>
-              <iframe :src="pdf" class="w-100 h-100 sm:d-none" frameborder="0" scrolling="no"></iframe>
+              <iframe :src="pdf" class="w-100 h-100 md:d-none" frameborder="0" scrolling="no"></iframe>
               <iframe
                 :src="'https://docs.google.com/viewer?embedded=true&url=' + pdf"
                 class="w-100 h-100 d-none md:d-block"
@@ -139,7 +139,7 @@
     <div class="p-absolute inset w-100 h-100 d-flex justify-center z-index-10" v-if="expandedPDF">
       <div class="cursor-pointer w-100 h-100 bg-black-fade-6 p-absolute inset" @click="close_expandedPDF_Modal" />
       <div class="vw:w-800 vw:h-380 depth-6-grey-darken-4 m-auto" :class="theme.background.primary">
-        <iframe :src="this.expandedPDF" class="w-100 h-100 sm:d-none" frameborder="0"></iframe>
+        <iframe :src="this.expandedPDF" class="w-100 h-100 md:d-none" frameborder="0"></iframe>
         <iframe
           :src="'https://docs.google.com/viewer?embedded=true&url=' + this.expandedPDF"
           class="w-100 h-100 d-none md:d-block"
