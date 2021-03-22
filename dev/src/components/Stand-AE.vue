@@ -346,7 +346,7 @@ export default {
     },
     pdfs() {
       let pdf_array = [];
-      console.log(this.stand.acf);
+      //console.log(this.stand.acf);
       if (this.stand.acf.pdfs_divididos_por_campus == true) {
         switch (this.$route.meta.city) {
           case "santiago":
