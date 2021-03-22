@@ -31,12 +31,14 @@ const app = new Vue({
 
 router.beforeEach((to, from, next) => {
   store.dispatch("set_theme");
+  store.dispatch("set_dissmiss_state");
   app.loading = true;
   next();
 });
 
 router.afterEach(() => {
   store.dispatch("set_theme");
+  store.dispatch("set_dissmiss_state");
   app.$nextTick(function () {
     setTimeout(function () {
       app.loading = false;

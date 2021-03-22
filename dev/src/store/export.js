@@ -4,7 +4,8 @@ Vue.mixin({
   computed: {
     ...mapGetters({
       sidebarState: "get_sidebarState",
-      themeState: "get_themeState"
+      themeState: "get_themeState",
+      movilAlertState: "get_Alert_State"
     })
   },
   methods: {
@@ -12,8 +13,13 @@ Vue.mixin({
       this.$store.dispatch("toggleSidebar");
     },
     closeSidebar() {
-      if (this.sidebarState == true) {
+      if (this.movilAlertState == true) {
         this.$store.dispatch("toggleSidebar");
+      }
+    },
+    dismissMovilAlert() {
+      if (this.movilAlertState == true) {
+        this.$store.dispatch("dissmiss_alert");
       }
     },
     toggleTheme() {

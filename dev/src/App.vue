@@ -6,13 +6,11 @@
   >
     <Loading v-if="isPageLoading" />
     <div>
-      <div class="xs:d-none">
-        <Navbar />
-        <Sidebar />
-        <router-view />
-        <Footer />
-      </div>
-      <MovilAlert />
+      <Navbar />
+      <Sidebar />
+      <router-view />
+      <Footer />
+      <MovilAlert v-if="movilAlertState" />
     </div>
   </div>
 </template>

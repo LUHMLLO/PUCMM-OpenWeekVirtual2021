@@ -11,6 +11,7 @@
       </div>
       <h1 class="font-4xl xs:font-2xl font-sans">OPEN WEEK VIRTUAL no puede ser visualizado de manera vertical</h1>
       <h2 class="font-2xl xs:font-xl font-sans">Porfavor rota tu dispositivo</h2>
+      <button @click="dismissMovilAlert" class="mt-32 p-x-32 p-y-16 uppercase font-bold font-sm border border-solid border-white-fade-8 depth-1-grey-darken-4 bg-transparent color-baby-powder">Entiendo, lo tomare en cuenta</button>
     </div>
   </div>
 </template>
