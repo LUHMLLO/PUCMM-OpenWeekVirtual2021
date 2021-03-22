@@ -73,26 +73,34 @@
         </div>
 
         <div class="vw:w-126 vw:h-230 p-absolute bottom left vw:mb-40 vw:ml-35">
-          <a :href="banner_1_url" target="_blank" class="d-flex w-100 h-100 overflow-hidden border-white-8 border-solid border-w-2 round-4 depth-1">
+          <a
+            :href="banners_URL[0].url"
+            target="_blank"
+            class="d-flex w-100 h-100 overflow-hidden border-white-8 border-solid border-w-2 round-4 depth-1"
+          >
             <img
               src="http://openweek2021.wh100.pucmm.edu.do/wp-content/uploads/2021/03/arte-general-scaled.jpg"
               alt="banner_1"
               class="w-100 h-100"
-              v-if="!banner_1"
+              v-if="!banners[0].img"
             />
-            <img :src="banner_1" alt="banner_1" class="w-100 h-100" v-else />
+            <img :src="banners[0].img" alt="banner_1" class="w-100 h-100" v-else />
           </a>
         </div>
 
         <div class="vw:w-126 vw:h-230 p-absolute bottom right vw:mb-40 vw:mr-85">
-          <a :href="banner_2_url" target="_blank" class="d-flex w-100 h-100 overflow-hidden border-white-8 border-solid border-w-2 round-4 depth-1">
+          <a
+            :href="banners_URL[1].url"
+            target="_blank"
+            class="d-flex w-100 h-100 overflow-hidden border-white-8 border-solid border-w-2 round-4 depth-1"
+          >
             <img
               src="http://openweek2021.wh100.pucmm.edu.do/wp-content/uploads/2021/03/arte-general-scaled.jpg"
               alt="banner_2"
               class="w-100 h-100"
-              v-if="!banner_2"
+              v-if="!banners[1].img"
             />
-            <img :src="banner_2" alt="banner_2" class="w-100 h-100" v-else />
+            <img :src="banners[1].img" alt="banner_2" class="w-100 h-100" v-else />
           </a>
         </div>
 
@@ -179,17 +187,34 @@ export default {
     logo() {
       return this.stand.acf.logo;
     },
-    banner_1() {
-      return this.stand.acf.banner_1;
+    banners() {
+      let banners = [];
+      banners.push({ img: this.stand.acf.banner_1 });
+      banners.push({ img: this.stand.acf.banner_2 });
+      return banners;
     },
-    banner_1_url() {
-      return this.stand.acf.enlace_banner_1;
-    },
-    banner_2() {
-      return this.stand.acf.banner_2;
-    },
-    banner_2_url() {
-      return this.stand.acf.enlace_banner_2;
+    banners_URL() {
+      let banners_urls = [];
+      switch (this.$route.meta.city) {
+        case "santiago":
+          banners_urls.push({ url: this.stand.acf.enlace_banner_1 });
+          banners_urls.push({ url: this.stand.acf.enlace_banner_2 });
+          break;
+        case "santodomingo":
+          if (this.stand.acf.enlace_banner_1_2) {
+            banners_urls.push({ url: this.stand.acf.enlace_banner_1_2 });
+          } else {
+            banners_urls.push({ url: this.stand.acf.enlace_banner_1 });
+          }
+
+          if (this.stand.acf.enlace_banner_2_2) {
+            banners_urls.push({ url: this.stand.acf.enlace_banner_2_2 });
+          } else {
+            banners_urls.push({ url: this.stand.acf.enlace_banner_2 });
+          }
+          break;
+      }
+      return banners_urls;
     },
     videoListFromStand() {
       let videoList = [];
@@ -337,7 +362,7 @@ export default {
       this.showExpandedPdfModal = false;
     },
     close_expandedPDF_Modal: function () {
-      this.showPdfModal = false
+      this.showPdfModal = false;
       this.expandedPDF = "";
       this.showExpandedPdfModal = false;
     },
