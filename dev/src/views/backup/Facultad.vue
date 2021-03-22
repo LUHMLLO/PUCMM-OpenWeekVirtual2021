@@ -175,7 +175,7 @@ export default {
   },
   methods: {
     setStand: function (stand) {
-      console.log(stand);
+      //console.log(stand);
       this.selected_stand = stand.replace(/[, ]+/g, "-").toLowerCase();
     },
     autoExpand: function () {
