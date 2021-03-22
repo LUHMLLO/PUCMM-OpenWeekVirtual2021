@@ -256,7 +256,7 @@ export default {
           this.standModel = Stand_tep;
           break;
         case "investigacion":
-          this.standModel = Stand_tep;
+          this.standModel = Stand_standar;
           break;
         default:
           this.standModel = Stand_standar;
