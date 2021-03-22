@@ -61,7 +61,7 @@
                   </div>
 
                   <div
-                    class="cursor-pointer depth-1 vw:w-20 vw:h-20 p-absolute bottom left vw:mb-26 vw:ml-61 overflow-hidden border-white-8 border-solid border-w-1 round-3 depth-1 bg-white"
+                    class="cursor-pointer depth-1 vw:w-20 vw:h-20 p-absolute bottom left vw:mb-26 vw:ml-61 overflow-hidden border-white-fade-8 border-solid border-w-1 round-3 depth-1 bg-white"
                   >
                     <div class="image-wrapper h-100">
                       <img :src="carrera.acf.logo" alt="carrera" />
@@ -70,7 +70,7 @@
                   <!----------------------------------------------------------------->
 
                   <div
-                    class="cursor-pointer depth-1 vw:w-30 vw:h-50 p-absolute bottom left vw:mb-16 vw:ml-19 overflow-hidden border-white-8 border-solid border-w-1 round-3 depth-1"
+                    class="cursor-pointer depth-1 vw:w-30 vw:h-50 p-absolute bottom left vw:mb-16 vw:ml-19 overflow-hidden border-white-fade-8 border-solid border-w-1 round-3 depth-1"
                   >
                     <div class="image-wrapper h-100">
                       <img
@@ -83,7 +83,7 @@
                   <!----------------------------------------------------------------->
 
                   <div
-                    class="cursor-pointer depth-1 vw:w-30 vw:h-50 p-absolute bottom right vw:mb-16 vw:mr-2 overflow-hidden border-white-8 border-solid border-w-1 round-3 depth-1"
+                    class="cursor-pointer depth-1 vw:w-30 vw:h-50 p-absolute bottom right vw:mb-16 vw:mr-2 overflow-hidden border-white-fade-8 border-solid border-w-1 round-3 depth-1"
                   >
                     <div class="image-wrapper h-100">
                       <img
@@ -183,7 +183,7 @@ export default {
           return "";
       }
     },
-    chooseStandModel: function () {
+    chooseStandModel: function() {
       switch (this.facultad_vueParam_To_wpSlug) {
         case "carreras-tecnicas":
           //console.log(Stand1);
@@ -195,7 +195,7 @@ export default {
     }
   },
   methods: {
-    facultadBySlug: async function () {
+    facultadBySlug: async function() {
       //
       //se utiliza para obtener la facultad usando el slug que wordpress le asigna
       //
@@ -208,7 +208,7 @@ export default {
         })
         .catch(console.log);
     },
-    carrerasByCategoryID: async function () {
+    carrerasByCategoryID: async function() {
       //
       //se utiliza para obtener todas las carreras que tengan esta facultad/categoria
       //
@@ -232,7 +232,7 @@ export default {
         }
       }
     },
-    removeMarkedStands: function () {
+    removeMarkedStands: function() {
       for (let carrera of this.carreras) {
         //console.log(carrera);
         if (carrera.acf.campus) {
@@ -242,7 +242,7 @@ export default {
         }
       }
     },
-    fetchEverything: async function () {
+    fetchEverything: async function() {
       this.selected_stand = "";
       this.stands = [];
       this.carreras = [];
@@ -256,7 +256,7 @@ export default {
     }
   },
   watch: {
-    facultad_vueParam_To_wpSlug: function () {
+    facultad_vueParam_To_wpSlug: function() {
       this.fetchEverything();
     }
   }

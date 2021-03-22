@@ -34,7 +34,7 @@
         </div>
 
         <div class="vw:w-80 vw:h-80 p-absolute bottom left vw:mb-42 vw:ml-255">
-          <div class="w-100 h-100 overflow-hidden border-white-8 border-solid border-w-3 round-6 bg-white">
+          <div class="w-100 h-100 overflow-hidden border-white-fade-8 border-solid border-w-3 round-6 bg-white">
             <img :src="logo" alt="stand" class="w-100 h-100" />
           </div>
         </div>
@@ -73,7 +73,7 @@
         </div>
         <!----------------------------------------------------------------->
         <div class="vw:w-116 vw:h-260 p-absolute bottom left vw:mb-30 vw:ml-40 d-flex flex-column flex-between">
-          <a :href="banner_1_url" target="_blank" class="w-100 vw:h-80 overflow-hidden border-white-8 border-solid border-w-2 round-4 depth-1 m-auto">
+          <a :href="banner_1_url" target="_blank" class="w-100 vw:h-80 overflow-hidden border-white-fade-8 border-solid border-w-2 round-4 depth-1 m-auto">
             <img
               src="http://openweek2021.wh100.pucmm.edu.do/wp-content/uploads/2021/03/arte-general-scaled.jpg"
               alt="banner_1"
@@ -85,7 +85,7 @@
           <a
             :href="button.url"
             target="_blank"
-            class="w-100 vw:h-30 overflow-hidden border-white-8 border-solid border-w-2 round-4 depth-1 m-auto"
+            class="w-100 vw:h-30 overflow-hidden border-white-fade-8 border-solid border-w-2 round-4 depth-1 m-auto"
             v-for="button in banners_botones_1_5"
             :key="button.index"
           >
@@ -95,13 +95,13 @@
         <div class="vw:w-116 vw:h-260 p-absolute bottom right vw:mb-30 vw:mr-90 d-flex flex-column flex-between">
           <a
             :href="button.url"
-            class="w-100 vw:h-30 overflow-hidden border-white-8 border-solid border-w-2 round-4 depth-1 m-auto"
+            class="w-100 vw:h-30 overflow-hidden border-white-fade-8 border-solid border-w-2 round-4 depth-1 m-auto"
             v-for="button in banners_botones_6_10"
             :key="button.index"
           >
             <img :src="button.img" alt="button" class="w-100 h-100" />
           </a>
-          <a @click="expand_PDF(banner_2_pdf)" class="w-100 vw:h-100 overflow-hidden border-white-8 border-solid border-w-2 round-4 depth-1 m-auto">
+          <a @click="expand_PDF(banner_2_pdf)" class="w-100 vw:h-100 overflow-hidden border-white-fade-8 border-solid border-w-2 round-4 depth-1 m-auto">
             <img
               src="http://openweek2021.wh100.pucmm.edu.do/wp-content/uploads/2021/03/arte-general-scaled.jpg"
               alt="banner_2"
@@ -113,7 +113,7 @@
         </div>
         <div class="vw:w-110 vw:h-80 p-absolute bottom left vw:mb-165 vw:ml-275" v-if="isPDFS">
           <div
-            class="vw:p-50 w-100 h-100 overflow-hidden border-white-8 border-solid border-w-2 round-4 depth-1 bg-grey-darken-4 d-flex justify-center cursor-pointer"
+            class="vw:p-50 w-100 h-100 overflow-hidden border-white-fade-8 border-solid border-w-2 round-4 depth-1 bg-grey-darken-4 d-flex justify-center cursor-pointer"
             @click="toggle_PDF_Modal"
           >
             <div class="row overflow-hidden w-80 h-80 m-auto">

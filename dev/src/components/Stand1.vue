@@ -34,7 +34,7 @@
         </div>
 
         <div class="vw:w-80 vw:h-80 p-absolute bottom left vw:mb-42 vw:ml-255">
-          <div class="w-100 h-100 overflow-hidden border-white-8 border-solid border-w-3 round-6 bg-white">
+          <div class="w-100 h-100 overflow-hidden border-white-fade-8 border-solid border-w-3 round-6 bg-white">
             <img :src="logo" alt="stand" class="w-100 h-100" />
           </div>
         </div>
@@ -76,7 +76,7 @@
           <a
             :href="banners_URL[0].url"
             target="_blank"
-            class="d-flex w-100 h-100 overflow-hidden border-white-8 border-solid border-w-2 round-4 depth-1"
+            class="d-flex w-100 h-100 overflow-hidden border-white-fade-8 border-solid border-w-2 round-4 depth-1"
           >
             <img
               src="http://openweek2021.wh100.pucmm.edu.do/wp-content/uploads/2021/03/arte-general-scaled.jpg"
@@ -92,7 +92,7 @@
           <a
             :href="banners_URL[1].url"
             target="_blank"
-            class="d-flex w-100 h-100 overflow-hidden border-white-8 border-solid border-w-2 round-4 depth-1"
+            class="d-flex w-100 h-100 overflow-hidden border-white-fade-8 border-solid border-w-2 round-4 depth-1"
           >
             <img
               src="http://openweek2021.wh100.pucmm.edu.do/wp-content/uploads/2021/03/arte-general-scaled.jpg"
@@ -106,7 +106,7 @@
 
         <div class="vw:w-110 vw:h-80 p-absolute bottom left vw:mb-165 vw:ml-275" v-if="isPDFS">
           <div
-            class="vw:p-50 w-100 h-100 overflow-hidden border-white-8 border-solid border-w-2 round-4 depth-1 bg-grey-darken-4 d-flex justify-center cursor-pointer"
+            class="vw:p-50 w-100 h-100 overflow-hidden border-white-fade-8 border-solid border-w-2 round-4 depth-1 bg-grey-darken-4 d-flex justify-center cursor-pointer"
             @click="toggle_PDF_Modal"
           >
             <div class="row overflow-hidden w-80 h-80 m-auto">
