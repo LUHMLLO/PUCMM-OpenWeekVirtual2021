@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <link rel="shortcut icon" href="./platform/icon.png" />
+    <title>OPEN WEEK VIRTUAL 2021</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/mindesignsystem@0.0.84/css/stable-1.0.0/main.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/mindesignsystem@0.0.84/css/theme/main.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/mindesignsystem@0.0.84/css/viewport/main.css" />
+    <link type="text/css" rel="stylesheet" href="https://unicons.iconscout.com/release/v3.0.6/css/line.css" />
+  </head>
+  <body>
+    <!--------------------------------------------------------->
+    <div id="navbar" class="navbar z-index-11 depth-6 bg-white color-dark-powder" :class="[theme.background.navbar, theme.color.primary]">
+      <div class="navbar-content container p-y-16">
+        <div class="navbar-section">
+          <a href="/" class="d-flex">
+            <!--------------------------------------------------------->
+            <div class="width-80 m-y-auto ml-0 mr-16">
+              <div class="image-wrapper">
+                <img src="http://openweek2021.wh100.pucmm.edu.do/wp-content/uploads/2021/03/pucmm_icon.png" alt="logo" />
+              </div>
+            </div>
+            <!--------------------------------------------------------->
+            <div class="m-y-auto text-left" :class="[theme.color.primary]">
+              <h4 class="font-xl mt-auto mb-0 font-helvetic font-bold">PUCMM</h4>
+              <small class="font-xs font-bold mt-0 mb-auto d-block font-helvetic font-bold">Pontificia Universidad Catolica</small>
+              <small class="font-xs font-bold m-y-0 d-block font-helvetic font-bold">Madre y Maestra</small>
+            </div>
+            <!--------------------------------------------------------->
+          </a>
+        </div>
+        <div class="navbar-section"></div>
+      </div>
+    </div>
+    <!----------------------------------------------------------------->
+    <header class="header height-350 overflow-hidden">
+      <div class="image-wrapper h-100">
+        <img src="http://openweek2021.wh100.pucmm.edu.do/wp-content/uploads/2021/03/banner-1.png" alt="banner" />
+      </div>
+    </header>
+    <!----------------------------------------------------------------->
+    <section class="pt-50">
+      <div class="container d-flex flex-column pb-50">
+        <h1 class="font-4xl uppercase text-center mt-0 font-bold color-blue-darken-4 mb-16" :class="[theme.color.accent]">Open Week PUCMM 2021</h1>
+        <h4 class="font-xl uppercase text-center mt-0 font-bold color-dark-powder m-y-0" :class="[theme.color.primary]">
+          Tiempo para iniciar el evento
+        </h4>
+      </div>
+    </section>
+    <!----------------------------------------------------------------->
+
+    <section class="pb-50 mb-50">
+      <div class="container d-flex justify-center">
+        <ul class="m-auto text-center d-inline-flex justify-center m-0" id="countdown1">
+          <li class="p-y-16 p-x-32 mb-0 m-auto d-inline-flex flex-column justify-center content-center">
+            <h1 class="d-block uppercase font-bold font-4xl display mb-0 color-blue-darken-4 mt-0 days">00</h1>
+            <span class="d-block uppercase font-bold font-sm timeRefDays">dias</span>
+          </li>
+          <li class="p-y-16 p-x-32 mb-0 m-auto d-inline-flex flex-column justify-center content-center">
+            <h2 class="d-block uppercase font-bold font-4xl display mb-0 color-blue-darken-4 mt-0 hours">00</h2>
+            <span class="d-block uppercase font-bold font-sm timeRefHours">horas</span>
+          </li>
+          <li class="p-y-16 p-x-32 mb-0 m-auto d-inline-flex flex-column justify-center content-center">
+            <h3 class="d-block uppercase font-bold font-4xl display mb-0 color-blue-darken-4 mt-0 minutes">00</h3>
+            <span class="d-block uppercase font-bold font-sm timeRefMinutes">minutos</span>
+          </li>
+          <li class="p-y-16 p-x-32 mb-0 m-auto d-inline-flex flex-column justify-center content-center">
+            <h4 class="d-block uppercase font-bold font-4xl display mb-0 color-blue-darken-4 mt-0 seconds">00</h4>
+            <span class="d-block uppercase font-bold font-sm timeRefSeconds">segundos</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+    <!----------------------------------------------------------------->
+
+    <div id="footer" class="p-y-50 border-t" :class="[theme.color.accent]">
+      <div class="container d-flex flex-column pb-50">
+        <div class="row">
+          <a
+            href="https://www.facebook.com/pucmm/"
+            class="width-50 height-50 d-flex justify-center content-center round-6 m-x-8 bg-blue-darken-4"
+            :class="[theme.background.accent]"
+          >
+            <i class="uil-facebook font-xl icon m-auto color-baby-powder"></i>
+          </a>
+          <a
+            href="https://twitter.com/pucmm"
+            class="width-50 height-50 d-flex justify-center content-center round-6 m-x-8 bg-blue-darken-4"
+            :class="[theme.background.accent]"
+          >
+            <i class="uil-twitter font-xl icon m-auto color-baby-powder"></i>
+          </a>
+          <a
+            href="https://www.instagram.com/pucmm"
+            class="width-50 height-50 d-flex justify-center content-center round-6 m-x-8 bg-blue-darken-4"
+            :class="[theme.background.accent]"
+          >
+            <i class="uil-instagram font-xl icon m-auto color-baby-powder"></i>
+          </a>
+          <a
+            href="https://www.youtube.com/user/PucmmTV"
+            class="width-50 height-50 d-flex justify-center content-center round-6 m-x-8 bg-blue-darken-4"
+            :class="[theme.background.accent]"
+          >
+            <i class="uil-youtube font-xl icon m-auto color-baby-powder"></i>
+          </a>
+          <a
+            href="https://do.linkedin.com/school/pontificia-universidad-catolica-madre-y-maestra/"
+            class="width-50 height-50 d-flex justify-center content-center round-6 m-x-8 bg-blue-darken-4"
+            :class="[theme.background.accent]"
+          >
+            <i class="uil-linkedin font-xl icon m-auto color-baby-powder"></i>
+          </a>
+        </div>
+        <small class="m-auto pt-50" :class="[theme.color.primary]">@2010 - 2021</small>
+      </div>
+    </div>
+    <!----------------------------------------------------------------->
+  </body>
+</html>
+
+<script>
+  /*
+   * Basic Count Down to Date and Time
+   * Author: @guwii / guwii.com
+   * https://guwii.com/bytes/easy-countdown-to-date-with-javascript-jquery/
+   */
+  window.onload = function () {
+    // Month Day, Year Hour:Minute:Second, id-of-element-container
+    countDownToTime("Mar 22, 2021 00:00:00", "countdown1"); // ****** Change this line!
+  };
+  function countDownToTime(countTo, id) {
+    countTo = new Date(countTo).getTime();
+    var now = new Date(),
+      countTo = new Date(countTo),
+      timeDifference = countTo - now;
+
+    var secondsInADay = 60 * 60 * 1000 * 24,
+      secondsInAHour = 60 * 60 * 1000;
+
+    days = Math.floor((timeDifference / secondsInADay) * 1);
+    hours = Math.floor(((timeDifference % secondsInADay) / secondsInAHour) * 1);
+    mins = Math.floor((((timeDifference % secondsInADay) % secondsInAHour) / (60 * 1000)) * 1);
+    secs = Math.floor(((((timeDifference % secondsInADay) % secondsInAHour) % (60 * 1000)) / 1000) * 1);
+
+    var idEl = document.getElementById(id);
+    idEl.getElementsByClassName("days")[0].innerHTML = days;
+    idEl.getElementsByClassName("hours")[0].innerHTML = hours;
+    idEl.getElementsByClassName("minutes")[0].innerHTML = mins;
+    idEl.getElementsByClassName("seconds")[0].innerHTML = secs;
+
+    clearTimeout(countDownToTime.interval);
+    countDownToTime.interval = setTimeout(function () {
+      countDownToTime(countTo, id);
+    }, 1000);
+  }
+</script>
+
+<style>
+  @import url("https://fonts.googleapis.com/css2?family=Open+Sans&display=swap");
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  p,
+  span,
+  ul,
+  li,
+  ol,
+  a,
+  small,
+  button {
+    font-family: "Open Sans", sans-serif !important;
+  }
+  .display{
+    font-size: 6rem !important;
+    margin-bottom: 1.2rem !important;
+  }
+</style>
