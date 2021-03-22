@@ -152,3 +152,7 @@ build
 ############################
 logs
 /logs
+logs/
+logs/*
+*/logs
+
