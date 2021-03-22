@@ -88,11 +88,11 @@
           </a>
         </div>
 
-        <div class="vw:w-126 vw:h-230 p-absolute bottom right vw:mb-40 vw:mr-85">
+        <div class="vw:w-126 vw:h-250 p-absolute bottom right vw:mb-35 vw:mr-85 d-flex flex-column justify-between">
           <a
             :href="banners_URL[1].url"
             target="_blank"
-            class="d-flex w-100 h-100 overflow-hidden border-white-fade-8 border-solid border-w-2 round-4 depth-1"
+            class="d-flex w-100 vw:h-120 overflow-hidden border-white-fade-8 border-solid border-w-2 round-4 depth-1 mt-0 mb-auto"
           >
             <img
               src="http://openweek2021.wh100.pucmm.edu.do/wp-content/uploads/2021/03/arte-general-scaled.jpg"
@@ -101,6 +101,19 @@
               v-if="!banners[1].img"
             />
             <img :src="banners[1].img" alt="banner_2" class="w-100 h-100" v-else />
+          </a>
+          <a
+            :href="banners_URL[2].url"
+            target="_blank"
+            class="d-flex w-100 vw:h-120 overflow-hidden border-white-fade-8 border-solid border-w-2 round-4 depth-1 mt-auto mb-0"
+          >
+            <img
+              src="http://openweek2021.wh100.pucmm.edu.do/wp-content/uploads/2021/03/arte-general-scaled.jpg"
+              alt="banner_2"
+              class="w-100 h-100"
+              v-if="!banners[2].img"
+            />
+            <img :src="banners[2].img" alt="banner_2" class="w-100 h-100" v-else />
           </a>
         </div>
 
@@ -191,6 +204,7 @@ export default {
       let banners = [];
       banners.push({ img: this.stand.acf.banner_1 });
       banners.push({ img: this.stand.acf.banner_2 });
+      banners.push({ img: this.stand.acf.banner_3 });
       return banners;
     },
     banners_URL() {
@@ -199,6 +213,7 @@ export default {
         case "santiago":
           banners_urls.push({ url: this.stand.acf.enlace_banner_1 });
           banners_urls.push({ url: this.stand.acf.enlace_banner_2 });
+          banners_urls.push({ url: this.stand.acf.enlace_banner_3 });
           break;
         case "santodomingo":
           if (this.stand.acf.enlace_banner_1_2) {
@@ -211,6 +226,12 @@ export default {
             banners_urls.push({ url: this.stand.acf.enlace_banner_2_2 });
           } else {
             banners_urls.push({ url: this.stand.acf.enlace_banner_2 });
+          }
+
+          if (this.stand.acf.enlace_banner_2_3) {
+            banners_urls.push({ url: this.stand.acf.enlace_banner_2_3 });
+          } else {
+            banners_urls.push({ url: this.stand.acf.enlace_banner_3 });
           }
           break;
       }

@@ -16,7 +16,7 @@ const actions = {
     },
     async set_dissmiss_state() {
         let dismissState = JSON.parse(localStorage.getItem("movilAlertState"));
-        console.log(dismissState)
+        //console.log(dismissState)
         if (dismissState == false) {
             state.showAlert = false;
         } else {

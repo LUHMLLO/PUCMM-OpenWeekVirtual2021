@@ -103,7 +103,7 @@
           </div>
         </div>
 
-        <component :is="chooseStandModel" v-if="selected_stand" :stand="selected_stand" />
+        <component :is="standModel" v-if="selected_stand" :stand="selected_stand" />
 
         <div class="vw:w-20 vw:h-20 d-flex justify-center p-absolute top right vw:mt-25 vw:mr-25" v-if="closable && selected_stand">
           <i class="cursor-pointer uil-multiply mt-0 mr-0 mb-0 ml-auto font-xl color-white" @click="selected_stand = false" />
@@ -115,11 +115,13 @@
 </template>
 
 <script>
-import Stand1 from "@/components/Stand1";
-import Stand2 from "@/components/Stand2";
+import Stand_standar from "@/components/Stand-standar";
+import Stand_tep from "@/components/Stand-tep";
+import Stand_AE from "@/components/Stand-AE";
 export default {
   data() {
     return {
+      standModel: "",
       selected_stand: "",
       closable: true,
       facultad_ID: "facultad id : if u see this, it means im not working",
@@ -182,20 +184,10 @@ export default {
         default:
           return "";
       }
-    },
-    chooseStandModel: function() {
-      switch (this.facultad_vueParam_To_wpSlug) {
-        case "carreras-tecnicas":
-          //console.log(Stand1);
-          return Stand2;
-        default:
-          //console.log(Stand1);
-          return Stand1;
-      }
     }
   },
   methods: {
-    facultadBySlug: async function() {
+    facultadBySlug: async function () {
       //
       //se utiliza para obtener la facultad usando el slug que wordpress le asigna
       //
@@ -208,7 +200,7 @@ export default {
         })
         .catch(console.log);
     },
-    carrerasByCategoryID: async function() {
+    carrerasByCategoryID: async function () {
       //
       //se utiliza para obtener todas las carreras que tengan esta facultad/categoria
       //
@@ -232,7 +224,7 @@ export default {
         }
       }
     },
-    removeMarkedStands: function() {
+    removeMarkedStands: function () {
       for (let carrera of this.carreras) {
         //console.log(carrera);
         if (carrera.acf.campus) {
@@ -242,7 +234,7 @@ export default {
         }
       }
     },
-    fetchEverything: async function() {
+    fetchEverything: async function () {
       this.selected_stand = "";
       this.stands = [];
       this.carreras = [];
@@ -250,13 +242,30 @@ export default {
       await this.carrerasByCategoryID();
       this.removeMarkedStands();
     },
-    setStand: function (carrera) {
-      //console.log(carrera);
+    setStand: async function (carrera) {
+      await this.chooseStandModel(carrera);
       this.selected_stand = carrera;
+    },
+    chooseStandModel: function (carrera) {
+      //console.log(carrera.slug);
+      switch (carrera.slug) {
+        case "asistencia-economica":
+          this.standModel = Stand_AE;
+          break;
+        case "tep":
+          this.standModel = Stand_tep;
+          break;
+        case "investigacion":
+          this.standModel = Stand_tep;
+          break;
+        default:
+          this.standModel = Stand_standar;
+          break;
+      }
     }
   },
   watch: {
-    facultad_vueParam_To_wpSlug: function() {
+    facultad_vueParam_To_wpSlug: function () {
       this.fetchEverything();
     }
   }
