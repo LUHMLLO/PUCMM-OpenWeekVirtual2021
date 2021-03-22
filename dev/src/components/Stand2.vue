@@ -19,7 +19,7 @@
         <!----------------------------------------------------------------->
         <div class="p-absolute inset w-100 h-100 d-flex justify-center z-index-10" v-if="videoPlayerModal">
           <div class="cursor-pointer w-100 h-100 bg-black-fade-8 p-absolute inset" @click="toggleVideoPlayerModal" />
-          <div class="vw:w-800 vw:h-240 depth-6-grey-darken-4 m-auto" :class="theme.background.primary">
+          <div class="vw:w-800 vw:h-240 depth-6-grey-darken-4 m-auto">
             <div class="row justify-center content-center">
               <div class="col-6 vw:h-240 m-auto" v-for="video in videoListFromStand" :key="video.index">
                 <VideoPlayer :VideoSrc="video.url" />
@@ -101,11 +101,7 @@
           >
             <img :src="button.img" alt="button" class="w-100 h-100" />
           </a>
-          <a
-            :href="banner_2_url"
-            target="_blank"
-            class="w-100 vw:h-100 overflow-hidden border-white-8 border-solid border-w-2 round-4 depth-1 m-auto"
-          >
+          <a @click="expand_PDF(banner_2_pdf)" class="w-100 vw:h-100 overflow-hidden border-white-8 border-solid border-w-2 round-4 depth-1 m-auto">
             <img
               src="http://openweek2021.wh100.pucmm.edu.do/wp-content/uploads/2021/03/arte-general-scaled.jpg"
               alt="banner_2"
@@ -209,6 +205,9 @@ export default {
     },
     banner_2_url() {
       return this.stand.acf.enlace_banner_2;
+    },
+    banner_2_pdf() {
+      return this.stand.acf.banner_2_pdf;
     },
     videoListFromStand() {
       let videoList = [];

@@ -12,14 +12,14 @@
         </div>
 
         <!----------------------------------------------------------------->
-        <div class="vw:w-192 vw:h-108 p-absolute top left vw:mt-180 vw:ml-450 d-flex justify-center bg-black depth-1" v-if="videoListFromStand">
+        <div class="vw:w-192 vw:h-108 p-absolute top left vw:mt-180 vw:ml-450 d-flex justify-center depth-1" v-if="videoListFromStand">
           <div class="inset p-absolute w-100 h-100 cursor-pointer z-index-10" @click="toggleVideoPlayerModal" />
           <VideoPlayer :VideoSrc="video.url" style="pointer-events: none !important" v-for="video in videoListFromStand" :key="video.index" />
         </div>
         <!----------------------------------------------------------------->
         <div class="p-absolute inset w-100 h-100 d-flex justify-center z-index-10" v-if="videoPlayerModal">
           <div class="cursor-pointer w-100 h-100 bg-black-fade-8 p-absolute inset" @click="toggleVideoPlayerModal" />
-          <div class="vw:w-800 vw:h-240 depth-6-grey-darken-4 m-auto" :class="theme.background.primary">
+          <div class="vw:w-800 vw:h-240 depth-6-grey-darken-4 m-auto">
             <div class="row justify-center content-center">
               <div class="col-6 vw:h-240 m-auto" v-for="video in videoListFromStand" :key="video.index">
                 <VideoPlayer :VideoSrc="video.url" />
@@ -220,19 +220,31 @@ export default {
       let videoList = [];
       switch (this.$route.meta.city) {
         case "santiago":
-          if (this.stand.acf.video_1_1 != "" && this.stand.acf.video_1_1 != false) {
+          if (this.stand.acf.video_1_1) {
             videoList.push({ url: this.stand.acf.video_1_1 });
           }
-          if (this.stand.acf.video_1_2 != "" && this.stand.acf.video_1_2 != false) {
+          if (this.stand.acf.video_1_2) {
             videoList.push({ url: this.stand.acf.video_1_2 });
+          }
+          if (this.stand.acf.video_1_3) {
+            videoList.push({ url: this.stand.acf.video_1_3 });
+          }
+          if (this.stand.acf.video_1_4) {
+            videoList.push({ url: this.stand.acf.video_1_4 });
           }
           break;
         case "santodomingo":
-          if (this.stand.acf.video_2_1 != "" && this.stand.acf.video_2_1 != false) {
+          if (this.stand.acf.video_2_1) {
             videoList.push({ url: this.stand.acf.video_2_1 });
           }
-          if (this.stand.acf.video_2_2 != "" && this.stand.acf.video_2_2 != false) {
+          if (this.stand.acf.video_2_2) {
             videoList.push({ url: this.stand.acf.video_2_2 });
+          }
+          if (this.stand.acf.video_2_3) {
+            videoList.push({ url: this.stand.acf.video_2_3 });
+          }
+          if (this.stand.acf.video_2_4) {
+            videoList.push({ url: this.stand.acf.video_2_4 });
           }
           break;
       }
