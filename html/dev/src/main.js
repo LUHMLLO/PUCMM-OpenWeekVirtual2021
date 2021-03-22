@@ -12,7 +12,7 @@ Vue.prototype.$axios = axios;
 import VueGtag from "vue-gtag";
 Vue.use(VueGtag, {
   config: {
-    id: "AW-815694055",
+    id: "AW-627047846",
     params: {
       send_page_view: false,
       anonymize_ip: true
