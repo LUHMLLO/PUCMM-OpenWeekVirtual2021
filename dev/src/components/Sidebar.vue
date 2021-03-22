@@ -11,9 +11,6 @@
 export default {
   components: {
     Menu: () => import("@/components/NMenu")
-  },
-  data() {
-    return {};
   }
 };
 </script>

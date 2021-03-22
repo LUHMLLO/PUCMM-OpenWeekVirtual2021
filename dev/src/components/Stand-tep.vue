@@ -3,6 +3,7 @@
     <!----------------------------------------------------------------->
     <div class="w-100 p-relative overflow-hidden">
       <div class="vw:w-1000 vw:h-420 overflow-hidden p-relative">
+        <!----------------------------------------------------------------->
         <div class="image-background">
           <img src="@/assets/Stand/stand.jpg" alt="bg" />
           <img src="@/assets/Stand/furniture.png" alt="bg" class="" />
@@ -73,7 +74,11 @@
         </div>
         <!----------------------------------------------------------------->
         <div class="vw:w-116 vw:h-260 p-absolute bottom left vw:mb-30 vw:ml-40 d-flex flex-column flex-between">
-          <a :href="banner_1_url" target="_blank" class="w-100 vw:h-80 overflow-hidden border-white-fade-8 border-solid border-w-2 round-4 depth-1 m-auto">
+          <a
+            :href="banner_1_url"
+            target="_blank"
+            class="w-100 vw:h-80 overflow-hidden border-white-fade-8 border-solid border-w-2 round-4 depth-1 m-auto"
+          >
             <img
               src="http://openweek2021.wh100.pucmm.edu.do/wp-content/uploads/2021/03/arte-general-scaled.jpg"
               alt="banner_1"
@@ -101,7 +106,10 @@
           >
             <img :src="button.img" alt="button" class="w-100 h-100" />
           </a>
-          <a @click="expand_PDF(banner_2_pdf)" class="w-100 vw:h-100 overflow-hidden border-white-fade-8 border-solid border-w-2 round-4 depth-1 m-auto">
+          <a
+            @click="expand_PDF(banner_2_pdf)"
+            class="w-100 vw:h-100 overflow-hidden border-white-fade-8 border-solid border-w-2 round-4 depth-1 m-auto"
+          >
             <img
               src="http://openweek2021.wh100.pucmm.edu.do/wp-content/uploads/2021/03/arte-general-scaled.jpg"
               alt="banner_2"
@@ -305,35 +313,105 @@ export default {
     },
     pdfs() {
       let pdf_array = [];
-      if (this.stand.acf.pdf_1) {
-        pdf_array.push(this.stand.acf.pdf_1);
-      }
-      if (this.stand.acf.pdf_2) {
-        pdf_array.push(this.stand.acf.pdf_2);
-      }
-      if (this.stand.acf.pdf_3) {
-        pdf_array.push(this.stand.acf.pdf_3);
-      }
-      if (this.stand.acf.pdf_4) {
-        pdf_array.push(this.stand.acf.pdf_4);
-      }
-      if (this.stand.acf.pdf_5) {
-        pdf_array.push(this.stand.acf.pdf_5);
-      }
-      if (this.stand.acf.pdf_6) {
-        pdf_array.push(this.stand.acf.pdf_6);
-      }
-      if (this.stand.acf.pdf_7) {
-        pdf_array.push(this.stand.acf.pdf_7);
-      }
-      if (this.stand.acf.pdf_8) {
-        pdf_array.push(this.stand.acf.pdf_8);
-      }
-      if (this.stand.acf.pdf_9) {
-        pdf_array.push(this.stand.acf.pdf_9);
-      }
-      if (this.stand.acf.pdf_10) {
-        pdf_array.push(this.stand.acf.pdf_10);
+      console.log(this.stand.acf);
+      if (this.stand.acf.pdfs_divididos_por_campus == true) {
+        switch (this.$route.meta.city) {
+          case "santiago":
+            if (this.stand.acf.pdf_1) {
+              pdf_array.push(this.stand.acf.pdf_1);
+            }
+            if (this.stand.acf.pdf_2) {
+              pdf_array.push(this.stand.acf.pdf_2);
+            }
+            if (this.stand.acf.pdf_3) {
+              pdf_array.push(this.stand.acf.pdf_3);
+            }
+            if (this.stand.acf.pdf_4) {
+              pdf_array.push(this.stand.acf.pdf_4);
+            }
+            if (this.stand.acf.pdf_5) {
+              pdf_array.push(this.stand.acf.pdf_5);
+            }
+            if (this.stand.acf.pdf_6) {
+              pdf_array.push(this.stand.acf.pdf_6);
+            }
+            if (this.stand.acf.pdf_7) {
+              pdf_array.push(this.stand.acf.pdf_7);
+            }
+            if (this.stand.acf.pdf_8) {
+              pdf_array.push(this.stand.acf.pdf_8);
+            }
+            if (this.stand.acf.pdf_9) {
+              pdf_array.push(this.stand.acf.pdf_9);
+            }
+            if (this.stand.acf.pdf_10) {
+              pdf_array.push(this.stand.acf.pdf_10);
+            }
+            break;
+          case "santodomingo":
+            if (this.stand.acf.pdf_1_SCD) {
+              pdf_array.push(this.stand.acf.pdf_1_SCD);
+            }
+            if (this.stand.acf.pdf_2_SCD) {
+              pdf_array.push(this.stand.acf.pdf_2_SCD);
+            }
+            if (this.stand.acf.pdf_3_SCD) {
+              pdf_array.push(this.stand.acf.pdf_3_SCD);
+            }
+            if (this.stand.acf.pdf_4_SCD) {
+              pdf_array.push(this.stand.acf.pdf_4_SCD);
+            }
+            if (this.stand.acf.pdf_5_SCD) {
+              pdf_array.push(this.stand.acf.pdf_5_SCD);
+            }
+            if (this.stand.acf.pdf_6_SCD) {
+              pdf_array.push(this.stand.acf.pdf_6_SCD);
+            }
+            if (this.stand.acf.pdf_7_SCD) {
+              pdf_array.push(this.stand.acf.pdf_7_SCD);
+            }
+            if (this.stand.acf.pdf_8_SCD) {
+              pdf_array.push(this.stand.acf.pdf_8_SCD);
+            }
+            if (this.stand.acf.pdf_9_SCD) {
+              pdf_array.push(this.stand.acf.pdf_9_SCD);
+            }
+            if (this.stand.acf.pdf_10_SCD) {
+              pdf_array.push(this.stand.acf.pdf_10_SCD);
+            }
+            break;
+        }
+      } else {
+        if (this.stand.acf.pdf_1) {
+          pdf_array.push(this.stand.acf.pdf_1);
+        }
+        if (this.stand.acf.pdf_2) {
+          pdf_array.push(this.stand.acf.pdf_2);
+        }
+        if (this.stand.acf.pdf_3) {
+          pdf_array.push(this.stand.acf.pdf_3);
+        }
+        if (this.stand.acf.pdf_4) {
+          pdf_array.push(this.stand.acf.pdf_4);
+        }
+        if (this.stand.acf.pdf_5) {
+          pdf_array.push(this.stand.acf.pdf_5);
+        }
+        if (this.stand.acf.pdf_6) {
+          pdf_array.push(this.stand.acf.pdf_6);
+        }
+        if (this.stand.acf.pdf_7) {
+          pdf_array.push(this.stand.acf.pdf_7);
+        }
+        if (this.stand.acf.pdf_8) {
+          pdf_array.push(this.stand.acf.pdf_8);
+        }
+        if (this.stand.acf.pdf_9) {
+          pdf_array.push(this.stand.acf.pdf_9);
+        }
+        if (this.stand.acf.pdf_10) {
+          pdf_array.push(this.stand.acf.pdf_10);
+        }
       }
       return pdf_array;
     },
