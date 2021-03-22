@@ -13,7 +13,7 @@ Vue.mixin({
       this.$store.dispatch("toggleSidebar");
     },
     closeSidebar() {
-      if (this.movilAlertState == true) {
+      if (this.sidebarState == true) {
         this.$store.dispatch("toggleSidebar");
       }
     },
