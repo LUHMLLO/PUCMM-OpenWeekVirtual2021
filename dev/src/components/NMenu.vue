@@ -10,28 +10,6 @@
           Bienvenida
         </a>
       </li>
-      <li class="p-16 dropdown-wrapper mb-0 m-y-auto">
-        <button
-          :class="[theme.color.primary]"
-          class="font-base md:font-md sm:font-sm font-bold uppercase dynamic-toggle p-0 border-none bg-transparent"
-        >
-          Programa
-        </button>
-        <div
-          :class="[theme.color.primary, theme.background.secondary, dropdownitemsbasicstyles]"
-          class="flex-wrap dynamic-toggleable p-absolute mt-16 m-x-auto right offset-r-24"
-        >
-          <a
-            :href="programa.url"
-            target="_blank"
-            class="font-bold md:font-md sm:font-sm uppercase flex-shrink-0 flex-grow-1 p-16 md:p-y-10 w-100 text-left"
-            v-for="programa in computed_programas"
-            :key="programa.id"
-          >
-            {{ programa.nombre }}
-          </a>
-        </div>
-      </li>
       <li class="p-16 dropdown-wrapper mb-0 m-y-auto" v-for="(item, index) in menuItems" :key="index">
         <router-link
           :to="'/' + $route.meta.city + item.route"
